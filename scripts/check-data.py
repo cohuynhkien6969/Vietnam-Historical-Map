@@ -3,6 +3,12 @@
 import json
 from pathlib import Path
 import unittest
+from urllib.parse import urlparse
+
+try:
+    import yaml
+except ImportError:  # pragma: no cover
+    yaml = None
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -71,8 +77,62 @@ class ResearchData(unittest.TestCase):
     def test_pages_workflow_clean_bundle(self):
         wf = (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
         self.assertIn("scripts/check-data.py", wf)
+        self.assertIn("actions/checkout@v7", wf)
+        self.assertIn("persist-credentials: false", wf)
+        self.assertIn("actions/configure-pages@v6", wf)
+        self.assertIn("actions/upload-pages-artifact@v5", wf)
+        self.assertIn("include-hidden-files: true", wf)
+        self.assertIn("actions/deploy-pages@v5", wf)
         self.assertIn('path: "_site"', wf)
         self.assertNotIn('path: "."', wf)
+        self.assertIn("needs: build", wf)
+        if yaml is not None:
+            parsed = yaml.safe_load(wf)
+            jobs = parsed.get("jobs", {})
+            self.assertIn("build", jobs)
+            self.assertIn("deploy", jobs)
+            self.assertEqual(jobs["deploy"].get("needs"), "build")
+
+    def test_source_urls_valid(self):
+        def iter_urls(obj, path=""):
+            if isinstance(obj, dict):
+                for key, val in obj.items():
+                    if isinstance(val, str) and ("url" in key.lower() or val.startswith(("http://", "https://"))):
+                        if val.strip():
+                            yield f"{path}.{key}", val
+                    else:
+                        yield from iter_urls(val, f"{path}.{key}")
+            elif isinstance(obj, list):
+                for idx, val in enumerate(obj):
+                    yield from iter_urls(val, f"{path}[{idx}]")
+
+        no_bare_homepages = {
+            "dulieu.mae.gov.vn",
+            "chinhphu.vn",
+            "vanban.chinhphu.vn",
+            "xaydungchinhsach.chinhphu.vn",
+            "vbpl.vn",
+            "baotanglichsu.vn",
+            "vass.gov.vn",
+            "archives.org.vn",
+            "mofa.gov.vn",
+            "dsvh.gov.vn",
+            "camau.gov.vn",
+            "ich.unesco.org",
+            "whc.unesco.org",
+        }
+        for path in sorted(DATA.glob("*.json")):
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            for loc, url in iter_urls(doc, path.name):
+                self.assertNotRegex(url, r"\s", f"URL chứa khoảng trắng tại {loc}: {url}")
+                parsed = urlparse(url)
+                self.assertEqual(parsed.scheme, "https", f"URL phải dùng https tại {loc}: {url}")
+                self.assertTrue(parsed.netloc, f"URL thiếu tên miền tại {loc}: {url}")
+                self.assertNotIn("example.com", parsed.netloc, f"URL mẫu tại {loc}: {url}")
+                host = parsed.netloc.lower()
+                if host in no_bare_homepages:
+                    has_target = (parsed.path and parsed.path != "/") or bool(parsed.query)
+                    self.assertTrue(has_target, f"URL trỏ về trang chủ chung chung tại {loc}: {url}")
 
 
 if __name__ == "__main__":

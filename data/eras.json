@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "2.1.0",
+    "version": "2.2.0",
     "reviewStatus": "Đang đối chiếu nguồn và quyền sử dụng từng mục",
     "note": "Phạm vi lãnh thổ các thời kỳ cổ – trung đại mang tính minh họa khái quát theo sử liệu hành chính cổ, tách bạch với lớp tham chiếu đường biên giới quốc gia và chủ quyền biển đảo hiện đại của nước CHXHCN Việt Nam (gồm đất liền, Quần đảo Hoàng Sa và Quần đảo Trường Sa)."
   },
@@ -49,12 +49,12 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển I & II)",
           "detail": "Ngô Sĩ Liên và các sử thần triều Lê; bản dịch Hán–Việt của Viện Khoa học Xã hội Việt Nam (NXB Khoa học Xã hội).",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Lịch sử Việt Nam — Tập 1 (Từ khởi thủy đến thế kỷ X)",
           "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam (NXB Khoa học Xã hội, 2017).",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -108,12 +108,12 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển III – V)",
           "detail": "Chính sử ghi chép các cuộc khởi nghĩa Hai Bà Trưng, Bà Triệu, Lý Bí, Mai Thúc Loan, Phùng Hưng, họ Khúc và trận Bạch Đằng năm 938.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Khâm Định Việt Sử Thông Giám Cương Mục (Tiền biên)",
           "detail": "Quốc sử quán triều Nguyễn biên soạn; bản dịch Viện Sử học Việt Nam.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -161,7 +161,7 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển I)",
           "detail": "Kỷ Nhà Đinh và Kỷ Nhà Tiền Lê; bản dịch Viện Khoa học Xã hội Việt Nam.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Hồ sơ Di sản Thế giới Quần thể Danh thắng Tràng An – Cố đô Hoa Lư",
@@ -220,7 +220,7 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển II – IV)",
           "detail": "Kỷ Nhà Lý; bản dịch Viện Khoa học Xã hội Việt Nam.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Hồ sơ Di sản Thế giới Khu Trung tâm Hoàng thành Thăng Long – Hà Nội",
@@ -273,7 +273,7 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V – VIII)",
           "detail": "Kỷ Nhà Trần; ghi chép ba cuộc kháng chiến chống Nguyên – Mông, mốc 1306 và thời kỳ nhà Hồ.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Hồ sơ Di sản Thế giới Thành Nhà Hồ (Thanh Hóa)",
@@ -326,12 +326,12 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X – XV)",
           "detail": "Kỷ Nhà Lê; ghi chép khởi nghĩa Lam Sơn, cải cách hành chính và thời kỳ Hồng Đức.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Lịch sử Việt Nam — Tập 3 (Thế kỷ XV – XVI)",
           "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -393,12 +393,12 @@
         {
           "title": "Đại Nam Thực Lục — Tiền Biên (Quyển I – XII)",
           "detail": "Quốc sử quán triều Nguyễn; bản dịch Viện Sử học Việt Nam.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Phủ Biên Tạp Lục (1776)",
           "detail": "Lê Quý Đôn; bản dịch Viện Sử học Việt Nam, ghi chép về hành chính Đàng Trong và Đội Hoàng Sa, Đội Bắc Hải.",
-          "url": "https://mofa.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -452,12 +452,12 @@
         {
           "title": "Hoàng Lê Nhất Thống Chí",
           "detail": "Ngô gia văn phái; ghi chép đương đại về cuộc hành quân Bắc tiến và chiến thắng Kỷ Dậu 1789.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Lịch sử Việt Nam — Tập 4 (Thế kỷ XVII – XVIII)",
           "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -511,12 +511,12 @@
         {
           "title": "Đại Nam Thực Lục — Chính Biên (Đệ nhất kỷ và Đệ nhị kỷ)",
           "detail": "Quốc sử quán triều Nguyễn; bản dịch Viện Sử học Việt Nam.",
-          "url": "https://archives.org.vn/"
+          "url": ""
         },
         {
           "title": "Châu bản triều Nguyễn (Di sản Tư liệu Thế giới UNESCO 2017)",
           "detail": "Trung tâm Lưu trữ Quốc gia I, Cục Văn thư và Lưu trữ Nhà nước.",
-          "url": "https://archives.org.vn/"
+          "url": "https://www.unesco.org/en/memory-world/imperial-archives-nguyen-dynasty-1802-1945"
         },
         {
           "title": "Quần thể Di tích Cố đô Huế",
@@ -569,12 +569,12 @@
         {
           "title": "Lịch sử Việt Nam — Tập 6 – 9 (1858 – 1945)",
           "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         },
         {
           "title": "Tư liệu pháp lý về chủ quyền Việt Nam đối với Hoàng Sa và Trường Sa",
           "detail": "Bộ Ngoại giao nước CHXHCN Việt Nam và Cổng Thông tin điện tử Chính phủ.",
-          "url": "https://mofa.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -636,12 +636,12 @@
         {
           "title": "Cổng Thông tin điện tử Chính phủ nước CHXHCN Việt Nam — Tư liệu Lịch sử",
           "detail": "Tài liệu chính thức về Cách mạng Tháng Tám 1945, Điện Biên Phủ 1954, Hiệp định Genève, Hiệp định Paris và Tổng tiến công Mùa Xuân 1975.",
-          "url": "https://chinhphu.vn/"
+          "url": ""
         },
         {
           "title": "Lịch sử Việt Nam — Tập 10 – 14 (1945 – 1975)",
           "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -694,14 +694,19 @@
       ],
       "sources": [
         {
-          "title": "Cổng Thông tin điện tử Chính phủ nước CHXHCN Việt Nam",
-          "detail": "Tài liệu chính thức về Quốc hội khóa VI (1976), Đổi mới (1986), Luật Biển Việt Nam (2012) và Nghị quyết 175/2024/QH15.",
-          "url": "https://chinhphu.vn/"
+          "title": "Luật Biển Việt Nam số 18/2012/QH13 (thông qua ngày 21/6/2012)",
+          "detail": "Quốc hội nước CHXHCN Việt Nam khóa XIII — quy định về các vùng biển và chủ quyền đối với Quần đảo Hoàng Sa, Quần đảo Trường Sa.",
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=163056"
         },
         {
-          "title": "Bộ Ngoại giao nước CHXHCN Việt Nam — Chủ quyền biển đảo và Đối ngoại",
-          "detail": "Tư liệu về chủ quyền Việt Nam đối với Hoàng Sa, Trường Sa và quy định về các vùng biển theo UNCLOS 1982.",
-          "url": "https://mofa.gov.vn/"
+          "title": "Nghị quyết số 175/2024/QH15 ngày 30/11/2024 của Quốc hội khóa XV",
+          "detail": "Về việc thành lập thành phố Huế trực thuộc Trung ương từ ngày 01/01/2025.",
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211916"
+        },
+        {
+          "title": "Lịch sử Việt Nam — Tập 15 (1975 – 2000)",
+          "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam (NXB Khoa học Xã hội, 2017).",
+          "url": ""
         }
       ]
     },
@@ -753,8 +758,13 @@
           "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf"
         },
         {
-          "title": "Cổng Thông tin điện tử Chính phủ — Sắp xếp đơn vị hành chính 2025",
-          "detail": "Tài liệu chính thức về 34 đơn vị hành chính cấp tỉnh và Đặc khu Hoàng Sa, Đặc khu Trường Sa từ 01/7/2025.",
+          "title": "Nghị quyết số 1659/NQ-UBTVQH15 và 1667/NQ-UBTVQH15 ngày 16/6/2025",
+          "detail": "Ủy ban Thường vụ Quốc hội — thành lập Đặc khu Hoàng Sa (TP. Đà Nẵng) và Đặc khu Trường Sa (tỉnh Khánh Hòa) từ 01/7/2025.",
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213991"
+        },
+        {
+          "title": "Danh sách 3.321 đơn vị hành chính cấp xã tại 34 tỉnh, thành phố sau sắp xếp",
+          "detail": "Cổng Thông tin điện tử Xây dựng chính sách, pháp luật — Chính phủ (2025).",
           "url": "https://xaydungchinhsach.chinhphu.vn/danh-sach-3321-don-vi-hanh-chinh-cap-xa-tai-34-tinh-thanh-sau-sap-xep-sap-nhap-119250710102358656.htm"
         }
       ]

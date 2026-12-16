@@ -10,7 +10,7 @@
 
 - **Tên dự án**: Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam (`Vietnam-Historical-Map`)
 - **Kho GitHub**: `https://github.com/cohuynhkien6969/Vietnam-Historical-Map`
-- **Website trực tuyến (GitHub Pages)**: `https://cohuynhkien6969.github.io/Vietnam-Historical-Map/` (workflow `.github/workflows/pages.yml` đã cấu hình sẵn kiểm tra `check-data.py` rồi đóng gói riêng `_site/` khi push nhánh `main`, phục vụ xem trực tiếp và nộp hồ sơ đăng ký VNSDI).
+- **Website trực tuyến (GitHub Pages)**: `https://cohuynhkien6969.github.io/Vietnam-Historical-Map/` (workflow `.github/workflows/pages.yml` đã tách sạch thành 2 job `build` [`actions/checkout@v7`, `scripts/check-data.py`, đóng gói `_site/`, `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5` kèm `include-hidden-files: true`] và `deploy` [`needs: build`, `actions/deploy-pages@v5`] — an toàn cho PR không cần quyền `pages: write`).
 - **Ưu tiên cao nhất trong mọi phiên** — Kiểm tra quyền sử dụng, chỉnh sửa, công bố và phân phối lại trước khi đưa dữ liệu vào dự án. Không rõ quyền thì chỉ dẫn nguồn.
 - **Mục đích** — Mã nguồn mở, phi lợi nhuận, chia sẻ kiến thức lịch sử Việt Nam phục vụ giáo dục. `MIT` cho mã đủ quyền, `CC BY-SA 4.0` cho nội dung gốc đủ quyền. Dữ liệu nền đất liền và 34 tỉnh/TP hiện dùng theo giấy phép `CC BY 4.0` từ Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (đã ghi công đầy đủ).
 - **Trạng thái bản đồ 63 ↔ 34 (Phương án A đã hoàn tất)** —
@@ -26,8 +26,9 @@
   - `13` tuyến sông lịch sử (`data/vietnam-geo.json`).
   - `34` tỉnh/thành sau 01/7/2025 có bản đồ đa giác `CC BY 4.0` tương tác (`data/provinces-34-mae.json`) + `63 ↔ 34` tra cứu đầy đủ trong `data/provinces.json`.
 - **Trạng thái Git và phát hành**
-  - Bản cũ `254d06e` trên `origin/main` (có GADM cũ) đang chờ được thay thế bằng bản cập nhật sạch hiện tại trên máy (`git add -A && git commit && git push`).
-  - Workflow `.github/workflows/pages.yml` chạy `scripts/check-data.py` (6/6 tests) rồi đóng gói riêng `index.html`, `.nojekyll`, `css/`, `js/`, `data/` vào `_site/` và xuất bản lên GitHub Pages.
+  - Bản cũ `254d06e` trên `origin/main` (có GADM cũ) đang chờ được thay thế bằng bản cập nhật sạch hiện tại trên máy (chưa commit/push).
+  - Workflow `.github/workflows/pages.yml` (2 job `build` → `deploy`, `actions/checkout@v7`, `configure-pages@v6`, `upload-pages-artifact@v5`, `deploy-pages@v5`) chạy `scripts/check-data.py` (**7/7 tests**, gồm kiểm tra 0 GADM, đủ 34 tỉnh `CC BY 4.0`, 33 thư mục địa danh, khớp 63 ↔ 34, 13 giai đoạn, workflow 2-job sạch và 0 URL trang chủ chung chung trong `data/*.json`).
+  - Toàn bộ liên kết nguồn trong `data/*.json`, `docs/*.md`, `README.md` và UI đã chuyển sang URL trực tiếp đã kiểm chứng HTTP 200 (0 link trang chủ chung chung); Modal Miễn trừ và bảng 34 tỉnh hiển thị rõ khối ghi công đủ 4 nghĩa vụ `CC BY 4.0` kèm liên kết trực tiếp `target="_blank" rel="noopener noreferrer"`.
 
 ---
 
@@ -73,7 +74,7 @@
 | `scripts/build-geo.py` | Script nền địa lý cũ từ Natural Earth 10m (giữ tham khảo) |
 | `data/provinces.json` | Danh sách đối chiếu `preMerger63` và `postMerger34` kèm diện tích, dân số và trích dẫn nguồn đầy đủ cho cả 23 đơn vị hợp nhất và 11 đơn vị giữ nguyên |
 | `scripts/build-provinces-geo.py` | Mã nghiên cứu GADM cũ. Đã dừng trình tải và xuất. Không khôi phục `data/provinces-geo.json` |
-| `scripts/check-data.py` | Kiểm tra 6/6 quy chuẩn: không GADM, đủ 34 tỉnh `CC BY 4.0`, thư mục 33 địa danh, khớp 63 ↔ 34, 13 giai đoạn, workflow đóng gói `_site/` an toàn |
+| `scripts/check-data.py` | Kiểm tra 7/7 quy chuẩn: không GADM, đủ 34 tỉnh `CC BY 4.0`, thư mục 33 địa danh, khớp 63 ↔ 34, 13 giai đoạn, workflow 2-job `_site/` an toàn, và kiểm tra tính hợp lệ URL nguồn trực tiếp trong `data/*.json` |
 | `data/eras.json` | 13 giai đoạn lịch sử; `geoFeatureId` & `ghostFromGeoId` phải khớp 14 key trong `vietnam-geo.json`; 2 mốc cuối khai báo `adminLayerMode` (`pre63` / `post34`) |
 | `data/places.json` | 33 địa danh cổ – kim (`capital`, `battlefield`, `landmark`, `island`, `port`), `eraId` tham chiếu `eras.json` |
 | `data/campaigns.json` | 7 chiến dịch giữ nước theo trình tự thời gian, tọa độ `[lng, lat]` WGS84 |
@@ -106,6 +107,20 @@
 > - **Kiểm chứng**: kết quả chạy thử thực tế (console/network/test script/browser).
 > - **Lưu ý bàn giao / Còn tồn đọng**: ...
 > ```
+
+### [2026-12-16 17:12] — Nâng cấp Workflow Pages 2-Job (Phương án A), Tổng Kiểm toán Pháp lý CC BY 4.0 & Chuẩn hóa 100% Link Nguồn Trực tiếp (`Antigravity Swarm`)
+
+- **Mục tiêu**: Tách sạch `.github/workflows/pages.yml` thành 2 job `build` và `deploy` theo các phiên bản Action mới nhất (an toàn cho PR), hiển thị đầy đủ ghi công `CC BY 4.0` và liên kết nguồn trực tiếp trên UI, kiểm toán pháp lý 100% nguồn dữ liệu và gỡ bỏ toàn bộ URL trang chủ chung chung.
+- **Đã thay đổi**:
+  - `.github/workflows/pages.yml`: Tách thành 2 job riêng — `build` (`actions/checkout@v7` với `persist-credentials: false`, `python3 -B scripts/check-data.py`, đóng gói `_site/`, và chỉ chạy `actions/configure-pages@v6` + `actions/upload-pages-artifact@v5` [`path: "_site"`, `include-hidden-files: true`] trên `main`) và `deploy` (`needs: build`, chạy riêng `actions/deploy-pages@v5` trên `main` với `pages: write`, `id-token: write`).
+  - `index.html`, `js/contribute.js`, `js/panels.js`, `js/app.js`, `css/style.css`: Sửa liên kết `CONTRIBUTING.md` (tránh 404 khi đóng gói `_site/` trên GitHub Pages) sang URL trực tiếp trên GitHub với `target="_blank" rel="noopener noreferrer"`; bổ sung khối **Ghi công Dữ liệu Bản đồ (`CC BY 4.0`)** đầy đủ 4 nghĩa vụ (tên tác phẩm + URL trực tiếp trang bộ dữ liệu MAE, cơ quan phát hành, link giấy phép `CC BY 4.0`, mô tả chỉnh sửa kỹ thuật, tuyên bố `noEndorsement`) và danh mục `legalReferences` trực tiếp trong Modal Pháp lý; gắn link trực tiếp nguồn `CC BY 4.0` vào bảng 34 tỉnh và thẻ chi tiết từng tỉnh.
+  - `scripts/check-data.py`: Mở rộng lên **7/7 tests**, bổ sung kiểm tra cấu trúc 2-job + YAML của `.github/workflows/pages.yml` và `test_source_urls_valid` kiểm tra toàn bộ URL trong `data/*.json` (bắt buộc `https://`, cấm URL trang chủ chung chung).
+  - Đồng bộ cùng `@geo-cartographer` (trích 7 đảo ven bờ trực tiếp từ nguồn `CC BY 4.0`, bỏ trùng đa giác Đảo Hải Nam trong `neighbors`, đồng bộ tên Đặc khu 2025, gắn cờ `isSchematicHistorical`), `@legal` (kiểm toán đủ 4 nghĩa vụ `CC BY 4.0`, Điều 15 & 25 Luật SHTT, bổ sung `mapAttribution` & `legalReferences` xác minh HTTP 200), và `@research` (gỡ toàn bộ 8 link trang chủ, thay bằng 19 URL trực tiếp văn bản pháp luật/UNESCO đã kiểm chứng HTTP 200, cập nhật đồng bộ `province` của 33 địa danh & 7 chiến dịch theo 34 tỉnh/TP từ 01/7/2025).
+- **Kiểm chứng**:
+  - `node --check` 4/4 tệp JS sạch; `python -B scripts/check-data.py`: **7/7 PASS** (`0.036s`); YAML `.github/workflows/pages.yml` hợp lệ.
+  - Kiểm thử Chrome headless trên 3 route (`DEFAULT`, `?era=vn-2025-nay`, `?province=da-nang`): **0** liên kết thiếu `rel="noopener noreferrer"`, **0** liên kết `CONTRIBUTING.md` tương đối gãy trên `_site/`, hiển thị đủ khối ghi công `CC BY 4.0` cùng URL trực tiếp `dulieu.mae.gov.vn/downloads/01a17658-5a97-763b-a0d0-a94a6c720c35` và các văn bản `vanban.chinhphu.vn`.
+- **Lưu ý bàn giao / Bước tiếp theo**:
+  - Chưa commit/push theo yêu cầu; toàn bộ thay đổi đã sẵn sàng để người dùng kiểm tra `git diff` rồi commit & push lên `origin/main`.
 
 ### [2026-12-16 16:45] — Khôi phục 34 tỉnh từ PDF CC BY 4.0 của Bộ, sửa responsive & cấu hình Website Online (`Antigravity` · `Gemini 4 Hydrogen (High)`)
 

@@ -9,6 +9,7 @@ import { escapeHtml } from './panels.js';
 export class LegalAndCommunityController {
   constructor(onToast) {
     this.legal = null;
+    this.mapAttribution = null;
     this.onToast = onToast || (() => {});
     this.previewFormat = 'markdown';
 
@@ -27,6 +28,91 @@ export class LegalAndCommunityController {
     this._bindEvents();
   }
 
+  setMapAttribution(attribution) {
+    this.mapAttribution = attribution || null;
+    this._renderDisclaimerModal();
+  }
+
+  _renderDisclaimerModal() {
+    const body = document.getElementById('disclaimer-body');
+    if (!body || !this.legal) return;
+
+    const legal = this.legal;
+    const attr = this.mapAttribution || legal.mapAttribution || null;
+
+    const attrHtml = attr
+      ? `
+        <section class="ccby-attribution-card" aria-label="Ghi công dữ liệu bản đồ theo CC BY 4.0">
+          <h3>Ghi công Dữ liệu Bản đồ (${escapeHtml(attr.license || 'CC BY 4.0')})</h3>
+          <p>
+            <strong>Tác phẩm gốc:</strong>
+            ${attr.sourceUrl
+              ? `<a href="${escapeHtml(attr.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(attr.sourceTitle || attr.title || attr.sourceUrl)}</a>`
+              : escapeHtml(attr.sourceTitle || attr.title || '')}
+          </p>
+          ${(attr.author || attr.publisher) ? `<p><strong>Cơ quan phát hành:</strong> ${escapeHtml(attr.author || attr.publisher)}</p>` : ''}
+          ${attr.licenseUrl ? `
+            <p>
+              <strong>Giấy phép:</strong>
+              <a href="${escapeHtml(attr.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(attr.license || 'CC BY 4.0')} (${escapeHtml(attr.licenseUrl)})</a>
+            </p>
+          ` : ''}
+          ${attr.changesMade ? `<p><strong>Chỉnh sửa đã thực hiện:</strong> ${escapeHtml(attr.changesMade)}</p>` : ''}
+          ${attr.noEndorsement ? `<p><strong>Lưu ý chứng thực:</strong> ${escapeHtml(attr.noEndorsement)}</p>` : ''}
+        </section>
+      `
+      : '';
+
+    const sectionsHtml = (legal.fullDisclaimerSections || []).map((sec) => `
+      <section class="disclaimer-section">
+        <h3>${escapeHtml(sec.heading)}</h3>
+        <p>${escapeHtml(sec.body)}</p>
+        ${sec.url ? `<p style="margin-top:4px"><a href="${escapeHtml(sec.url)}" target="_blank" rel="noopener noreferrer">Xem văn bản nguồn</a></p>` : ''}
+      </section>
+    `).join('');
+
+    const refs = legal.legalReferences || legal.sources || [];
+    const refsHtml = Array.isArray(refs) && refs.length
+      ? `
+        <section class="disclaimer-section">
+          <h3>Liên kết Nguồn Pháp lý &amp; Bản quyền Trực tiếp</h3>
+          <ul class="principles-list">
+            ${refs.map((r) => `
+              <li>
+                ${r.url
+                  ? `<a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title || r.label || r.url)}</a>`
+                  : escapeHtml(r.title || r.label || '')}
+                ${(r.detail || r.publisher) ? ` — ${escapeHtml(r.detail || r.publisher)}` : ''}
+              </li>
+            `).join('')}
+          </ul>
+        </section>
+      `
+      : '';
+
+    const principlesHtml = Array.isArray(legal.communityPrinciples) && legal.communityPrinciples.length
+      ? `
+        <section class="disclaimer-section">
+          <h3>Nguyên tắc hoạt động của Cộng đồng</h3>
+          <ul class="principles-list">
+            ${legal.communityPrinciples.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
+          </ul>
+        </section>
+      `
+      : '';
+
+    body.innerHTML = `
+      <div class="sovereignty-banner">
+        <strong>Tuyên bố Chủ quyền Lãnh thổ Việt Nam</strong>
+        ${escapeHtml(legal.sovereigntyStatement || '')}
+      </div>
+      ${attrHtml}
+      ${sectionsHtml}
+      ${refsHtml}
+      ${principlesHtml}
+    `;
+  }
+
   setLegalData(legal) {
     this.legal = legal;
     if (!legal) return;
@@ -34,41 +120,18 @@ export class LegalAndCommunityController {
     const footerSov = document.getElementById('footer-sovereignty-note');
     if (footerSov && legal.shortBanner) footerSov.textContent = legal.shortBanner;
 
+    const contribLink = document.getElementById('link-contributing');
+    const repoUrl = this._resolveRepoUrl();
+    if (contribLink && repoUrl) {
+      contribLink.href = `${repoUrl}/blob/main/CONTRIBUTING.md`;
+    }
+
     // Render nội dung Modal Miễn trừ trách nhiệm & Chủ quyền
-    const body = document.getElementById('disclaimer-body');
     const licenseEl = document.getElementById('disclaimer-license');
     if (licenseEl && legal.licenseSummary) {
       licenseEl.textContent = legal.licenseSummary;
     }
-
-    if (body) {
-      const sectionsHtml = (legal.fullDisclaimerSections || []).map((sec) => `
-        <section class="disclaimer-section">
-          <h3>${escapeHtml(sec.heading)}</h3>
-          <p>${escapeHtml(sec.body)}</p>
-        </section>
-      `).join('');
-
-      const principlesHtml = Array.isArray(legal.communityPrinciples) && legal.communityPrinciples.length
-        ? `
-          <section class="disclaimer-section">
-            <h3>Nguyên tắc hoạt động của Cộng đồng</h3>
-            <ul class="principles-list">
-              ${legal.communityPrinciples.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
-            </ul>
-          </section>
-        `
-        : '';
-
-      body.innerHTML = `
-        <div class="sovereignty-banner">
-          <strong>Tuyên bố Chủ quyền Lãnh thổ Việt Nam</strong>
-          ${escapeHtml(legal.sovereigntyStatement || '')}
-        </div>
-        ${sectionsHtml}
-        ${principlesHtml}
-      `;
-    }
+    this._renderDisclaimerModal();
 
     // Render cấu hình Modal Đóng góp
     const guide = legal.contributionGuide || {};

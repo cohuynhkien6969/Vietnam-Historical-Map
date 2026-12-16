@@ -2592,6 +2592,35 @@ a:hover {
   margin-bottom: 4px;
 }
 
+.ccby-attribution-card {
+  padding: 14px 16px;
+  background: var(--jade-soft);
+  border: 1px solid rgba(37, 89, 87, 0.30);
+  border-left: 4px solid var(--jade);
+  border-radius: var(--radius-md);
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: var(--ink-primary);
+}
+
+.ccby-attribution-card h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  color: var(--jade);
+}
+
+.ccby-attribution-card p {
+  margin: 4px 0 0;
+  color: var(--ink-secondary);
+}
+
+.ccby-attribution-card a {
+  color: var(--jade);
+  font-weight: 600;
+  word-break: break-word;
+}
+
 .disclaimer-section {
   margin-bottom: 16px;
 }

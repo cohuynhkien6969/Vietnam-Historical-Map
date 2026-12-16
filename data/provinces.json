@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "reviewStatus": "Đã đối chiếu nguồn văn bản và số liệu năm 2025 cho cả 34 đơn vị",
     "resolution": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội khóa XV về việc sắp xếp đơn vị hành chính cấp tỉnh",
     "effectiveDate": "12/06/2025",
@@ -22,7 +22,17 @@
       {
         "title": "Nghị quyết số 175/2024/QH15 ngày 30/11/2024 của Quốc hội khóa XV",
         "detail": "Thành lập thành phố Huế trực thuộc Trung ương từ ngày 01/01/2025.",
-        "url": "https://chinhphu.vn/?docid=211916&pageid=27160"
+        "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211916"
+      },
+      {
+        "title": "Nghị quyết số 1659/NQ-UBTVQH15 ngày 16/6/2025 của Ủy ban Thường vụ Quốc hội",
+        "detail": "Sắp xếp các đơn vị hành chính cấp xã của thành phố Đà Nẵng năm 2025 (thành lập Đặc khu Hoàng Sa).",
+        "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213991"
+      },
+      {
+        "title": "Nghị quyết số 1667/NQ-UBTVQH15 ngày 16/6/2025 của Ủy ban Thường vụ Quốc hội",
+        "detail": "Sắp xếp các đơn vị hành chính cấp xã của tỉnh Khánh Hòa năm 2025 (thành lập Đặc khu Trường Sa).",
+        "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213979"
       }
     ]
   },
@@ -36,8 +46,12 @@
       "adminCenter": "Thành phố Hà Nội",
       "areaKm2": 3359.84,
       "population": 8807523,
-      "formerProvinceIds": ["ha-noi"],
-      "formerProvinceNames": ["Thành phố Hà Nội"],
+      "formerProvinceIds": [
+        "ha-noi"
+      ],
+      "formerProvinceNames": [
+        "Thành phố Hà Nội"
+      ],
       "region": "Đồng bằng sông Hồng",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -52,8 +66,12 @@
       "adminCenter": "Thành phố Huế",
       "areaKm2": 4947.11,
       "population": 1432986,
-      "formerProvinceIds": ["hue"],
-      "formerProvinceNames": ["Thành phố Huế"],
+      "formerProvinceIds": [
+        "hue"
+      ],
+      "formerProvinceNames": [
+        "Thành phố Huế"
+      ],
       "region": "Bắc Trung Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15 (TP trực thuộc TW từ 01/01/2025 theo NQ 175/2024/QH15)",
@@ -68,8 +86,14 @@
       "adminCenter": "Thành phố Hải Phòng (khu vực trung tâm Hải Phòng cũ)",
       "areaKm2": 3194.72,
       "population": 4664124,
-      "formerProvinceIds": ["hai-phong", "hai-duong"],
-      "formerProvinceNames": ["Thành phố Hải Phòng", "Tỉnh Hải Dương"],
+      "formerProvinceIds": [
+        "hai-phong",
+        "hai-duong"
+      ],
+      "formerProvinceNames": [
+        "Thành phố Hải Phòng",
+        "Tỉnh Hải Dương"
+      ],
       "region": "Đồng bằng sông Hồng",
       "islandAdminNote": "Quản lý đặc khu Bạch Long Vĩ và đặc khu Cát Hải từ ngày 01/7/2025.",
       "resolutionArticle": "Khoản 7 Điều 1 Nghị quyết 202/2025/QH15",
@@ -84,12 +108,18 @@
       "adminCenter": "Thành phố Đà Nẵng (khu vực trung tâm Đà Nẵng cũ)",
       "areaKm2": 11859.59,
       "population": 3065628,
-      "formerProvinceIds": ["da-nang", "quang-nam"],
-      "formerProvinceNames": ["Thành phố Đà Nẵng", "Tỉnh Quảng Nam"],
+      "formerProvinceIds": [
+        "da-nang",
+        "quang-nam"
+      ],
+      "formerProvinceNames": [
+        "Thành phố Đà Nẵng",
+        "Tỉnh Quảng Nam"
+      ],
       "region": "Duyên hải Nam Trung Bộ",
       "islandAdminNote": "Từ ngày 01/7/2025, đơn vị hành chính quản lý Quần đảo Hoàng Sa chuyển đổi mô hình từ huyện đảo thành Đặc khu Hoàng Sa trực thuộc Thành phố Đà Nẵng (trụ sở tại Nhà trưng bày Hoàng Sa, Đà Nẵng).",
       "resolutionArticle": "Khoản 10 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (Khoản 10 Điều 1), Nghị quyết 60-NQ/TW và Cổng TTĐT Chính phủ"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 10 Điều 1), Nghị quyết 60-NQ/TW và Nghị quyết 1659/NQ-UBTVQH15 (Đặc khu Hoàng Sa)."
     },
     {
       "id": "ho-chi-minh",
@@ -100,12 +130,20 @@
       "adminCenter": "Thành phố Hồ Chí Minh (khu vực trung tâm TP. Hồ Chí Minh cũ)",
       "areaKm2": 6772.59,
       "population": 14002598,
-      "formerProvinceIds": ["ho-chi-minh", "ba-ria-vung-tau", "binh-duong"],
-      "formerProvinceNames": ["Thành phố Hồ Chí Minh", "Tỉnh Bà Rịa – Vũng Tàu", "Tỉnh Bình Dương"],
+      "formerProvinceIds": [
+        "ho-chi-minh",
+        "ba-ria-vung-tau",
+        "binh-duong"
+      ],
+      "formerProvinceNames": [
+        "Thành phố Hồ Chí Minh",
+        "Tỉnh Bà Rịa – Vũng Tàu",
+        "Tỉnh Bình Dương"
+      ],
       "region": "Đông Nam Bộ",
       "islandAdminNote": "Từ ngày 01/7/2025, quản lý Đặc khu Côn Đảo (chuyển từ huyện Côn Đảo thuộc tỉnh Bà Rịa – Vũng Tàu cũ).",
       "resolutionArticle": "Khoản 16 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (Khoản 16 Điều 1) và Nghị quyết 60-NQ/TW"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 16 Điều 1), Nghị quyết 60-NQ/TW và Nghị quyết 1685/NQ-UBTVQH15 (Đặc khu Côn Đảo)."
     },
     {
       "id": "can-tho",
@@ -116,8 +154,16 @@
       "adminCenter": "Thành phố Cần Thơ (khu vực trung tâm Cần Thơ cũ)",
       "areaKm2": 6360.83,
       "population": 4199824,
-      "formerProvinceIds": ["can-tho", "soc-trang", "hau-giang"],
-      "formerProvinceNames": ["Thành phố Cần Thơ", "Tỉnh Sóc Trăng", "Tỉnh Hậu Giang"],
+      "formerProvinceIds": [
+        "can-tho",
+        "soc-trang",
+        "hau-giang"
+      ],
+      "formerProvinceNames": [
+        "Thành phố Cần Thơ",
+        "Tỉnh Sóc Trăng",
+        "Tỉnh Hậu Giang"
+      ],
       "region": "Đồng bằng sông Cửu Long",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 19 Điều 1 Nghị quyết 202/2025/QH15",
@@ -132,8 +178,14 @@
       "adminCenter": "Tỉnh Tuyên Quang cũ (khu vực TP. Tuyên Quang cũ)",
       "areaKm2": 13795.5,
       "population": 1865270,
-      "formerProvinceIds": ["ha-giang", "tuyen-quang"],
-      "formerProvinceNames": ["Tỉnh Hà Giang", "Tỉnh Tuyên Quang"],
+      "formerProvinceIds": [
+        "ha-giang",
+        "tuyen-quang"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Hà Giang",
+        "Tỉnh Tuyên Quang"
+      ],
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 1 Điều 1 Nghị quyết 202/2025/QH15",
@@ -148,8 +200,14 @@
       "adminCenter": "Tỉnh Yên Bái cũ (khu vực TP. Yên Bái cũ)",
       "areaKm2": 13256.92,
       "population": 1778785,
-      "formerProvinceIds": ["yen-bai", "lao-cai"],
-      "formerProvinceNames": ["Tỉnh Yên Bái", "Tỉnh Lào Cai"],
+      "formerProvinceIds": [
+        "yen-bai",
+        "lao-cai"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Yên Bái",
+        "Tỉnh Lào Cai"
+      ],
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 2 Điều 1 Nghị quyết 202/2025/QH15",
@@ -164,8 +222,14 @@
       "adminCenter": "Tỉnh Thái Nguyên cũ (khu vực TP. Thái Nguyên cũ)",
       "areaKm2": 8375.21,
       "population": 1799489,
-      "formerProvinceIds": ["bac-kan", "thai-nguyen"],
-      "formerProvinceNames": ["Tỉnh Bắc Kạn", "Tỉnh Thái Nguyên"],
+      "formerProvinceIds": [
+        "bac-kan",
+        "thai-nguyen"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Bắc Kạn",
+        "Tỉnh Thái Nguyên"
+      ],
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 3 Điều 1 Nghị quyết 202/2025/QH15",
@@ -180,8 +244,16 @@
       "adminCenter": "Tỉnh Phú Thọ cũ (khu vực TP. Việt Trì cũ)",
       "areaKm2": 9361.38,
       "population": 4022638,
-      "formerProvinceIds": ["vinh-phuc", "hoa-binh", "phu-tho"],
-      "formerProvinceNames": ["Tỉnh Vĩnh Phúc", "Tỉnh Hòa Bình", "Tỉnh Phú Thọ"],
+      "formerProvinceIds": [
+        "vinh-phuc",
+        "hoa-binh",
+        "phu-tho"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Vĩnh Phúc",
+        "Tỉnh Hòa Bình",
+        "Tỉnh Phú Thọ"
+      ],
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 4 Điều 1 Nghị quyết 202/2025/QH15",
@@ -196,8 +268,14 @@
       "adminCenter": "Tỉnh Bắc Giang cũ (khu vực TP. Bắc Giang cũ)",
       "areaKm2": 4718.6,
       "population": 3619433,
-      "formerProvinceIds": ["bac-giang", "bac-ninh"],
-      "formerProvinceNames": ["Tỉnh Bắc Giang", "Tỉnh Bắc Ninh"],
+      "formerProvinceIds": [
+        "bac-giang",
+        "bac-ninh"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Bắc Giang",
+        "Tỉnh Bắc Ninh"
+      ],
       "region": "Đồng bằng sông Hồng",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 5 Điều 1 Nghị quyết 202/2025/QH15",
@@ -212,8 +290,14 @@
       "adminCenter": "Tỉnh Hưng Yên cũ (khu vực TP. Hưng Yên cũ)",
       "areaKm2": 2514.81,
       "population": 3567943,
-      "formerProvinceIds": ["thai-binh", "hung-yen"],
-      "formerProvinceNames": ["Tỉnh Thái Bình", "Tỉnh Hưng Yên"],
+      "formerProvinceIds": [
+        "thai-binh",
+        "hung-yen"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Thái Bình",
+        "Tỉnh Hưng Yên"
+      ],
       "region": "Đồng bằng sông Hồng",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 6 Điều 1 Nghị quyết 202/2025/QH15",
@@ -228,8 +312,16 @@
       "adminCenter": "Tỉnh Ninh Bình cũ (khu vực TP. Hoa Lư cũ)",
       "areaKm2": 3942.62,
       "population": 4412264,
-      "formerProvinceIds": ["ha-nam", "nam-dinh", "ninh-binh"],
-      "formerProvinceNames": ["Tỉnh Hà Nam", "Tỉnh Nam Định", "Tỉnh Ninh Bình"],
+      "formerProvinceIds": [
+        "ha-nam",
+        "nam-dinh",
+        "ninh-binh"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Hà Nam",
+        "Tỉnh Nam Định",
+        "Tỉnh Ninh Bình"
+      ],
       "region": "Đồng bằng sông Hồng",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 8 Điều 1 Nghị quyết 202/2025/QH15",
@@ -244,8 +336,12 @@
       "adminCenter": "Khu vực TP. Cao Bằng cũ",
       "areaKm2": 6700.39,
       "population": 573119,
-      "formerProvinceIds": ["cao-bang"],
-      "formerProvinceNames": ["Tỉnh Cao Bằng"],
+      "formerProvinceIds": [
+        "cao-bang"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Cao Bằng"
+      ],
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -260,8 +356,12 @@
       "adminCenter": "Khu vực TP. Lai Châu cũ",
       "areaKm2": 9068.73,
       "population": 512601,
-      "formerProvinceIds": ["lai-chau"],
-      "formerProvinceNames": ["Tỉnh Lai Châu"],
+      "formerProvinceIds": [
+        "lai-chau"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Lai Châu"
+      ],
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -276,8 +376,12 @@
       "adminCenter": "Khu vực TP. Điện Biên Phủ cũ",
       "areaKm2": 9539.93,
       "population": 673091,
-      "formerProvinceIds": ["dien-bien"],
-      "formerProvinceNames": ["Tỉnh Điện Biên"],
+      "formerProvinceIds": [
+        "dien-bien"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Điện Biên"
+      ],
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -292,8 +396,12 @@
       "adminCenter": "Khu vực TP. Sơn La cũ",
       "areaKm2": 14109.83,
       "population": 1404587,
-      "formerProvinceIds": ["son-la"],
-      "formerProvinceNames": ["Tỉnh Sơn La"],
+      "formerProvinceIds": [
+        "son-la"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Sơn La"
+      ],
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -308,8 +416,12 @@
       "adminCenter": "Khu vực TP. Lạng Sơn cũ",
       "areaKm2": 8310.18,
       "population": 881384,
-      "formerProvinceIds": ["lang-son"],
-      "formerProvinceNames": ["Tỉnh Lạng Sơn"],
+      "formerProvinceIds": [
+        "lang-son"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Lạng Sơn"
+      ],
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -324,8 +436,12 @@
       "adminCenter": "Khu vực TP. Hạ Long cũ",
       "areaKm2": 6207.93,
       "population": 1497447,
-      "formerProvinceIds": ["quang-ninh"],
-      "formerProvinceNames": ["Tỉnh Quảng Ninh"],
+      "formerProvinceIds": [
+        "quang-ninh"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Quảng Ninh"
+      ],
       "region": "Đồng bằng sông Hồng",
       "islandAdminNote": "Quản lý Đặc khu Vân Đồn và Đặc khu Cô Tô từ ngày 01/7/2025.",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -340,8 +456,12 @@
       "adminCenter": "Khu vực TP. Thanh Hóa cũ",
       "areaKm2": 11114.71,
       "population": 4324783,
-      "formerProvinceIds": ["thanh-hoa"],
-      "formerProvinceNames": ["Tỉnh Thanh Hóa"],
+      "formerProvinceIds": [
+        "thanh-hoa"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Thanh Hóa"
+      ],
       "region": "Bắc Trung Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -356,8 +476,12 @@
       "adminCenter": "Khu vực TP. Vinh cũ",
       "areaKm2": 16486.49,
       "population": 3831694,
-      "formerProvinceIds": ["nghe-an"],
-      "formerProvinceNames": ["Tỉnh Nghệ An"],
+      "formerProvinceIds": [
+        "nghe-an"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Nghệ An"
+      ],
       "region": "Bắc Trung Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -372,8 +496,12 @@
       "adminCenter": "Khu vực TP. Hà Tĩnh cũ",
       "areaKm2": 5994.45,
       "population": 1622901,
-      "formerProvinceIds": ["ha-tinh"],
-      "formerProvinceNames": ["Tỉnh Hà Tĩnh"],
+      "formerProvinceIds": [
+        "ha-tinh"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Hà Tĩnh"
+      ],
       "region": "Bắc Trung Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
@@ -388,8 +516,14 @@
       "adminCenter": "Tỉnh Quảng Bình cũ (khu vực TP. Đồng Hới cũ)",
       "areaKm2": 12700.0,
       "population": 1870845,
-      "formerProvinceIds": ["quang-binh", "quang-tri"],
-      "formerProvinceNames": ["Tỉnh Quảng Bình", "Tỉnh Quảng Trị"],
+      "formerProvinceIds": [
+        "quang-binh",
+        "quang-tri"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Quảng Bình",
+        "Tỉnh Quảng Trị"
+      ],
       "region": "Bắc Trung Bộ",
       "islandAdminNote": "Quản lý Đặc khu Cồn Cỏ từ ngày 01/7/2025.",
       "resolutionArticle": "Khoản 9 Điều 1 Nghị quyết 202/2025/QH15",
@@ -404,8 +538,14 @@
       "adminCenter": "Tỉnh Quảng Ngãi cũ (khu vực TP. Quảng Ngãi cũ)",
       "areaKm2": 14832.55,
       "population": 2161755,
-      "formerProvinceIds": ["kon-tum", "quang-ngai"],
-      "formerProvinceNames": ["Tỉnh Kon Tum", "Tỉnh Quảng Ngãi"],
+      "formerProvinceIds": [
+        "kon-tum",
+        "quang-ngai"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Kon Tum",
+        "Tỉnh Quảng Ngãi"
+      ],
       "region": "Duyên hải Nam Trung Bộ – Tây Nguyên",
       "islandAdminNote": "Quản lý Đặc khu Lý Sơn từ ngày 01/7/2025 (quê hương Đội Hoàng Sa xưa).",
       "resolutionArticle": "Khoản 11 Điều 1 Nghị quyết 202/2025/QH15",
@@ -420,8 +560,14 @@
       "adminCenter": "Tỉnh Bình Định cũ (khu vực TP. Quy Nhơn cũ)",
       "areaKm2": 21576.53,
       "population": 3583693,
-      "formerProvinceIds": ["binh-dinh", "gia-lai"],
-      "formerProvinceNames": ["Tỉnh Bình Định", "Tỉnh Gia Lai"],
+      "formerProvinceIds": [
+        "binh-dinh",
+        "gia-lai"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Bình Định",
+        "Tỉnh Gia Lai"
+      ],
       "region": "Duyên hải Nam Trung Bộ – Tây Nguyên",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 12 Điều 1 Nghị quyết 202/2025/QH15",
@@ -436,12 +582,18 @@
       "adminCenter": "Tỉnh Khánh Hòa cũ (khu vực TP. Nha Trang cũ)",
       "areaKm2": 8555.86,
       "population": 2243554,
-      "formerProvinceIds": ["ninh-thuan", "khanh-hoa"],
-      "formerProvinceNames": ["Tỉnh Ninh Thuận", "Tỉnh Khánh Hòa"],
+      "formerProvinceIds": [
+        "ninh-thuan",
+        "khanh-hoa"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Ninh Thuận",
+        "Tỉnh Khánh Hòa"
+      ],
       "region": "Duyên hải Nam Trung Bộ",
       "islandAdminNote": "Từ ngày 01/7/2025, đơn vị hành chính quản lý Quần đảo Trường Sa chuyển đổi mô hình từ huyện đảo thành Đặc khu Trường Sa trực thuộc tỉnh Khánh Hòa.",
       "resolutionArticle": "Khoản 13 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (Khoản 13 Điều 1), Nghị quyết 60-NQ/TW và Cổng TTĐT Chính phủ"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 13 Điều 1), Nghị quyết 60-NQ/TW và Nghị quyết 1667/NQ-UBTVQH15 (Đặc khu Trường Sa)."
     },
     {
       "id": "lam-dong",
@@ -452,8 +604,16 @@
       "adminCenter": "Tỉnh Lâm Đồng cũ (khu vực TP. Đà Lạt cũ)",
       "areaKm2": 24233.07,
       "population": 3872999,
-      "formerProvinceIds": ["dak-nong", "binh-thuan", "lam-dong"],
-      "formerProvinceNames": ["Tỉnh Đắk Nông", "Tỉnh Bình Thuận", "Tỉnh Lâm Đồng"],
+      "formerProvinceIds": [
+        "dak-nong",
+        "binh-thuan",
+        "lam-dong"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Đắk Nông",
+        "Tỉnh Bình Thuận",
+        "Tỉnh Lâm Đồng"
+      ],
       "region": "Tây Nguyên – Duyên hải Nam Trung Bộ",
       "islandAdminNote": "Quản lý Đặc khu Phú Quý từ ngày 01/7/2025.",
       "resolutionArticle": "Khoản 14 Điều 1 Nghị quyết 202/2025/QH15",
@@ -468,8 +628,14 @@
       "adminCenter": "Tỉnh Đắk Lắk cũ (khu vực TP. Buôn Ma Thuột cũ)",
       "areaKm2": 18096.4,
       "population": 3346853,
-      "formerProvinceIds": ["phu-yen", "dak-lak"],
-      "formerProvinceNames": ["Tỉnh Phú Yên", "Tỉnh Đắk Lắk"],
+      "formerProvinceIds": [
+        "phu-yen",
+        "dak-lak"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Phú Yên",
+        "Tỉnh Đắk Lắk"
+      ],
       "region": "Tây Nguyên – Duyên hải Nam Trung Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 15 Điều 1 Nghị quyết 202/2025/QH15",
@@ -484,8 +650,14 @@
       "adminCenter": "Tỉnh Đồng Nai cũ (khu vực TP. Biên Hòa cũ)",
       "areaKm2": 12737.18,
       "population": 4491408,
-      "formerProvinceIds": ["binh-phuoc", "dong-nai"],
-      "formerProvinceNames": ["Tỉnh Bình Phước", "Tỉnh Đồng Nai"],
+      "formerProvinceIds": [
+        "binh-phuoc",
+        "dong-nai"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Bình Phước",
+        "Tỉnh Đồng Nai"
+      ],
       "region": "Đông Nam Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 17 Điều 1 Nghị quyết 202/2025/QH15",
@@ -500,8 +672,14 @@
       "adminCenter": "Tỉnh Long An cũ (khu vực TP. Tân An cũ)",
       "areaKm2": 8536.44,
       "population": 3254170,
-      "formerProvinceIds": ["long-an", "tay-ninh"],
-      "formerProvinceNames": ["Tỉnh Long An", "Tỉnh Tây Ninh"],
+      "formerProvinceIds": [
+        "long-an",
+        "tay-ninh"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Long An",
+        "Tỉnh Tây Ninh"
+      ],
       "region": "Đông Nam Bộ – Tây Nam Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 18 Điều 1 Nghị quyết 202/2025/QH15",
@@ -516,8 +694,16 @@
       "adminCenter": "Tỉnh Vĩnh Long cũ (khu vực TP. Vĩnh Long cũ)",
       "areaKm2": 6296.2,
       "population": 4257581,
-      "formerProvinceIds": ["ben-tre", "tra-vinh", "vinh-long"],
-      "formerProvinceNames": ["Tỉnh Bến Tre", "Tỉnh Trà Vinh", "Tỉnh Vĩnh Long"],
+      "formerProvinceIds": [
+        "ben-tre",
+        "tra-vinh",
+        "vinh-long"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Bến Tre",
+        "Tỉnh Trà Vinh",
+        "Tỉnh Vĩnh Long"
+      ],
       "region": "Đồng bằng sông Cửu Long",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 20 Điều 1 Nghị quyết 202/2025/QH15",
@@ -532,8 +718,14 @@
       "adminCenter": "Tỉnh Tiền Giang cũ (khu vực TP. Mỹ Tho cũ)",
       "areaKm2": 5938.64,
       "population": 4370046,
-      "formerProvinceIds": ["tien-giang", "dong-thap"],
-      "formerProvinceNames": ["Tỉnh Tiền Giang", "Tỉnh Đồng Tháp"],
+      "formerProvinceIds": [
+        "tien-giang",
+        "dong-thap"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Tiền Giang",
+        "Tỉnh Đồng Tháp"
+      ],
       "region": "Đồng bằng sông Cửu Long",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 21 Điều 1 Nghị quyết 202/2025/QH15",
@@ -548,8 +740,14 @@
       "adminCenter": "Tỉnh Cà Mau cũ (khu vực TP. Cà Mau cũ)",
       "areaKm2": 7942.39,
       "population": 2606672,
-      "formerProvinceIds": ["bac-lieu", "ca-mau"],
-      "formerProvinceNames": ["Tỉnh Bạc Liêu", "Tỉnh Cà Mau"],
+      "formerProvinceIds": [
+        "bac-lieu",
+        "ca-mau"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Bạc Liêu",
+        "Tỉnh Cà Mau"
+      ],
       "region": "Đồng bằng sông Cửu Long",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 22 Điều 1 Nghị quyết 202/2025/QH15",
@@ -564,77 +762,587 @@
       "adminCenter": "Tỉnh Kiên Giang cũ (khu vực TP. Rạch Giá cũ)",
       "areaKm2": 9888.91,
       "population": 4952238,
-      "formerProvinceIds": ["kien-giang", "an-giang"],
-      "formerProvinceNames": ["Tỉnh Kiên Giang", "Tỉnh An Giang"],
+      "formerProvinceIds": [
+        "kien-giang",
+        "an-giang"
+      ],
+      "formerProvinceNames": [
+        "Tỉnh Kiên Giang",
+        "Tỉnh An Giang"
+      ],
       "region": "Đồng bằng sông Cửu Long",
       "islandAdminNote": "Quản lý Đặc khu Phú Quốc, Đặc khu Kiên Hải và Đặc khu Thổ Châu từ ngày 01/7/2025.",
       "resolutionArticle": "Khoản 23 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (Khoản 23 Điều 1) và Nghị quyết 60-NQ/TW"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 23 Điều 1), Nghị quyết 60-NQ/TW và Nghị quyết 1654/NQ-UBTVQH15 (Đặc khu Phú Quốc, Kiên Hải, Thổ Châu)."
     }
   ],
   "preMerger63": [
-    { "id": "ha-noi", "name": "Thành phố Hà Nội", "type": "Thành phố trực thuộc Trung ương", "region": "Đồng bằng sông Hồng", "mergedIntoId": "ha-noi", "mergedIntoName": "Thành phố Hà Nội", "unchanged": true },
-    { "id": "hue", "name": "Thành phố Huế", "type": "Thành phố trực thuộc Trung ương", "region": "Bắc Trung Bộ", "mergedIntoId": "hue", "mergedIntoName": "Thành phố Huế", "unchanged": true },
-    { "id": "hai-phong", "name": "Thành phố Hải Phòng", "type": "Thành phố trực thuộc Trung ương", "region": "Đồng bằng sông Hồng", "mergedIntoId": "hai-phong", "mergedIntoName": "Thành phố Hải Phòng", "unchanged": false },
-    { "id": "da-nang", "name": "Thành phố Đà Nẵng", "type": "Thành phố trực thuộc Trung ương", "region": "Duyên hải Nam Trung Bộ", "mergedIntoId": "da-nang", "mergedIntoName": "Thành phố Đà Nẵng", "unchanged": false },
-    { "id": "ho-chi-minh", "name": "Thành phố Hồ Chí Minh", "type": "Thành phố trực thuộc Trung ương", "region": "Đông Nam Bộ", "mergedIntoId": "ho-chi-minh", "mergedIntoName": "Thành phố Hồ Chí Minh", "unchanged": false },
-    { "id": "can-tho", "name": "Thành phố Cần Thơ", "type": "Thành phố trực thuộc Trung ương", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "can-tho", "mergedIntoName": "Thành phố Cần Thơ", "unchanged": false },
-    { "id": "ha-giang", "name": "Tỉnh Hà Giang", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "tuyen-quang", "mergedIntoName": "Tỉnh Tuyên Quang", "unchanged": false },
-    { "id": "tuyen-quang", "name": "Tỉnh Tuyên Quang", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "tuyen-quang", "mergedIntoName": "Tỉnh Tuyên Quang", "unchanged": false },
-    { "id": "cao-bang", "name": "Tỉnh Cao Bằng", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "cao-bang", "mergedIntoName": "Tỉnh Cao Bằng", "unchanged": true },
-    { "id": "bac-kan", "name": "Tỉnh Bắc Kạn", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "thai-nguyen", "mergedIntoName": "Tỉnh Thái Nguyên", "unchanged": false },
-    { "id": "thai-nguyen", "name": "Tỉnh Thái Nguyên", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "thai-nguyen", "mergedIntoName": "Tỉnh Thái Nguyên", "unchanged": false },
-    { "id": "lao-cai", "name": "Tỉnh Lào Cai", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "lao-cai", "mergedIntoName": "Tỉnh Lào Cai", "unchanged": false },
-    { "id": "yen-bai", "name": "Tỉnh Yên Bái", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "lao-cai", "mergedIntoName": "Tỉnh Lào Cai", "unchanged": false },
-    { "id": "dien-bien", "name": "Tỉnh Điện Biên", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "dien-bien", "mergedIntoName": "Tỉnh Điện Biên", "unchanged": true },
-    { "id": "lai-chau", "name": "Tỉnh Lai Châu", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "lai-chau", "mergedIntoName": "Tỉnh Lai Châu", "unchanged": true },
-    { "id": "son-la", "name": "Tỉnh Sơn La", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "son-la", "mergedIntoName": "Tỉnh Sơn La", "unchanged": true },
-    { "id": "hoa-binh", "name": "Tỉnh Hòa Bình", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "phu-tho", "mergedIntoName": "Tỉnh Phú Thọ", "unchanged": false },
-    { "id": "phu-tho", "name": "Tỉnh Phú Thọ", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "phu-tho", "mergedIntoName": "Tỉnh Phú Thọ", "unchanged": false },
-    { "id": "vinh-phuc", "name": "Tỉnh Vĩnh Phúc", "type": "Tỉnh", "region": "Đồng bằng sông Hồng", "mergedIntoId": "phu-tho", "mergedIntoName": "Tỉnh Phú Thọ", "unchanged": false },
-    { "id": "lang-son", "name": "Tỉnh Lạng Sơn", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "lang-son", "mergedIntoName": "Tỉnh Lạng Sơn", "unchanged": true },
-    { "id": "bac-giang", "name": "Tỉnh Bắc Giang", "type": "Tỉnh", "region": "Trung du và miền núi phía Bắc", "mergedIntoId": "bac-ninh", "mergedIntoName": "Tỉnh Bắc Ninh", "unchanged": false },
-    { "id": "bac-ninh", "name": "Tỉnh Bắc Ninh", "type": "Tỉnh", "region": "Đồng bằng sông Hồng", "mergedIntoId": "bac-ninh", "mergedIntoName": "Tỉnh Bắc Ninh", "unchanged": false },
-    { "id": "quang-ninh", "name": "Tỉnh Quảng Ninh", "type": "Tỉnh", "region": "Đồng bằng sông Hồng", "mergedIntoId": "quang-ninh", "mergedIntoName": "Tỉnh Quảng Ninh", "unchanged": true },
-    { "id": "hai-duong", "name": "Tỉnh Hải Dương", "type": "Tỉnh", "region": "Đồng bằng sông Hồng", "mergedIntoId": "hai-phong", "mergedIntoName": "Thành phố Hải Phòng", "unchanged": false },
-    { "id": "hung-yen", "name": "Tỉnh Hưng Yên", "type": "Tỉnh", "region": "Đồng bằng sông Hồng", "mergedIntoId": "hung-yen", "mergedIntoName": "Tỉnh Hưng Yên", "unchanged": false },
-    { "id": "thai-binh", "name": "Tỉnh Thái Bình", "type": "Tỉnh", "region": "Đồng bằng sông Hồng", "mergedIntoId": "hung-yen", "mergedIntoName": "Tỉnh Hưng Yên", "unchanged": false },
-    { "id": "ha-nam", "name": "Tỉnh Hà Nam", "type": "Tỉnh", "region": "Đồng bằng sông Hồng", "mergedIntoId": "ninh-binh", "mergedIntoName": "Tỉnh Ninh Bình", "unchanged": false },
-    { "id": "nam-dinh", "name": "Tỉnh Nam Định", "type": "Tỉnh", "region": "Đồng bằng sông Hồng", "mergedIntoId": "ninh-binh", "mergedIntoName": "Tỉnh Ninh Bình", "unchanged": false },
-    { "id": "ninh-binh", "name": "Tỉnh Ninh Bình", "type": "Tỉnh", "region": "Đồng bằng sông Hồng", "mergedIntoId": "ninh-binh", "mergedIntoName": "Tỉnh Ninh Bình", "unchanged": false },
-    { "id": "thanh-hoa", "name": "Tỉnh Thanh Hóa", "type": "Tỉnh", "region": "Bắc Trung Bộ", "mergedIntoId": "thanh-hoa", "mergedIntoName": "Tỉnh Thanh Hóa", "unchanged": true },
-    { "id": "nghe-an", "name": "Tỉnh Nghệ An", "type": "Tỉnh", "region": "Bắc Trung Bộ", "mergedIntoId": "nghe-an", "mergedIntoName": "Tỉnh Nghệ An", "unchanged": true },
-    { "id": "ha-tinh", "name": "Tỉnh Hà Tĩnh", "type": "Tỉnh", "region": "Bắc Trung Bộ", "mergedIntoId": "ha-tinh", "mergedIntoName": "Tỉnh Hà Tĩnh", "unchanged": true },
-    { "id": "quang-binh", "name": "Tỉnh Quảng Bình", "type": "Tỉnh", "region": "Bắc Trung Bộ", "mergedIntoId": "quang-tri", "mergedIntoName": "Tỉnh Quảng Trị", "unchanged": false },
-    { "id": "quang-tri", "name": "Tỉnh Quảng Trị", "type": "Tỉnh", "region": "Bắc Trung Bộ", "mergedIntoId": "quang-tri", "mergedIntoName": "Tỉnh Quảng Trị", "unchanged": false },
-    { "id": "quang-nam", "name": "Tỉnh Quảng Nam", "type": "Tỉnh", "region": "Duyên hải Nam Trung Bộ", "mergedIntoId": "da-nang", "mergedIntoName": "Thành phố Đà Nẵng", "unchanged": false },
-    { "id": "quang-ngai", "name": "Tỉnh Quảng Ngãi", "type": "Tỉnh", "region": "Duyên hải Nam Trung Bộ", "mergedIntoId": "quang-ngai", "mergedIntoName": "Tỉnh Quảng Ngãi", "unchanged": false },
-    { "id": "kon-tum", "name": "Tỉnh Kon Tum", "type": "Tỉnh", "region": "Tây Nguyên", "mergedIntoId": "quang-ngai", "mergedIntoName": "Tỉnh Quảng Ngãi", "unchanged": false },
-    { "id": "binh-dinh", "name": "Tỉnh Bình Định", "type": "Tỉnh", "region": "Duyên hải Nam Trung Bộ", "mergedIntoId": "gia-lai", "mergedIntoName": "Tỉnh Gia Lai", "unchanged": false },
-    { "id": "gia-lai", "name": "Tỉnh Gia Lai", "type": "Tỉnh", "region": "Tây Nguyên", "mergedIntoId": "gia-lai", "mergedIntoName": "Tỉnh Gia Lai", "unchanged": false },
-    { "id": "phu-yen", "name": "Tỉnh Phú Yên", "type": "Tỉnh", "region": "Duyên hải Nam Trung Bộ", "mergedIntoId": "dak-lak", "mergedIntoName": "Tỉnh Đắk Lắk", "unchanged": false },
-    { "id": "dak-lak", "name": "Tỉnh Đắk Lắk", "type": "Tỉnh", "region": "Tây Nguyên", "mergedIntoId": "dak-lak", "mergedIntoName": "Tỉnh Đắk Lắk", "unchanged": false },
-    { "id": "khanh-hoa", "name": "Tỉnh Khánh Hòa", "type": "Tỉnh", "region": "Duyên hải Nam Trung Bộ", "mergedIntoId": "khanh-hoa", "mergedIntoName": "Tỉnh Khánh Hòa", "unchanged": false },
-    { "id": "ninh-thuan", "name": "Tỉnh Ninh Thuận", "type": "Tỉnh", "region": "Duyên hải Nam Trung Bộ", "mergedIntoId": "khanh-hoa", "mergedIntoName": "Tỉnh Khánh Hòa", "unchanged": false },
-    { "id": "dak-nong", "name": "Tỉnh Đắk Nông", "type": "Tỉnh", "region": "Tây Nguyên", "mergedIntoId": "lam-dong", "mergedIntoName": "Tỉnh Lâm Đồng", "unchanged": false },
-    { "id": "lam-dong", "name": "Tỉnh Lâm Đồng", "type": "Tỉnh", "region": "Tây Nguyên", "mergedIntoId": "lam-dong", "mergedIntoName": "Tỉnh Lâm Đồng", "unchanged": false },
-    { "id": "binh-thuan", "name": "Tỉnh Bình Thuận", "type": "Tỉnh", "region": "Duyên hải Nam Trung Bộ", "mergedIntoId": "lam-dong", "mergedIntoName": "Tỉnh Lâm Đồng", "unchanged": false },
-    { "id": "binh-phuoc", "name": "Tỉnh Bình Phước", "type": "Tỉnh", "region": "Đông Nam Bộ", "mergedIntoId": "dong-nai", "mergedIntoName": "Tỉnh Đồng Nai", "unchanged": false },
-    { "id": "dong-nai", "name": "Tỉnh Đồng Nai", "type": "Tỉnh", "region": "Đông Nam Bộ", "mergedIntoId": "dong-nai", "mergedIntoName": "Tỉnh Đồng Nai", "unchanged": false },
-    { "id": "binh-duong", "name": "Tỉnh Bình Dương", "type": "Tỉnh", "region": "Đông Nam Bộ", "mergedIntoId": "ho-chi-minh", "mergedIntoName": "Thành phố Hồ Chí Minh", "unchanged": false },
-    { "id": "ba-ria-vung-tau", "name": "Tỉnh Bà Rịa – Vũng Tàu", "type": "Tỉnh", "region": "Đông Nam Bộ", "mergedIntoId": "ho-chi-minh", "mergedIntoName": "Thành phố Hồ Chí Minh", "unchanged": false },
-    { "id": "tay-ninh", "name": "Tỉnh Tây Ninh", "type": "Tỉnh", "region": "Đông Nam Bộ", "mergedIntoId": "tay-ninh", "mergedIntoName": "Tỉnh Tây Ninh", "unchanged": false },
-    { "id": "long-an", "name": "Tỉnh Long An", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "tay-ninh", "mergedIntoName": "Tỉnh Tây Ninh", "unchanged": false },
-    { "id": "tien-giang", "name": "Tỉnh Tiền Giang", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "dong-thap", "mergedIntoName": "Tỉnh Đồng Tháp", "unchanged": false },
-    { "id": "dong-thap", "name": "Tỉnh Đồng Tháp", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "dong-thap", "mergedIntoName": "Tỉnh Đồng Tháp", "unchanged": false },
-    { "id": "ben-tre", "name": "Tỉnh Bến Tre", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "vinh-long", "mergedIntoName": "Tỉnh Vĩnh Long", "unchanged": false },
-    { "id": "tra-vinh", "name": "Tỉnh Trà Vinh", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "vinh-long", "mergedIntoName": "Tỉnh Vĩnh Long", "unchanged": false },
-    { "id": "vinh-long", "name": "Tỉnh Vĩnh Long", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "vinh-long", "mergedIntoName": "Tỉnh Vĩnh Long", "unchanged": false },
-    { "id": "hau-giang", "name": "Tỉnh Hậu Giang", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "can-tho", "mergedIntoName": "Thành phố Cần Thơ", "unchanged": false },
-    { "id": "soc-trang", "name": "Tỉnh Sóc Trăng", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "can-tho", "mergedIntoName": "Thành phố Cần Thơ", "unchanged": false },
-    { "id": "an-giang", "name": "Tỉnh An Giang", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "an-giang", "mergedIntoName": "Tỉnh An Giang", "unchanged": false },
-    { "id": "kien-giang", "name": "Tỉnh Kiên Giang", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "an-giang", "mergedIntoName": "Tỉnh An Giang", "unchanged": false },
-    { "id": "bac-lieu", "name": "Tỉnh Bạc Liêu", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "ca-mau", "mergedIntoName": "Tỉnh Cà Mau", "unchanged": false },
-    { "id": "ca-mau", "name": "Tỉnh Cà Mau", "type": "Tỉnh", "region": "Đồng bằng sông Cửu Long", "mergedIntoId": "ca-mau", "mergedIntoName": "Tỉnh Cà Mau", "unchanged": false }
+    {
+      "id": "ha-noi",
+      "name": "Thành phố Hà Nội",
+      "type": "Thành phố trực thuộc Trung ương",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "ha-noi",
+      "mergedIntoName": "Thành phố Hà Nội",
+      "unchanged": true
+    },
+    {
+      "id": "hue",
+      "name": "Thành phố Huế",
+      "type": "Thành phố trực thuộc Trung ương",
+      "region": "Bắc Trung Bộ",
+      "mergedIntoId": "hue",
+      "mergedIntoName": "Thành phố Huế",
+      "unchanged": true
+    },
+    {
+      "id": "hai-phong",
+      "name": "Thành phố Hải Phòng",
+      "type": "Thành phố trực thuộc Trung ương",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "hai-phong",
+      "mergedIntoName": "Thành phố Hải Phòng",
+      "unchanged": false
+    },
+    {
+      "id": "da-nang",
+      "name": "Thành phố Đà Nẵng",
+      "type": "Thành phố trực thuộc Trung ương",
+      "region": "Duyên hải Nam Trung Bộ",
+      "mergedIntoId": "da-nang",
+      "mergedIntoName": "Thành phố Đà Nẵng",
+      "unchanged": false
+    },
+    {
+      "id": "ho-chi-minh",
+      "name": "Thành phố Hồ Chí Minh",
+      "type": "Thành phố trực thuộc Trung ương",
+      "region": "Đông Nam Bộ",
+      "mergedIntoId": "ho-chi-minh",
+      "mergedIntoName": "Thành phố Hồ Chí Minh",
+      "unchanged": false
+    },
+    {
+      "id": "can-tho",
+      "name": "Thành phố Cần Thơ",
+      "type": "Thành phố trực thuộc Trung ương",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "can-tho",
+      "mergedIntoName": "Thành phố Cần Thơ",
+      "unchanged": false
+    },
+    {
+      "id": "ha-giang",
+      "name": "Tỉnh Hà Giang",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "tuyen-quang",
+      "mergedIntoName": "Tỉnh Tuyên Quang",
+      "unchanged": false
+    },
+    {
+      "id": "tuyen-quang",
+      "name": "Tỉnh Tuyên Quang",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "tuyen-quang",
+      "mergedIntoName": "Tỉnh Tuyên Quang",
+      "unchanged": false
+    },
+    {
+      "id": "cao-bang",
+      "name": "Tỉnh Cao Bằng",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "cao-bang",
+      "mergedIntoName": "Tỉnh Cao Bằng",
+      "unchanged": true
+    },
+    {
+      "id": "bac-kan",
+      "name": "Tỉnh Bắc Kạn",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "thai-nguyen",
+      "mergedIntoName": "Tỉnh Thái Nguyên",
+      "unchanged": false
+    },
+    {
+      "id": "thai-nguyen",
+      "name": "Tỉnh Thái Nguyên",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "thai-nguyen",
+      "mergedIntoName": "Tỉnh Thái Nguyên",
+      "unchanged": false
+    },
+    {
+      "id": "lao-cai",
+      "name": "Tỉnh Lào Cai",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "lao-cai",
+      "mergedIntoName": "Tỉnh Lào Cai",
+      "unchanged": false
+    },
+    {
+      "id": "yen-bai",
+      "name": "Tỉnh Yên Bái",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "lao-cai",
+      "mergedIntoName": "Tỉnh Lào Cai",
+      "unchanged": false
+    },
+    {
+      "id": "dien-bien",
+      "name": "Tỉnh Điện Biên",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "dien-bien",
+      "mergedIntoName": "Tỉnh Điện Biên",
+      "unchanged": true
+    },
+    {
+      "id": "lai-chau",
+      "name": "Tỉnh Lai Châu",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "lai-chau",
+      "mergedIntoName": "Tỉnh Lai Châu",
+      "unchanged": true
+    },
+    {
+      "id": "son-la",
+      "name": "Tỉnh Sơn La",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "son-la",
+      "mergedIntoName": "Tỉnh Sơn La",
+      "unchanged": true
+    },
+    {
+      "id": "hoa-binh",
+      "name": "Tỉnh Hòa Bình",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "phu-tho",
+      "mergedIntoName": "Tỉnh Phú Thọ",
+      "unchanged": false
+    },
+    {
+      "id": "phu-tho",
+      "name": "Tỉnh Phú Thọ",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "phu-tho",
+      "mergedIntoName": "Tỉnh Phú Thọ",
+      "unchanged": false
+    },
+    {
+      "id": "vinh-phuc",
+      "name": "Tỉnh Vĩnh Phúc",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "phu-tho",
+      "mergedIntoName": "Tỉnh Phú Thọ",
+      "unchanged": false
+    },
+    {
+      "id": "lang-son",
+      "name": "Tỉnh Lạng Sơn",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "lang-son",
+      "mergedIntoName": "Tỉnh Lạng Sơn",
+      "unchanged": true
+    },
+    {
+      "id": "bac-giang",
+      "name": "Tỉnh Bắc Giang",
+      "type": "Tỉnh",
+      "region": "Trung du và miền núi phía Bắc",
+      "mergedIntoId": "bac-ninh",
+      "mergedIntoName": "Tỉnh Bắc Ninh",
+      "unchanged": false
+    },
+    {
+      "id": "bac-ninh",
+      "name": "Tỉnh Bắc Ninh",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "bac-ninh",
+      "mergedIntoName": "Tỉnh Bắc Ninh",
+      "unchanged": false
+    },
+    {
+      "id": "quang-ninh",
+      "name": "Tỉnh Quảng Ninh",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "quang-ninh",
+      "mergedIntoName": "Tỉnh Quảng Ninh",
+      "unchanged": true
+    },
+    {
+      "id": "hai-duong",
+      "name": "Tỉnh Hải Dương",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "hai-phong",
+      "mergedIntoName": "Thành phố Hải Phòng",
+      "unchanged": false
+    },
+    {
+      "id": "hung-yen",
+      "name": "Tỉnh Hưng Yên",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "hung-yen",
+      "mergedIntoName": "Tỉnh Hưng Yên",
+      "unchanged": false
+    },
+    {
+      "id": "thai-binh",
+      "name": "Tỉnh Thái Bình",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "hung-yen",
+      "mergedIntoName": "Tỉnh Hưng Yên",
+      "unchanged": false
+    },
+    {
+      "id": "ha-nam",
+      "name": "Tỉnh Hà Nam",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "ninh-binh",
+      "mergedIntoName": "Tỉnh Ninh Bình",
+      "unchanged": false
+    },
+    {
+      "id": "nam-dinh",
+      "name": "Tỉnh Nam Định",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "ninh-binh",
+      "mergedIntoName": "Tỉnh Ninh Bình",
+      "unchanged": false
+    },
+    {
+      "id": "ninh-binh",
+      "name": "Tỉnh Ninh Bình",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Hồng",
+      "mergedIntoId": "ninh-binh",
+      "mergedIntoName": "Tỉnh Ninh Bình",
+      "unchanged": false
+    },
+    {
+      "id": "thanh-hoa",
+      "name": "Tỉnh Thanh Hóa",
+      "type": "Tỉnh",
+      "region": "Bắc Trung Bộ",
+      "mergedIntoId": "thanh-hoa",
+      "mergedIntoName": "Tỉnh Thanh Hóa",
+      "unchanged": true
+    },
+    {
+      "id": "nghe-an",
+      "name": "Tỉnh Nghệ An",
+      "type": "Tỉnh",
+      "region": "Bắc Trung Bộ",
+      "mergedIntoId": "nghe-an",
+      "mergedIntoName": "Tỉnh Nghệ An",
+      "unchanged": true
+    },
+    {
+      "id": "ha-tinh",
+      "name": "Tỉnh Hà Tĩnh",
+      "type": "Tỉnh",
+      "region": "Bắc Trung Bộ",
+      "mergedIntoId": "ha-tinh",
+      "mergedIntoName": "Tỉnh Hà Tĩnh",
+      "unchanged": true
+    },
+    {
+      "id": "quang-binh",
+      "name": "Tỉnh Quảng Bình",
+      "type": "Tỉnh",
+      "region": "Bắc Trung Bộ",
+      "mergedIntoId": "quang-tri",
+      "mergedIntoName": "Tỉnh Quảng Trị",
+      "unchanged": false
+    },
+    {
+      "id": "quang-tri",
+      "name": "Tỉnh Quảng Trị",
+      "type": "Tỉnh",
+      "region": "Bắc Trung Bộ",
+      "mergedIntoId": "quang-tri",
+      "mergedIntoName": "Tỉnh Quảng Trị",
+      "unchanged": false
+    },
+    {
+      "id": "quang-nam",
+      "name": "Tỉnh Quảng Nam",
+      "type": "Tỉnh",
+      "region": "Duyên hải Nam Trung Bộ",
+      "mergedIntoId": "da-nang",
+      "mergedIntoName": "Thành phố Đà Nẵng",
+      "unchanged": false
+    },
+    {
+      "id": "quang-ngai",
+      "name": "Tỉnh Quảng Ngãi",
+      "type": "Tỉnh",
+      "region": "Duyên hải Nam Trung Bộ",
+      "mergedIntoId": "quang-ngai",
+      "mergedIntoName": "Tỉnh Quảng Ngãi",
+      "unchanged": false
+    },
+    {
+      "id": "kon-tum",
+      "name": "Tỉnh Kon Tum",
+      "type": "Tỉnh",
+      "region": "Tây Nguyên",
+      "mergedIntoId": "quang-ngai",
+      "mergedIntoName": "Tỉnh Quảng Ngãi",
+      "unchanged": false
+    },
+    {
+      "id": "binh-dinh",
+      "name": "Tỉnh Bình Định",
+      "type": "Tỉnh",
+      "region": "Duyên hải Nam Trung Bộ",
+      "mergedIntoId": "gia-lai",
+      "mergedIntoName": "Tỉnh Gia Lai",
+      "unchanged": false
+    },
+    {
+      "id": "gia-lai",
+      "name": "Tỉnh Gia Lai",
+      "type": "Tỉnh",
+      "region": "Tây Nguyên",
+      "mergedIntoId": "gia-lai",
+      "mergedIntoName": "Tỉnh Gia Lai",
+      "unchanged": false
+    },
+    {
+      "id": "phu-yen",
+      "name": "Tỉnh Phú Yên",
+      "type": "Tỉnh",
+      "region": "Duyên hải Nam Trung Bộ",
+      "mergedIntoId": "dak-lak",
+      "mergedIntoName": "Tỉnh Đắk Lắk",
+      "unchanged": false
+    },
+    {
+      "id": "dak-lak",
+      "name": "Tỉnh Đắk Lắk",
+      "type": "Tỉnh",
+      "region": "Tây Nguyên",
+      "mergedIntoId": "dak-lak",
+      "mergedIntoName": "Tỉnh Đắk Lắk",
+      "unchanged": false
+    },
+    {
+      "id": "khanh-hoa",
+      "name": "Tỉnh Khánh Hòa",
+      "type": "Tỉnh",
+      "region": "Duyên hải Nam Trung Bộ",
+      "mergedIntoId": "khanh-hoa",
+      "mergedIntoName": "Tỉnh Khánh Hòa",
+      "unchanged": false
+    },
+    {
+      "id": "ninh-thuan",
+      "name": "Tỉnh Ninh Thuận",
+      "type": "Tỉnh",
+      "region": "Duyên hải Nam Trung Bộ",
+      "mergedIntoId": "khanh-hoa",
+      "mergedIntoName": "Tỉnh Khánh Hòa",
+      "unchanged": false
+    },
+    {
+      "id": "dak-nong",
+      "name": "Tỉnh Đắk Nông",
+      "type": "Tỉnh",
+      "region": "Tây Nguyên",
+      "mergedIntoId": "lam-dong",
+      "mergedIntoName": "Tỉnh Lâm Đồng",
+      "unchanged": false
+    },
+    {
+      "id": "lam-dong",
+      "name": "Tỉnh Lâm Đồng",
+      "type": "Tỉnh",
+      "region": "Tây Nguyên",
+      "mergedIntoId": "lam-dong",
+      "mergedIntoName": "Tỉnh Lâm Đồng",
+      "unchanged": false
+    },
+    {
+      "id": "binh-thuan",
+      "name": "Tỉnh Bình Thuận",
+      "type": "Tỉnh",
+      "region": "Duyên hải Nam Trung Bộ",
+      "mergedIntoId": "lam-dong",
+      "mergedIntoName": "Tỉnh Lâm Đồng",
+      "unchanged": false
+    },
+    {
+      "id": "binh-phuoc",
+      "name": "Tỉnh Bình Phước",
+      "type": "Tỉnh",
+      "region": "Đông Nam Bộ",
+      "mergedIntoId": "dong-nai",
+      "mergedIntoName": "Tỉnh Đồng Nai",
+      "unchanged": false
+    },
+    {
+      "id": "dong-nai",
+      "name": "Tỉnh Đồng Nai",
+      "type": "Tỉnh",
+      "region": "Đông Nam Bộ",
+      "mergedIntoId": "dong-nai",
+      "mergedIntoName": "Tỉnh Đồng Nai",
+      "unchanged": false
+    },
+    {
+      "id": "binh-duong",
+      "name": "Tỉnh Bình Dương",
+      "type": "Tỉnh",
+      "region": "Đông Nam Bộ",
+      "mergedIntoId": "ho-chi-minh",
+      "mergedIntoName": "Thành phố Hồ Chí Minh",
+      "unchanged": false
+    },
+    {
+      "id": "ba-ria-vung-tau",
+      "name": "Tỉnh Bà Rịa – Vũng Tàu",
+      "type": "Tỉnh",
+      "region": "Đông Nam Bộ",
+      "mergedIntoId": "ho-chi-minh",
+      "mergedIntoName": "Thành phố Hồ Chí Minh",
+      "unchanged": false
+    },
+    {
+      "id": "tay-ninh",
+      "name": "Tỉnh Tây Ninh",
+      "type": "Tỉnh",
+      "region": "Đông Nam Bộ",
+      "mergedIntoId": "tay-ninh",
+      "mergedIntoName": "Tỉnh Tây Ninh",
+      "unchanged": false
+    },
+    {
+      "id": "long-an",
+      "name": "Tỉnh Long An",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "tay-ninh",
+      "mergedIntoName": "Tỉnh Tây Ninh",
+      "unchanged": false
+    },
+    {
+      "id": "tien-giang",
+      "name": "Tỉnh Tiền Giang",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "dong-thap",
+      "mergedIntoName": "Tỉnh Đồng Tháp",
+      "unchanged": false
+    },
+    {
+      "id": "dong-thap",
+      "name": "Tỉnh Đồng Tháp",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "dong-thap",
+      "mergedIntoName": "Tỉnh Đồng Tháp",
+      "unchanged": false
+    },
+    {
+      "id": "ben-tre",
+      "name": "Tỉnh Bến Tre",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "vinh-long",
+      "mergedIntoName": "Tỉnh Vĩnh Long",
+      "unchanged": false
+    },
+    {
+      "id": "tra-vinh",
+      "name": "Tỉnh Trà Vinh",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "vinh-long",
+      "mergedIntoName": "Tỉnh Vĩnh Long",
+      "unchanged": false
+    },
+    {
+      "id": "vinh-long",
+      "name": "Tỉnh Vĩnh Long",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "vinh-long",
+      "mergedIntoName": "Tỉnh Vĩnh Long",
+      "unchanged": false
+    },
+    {
+      "id": "hau-giang",
+      "name": "Tỉnh Hậu Giang",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "can-tho",
+      "mergedIntoName": "Thành phố Cần Thơ",
+      "unchanged": false
+    },
+    {
+      "id": "soc-trang",
+      "name": "Tỉnh Sóc Trăng",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "can-tho",
+      "mergedIntoName": "Thành phố Cần Thơ",
+      "unchanged": false
+    },
+    {
+      "id": "an-giang",
+      "name": "Tỉnh An Giang",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "an-giang",
+      "mergedIntoName": "Tỉnh An Giang",
+      "unchanged": false
+    },
+    {
+      "id": "kien-giang",
+      "name": "Tỉnh Kiên Giang",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "an-giang",
+      "mergedIntoName": "Tỉnh An Giang",
+      "unchanged": false
+    },
+    {
+      "id": "bac-lieu",
+      "name": "Tỉnh Bạc Liêu",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "ca-mau",
+      "mergedIntoName": "Tỉnh Cà Mau",
+      "unchanged": false
+    },
+    {
+      "id": "ca-mau",
+      "name": "Tỉnh Cà Mau",
+      "type": "Tỉnh",
+      "region": "Đồng bằng sông Cửu Long",
+      "mergedIntoId": "ca-mau",
+      "mergedIntoName": "Tỉnh Cà Mau",
+      "unchanged": false
+    }
   ]
 }

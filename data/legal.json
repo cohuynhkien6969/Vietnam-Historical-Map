@@ -3,44 +3,123 @@
   "tagline": "Bản đồ tương tác lịch sử Việt Nam mã nguồn mở, phi lợi nhuận, dành cho cộng đồng",
   "isFreeCommunity": true,
   "repositoryUrl": "https://github.com/cohuynhkien6969/Vietnam-Historical-Map",
-  "licenseSummary": "Mã nguồn MIT · Nội dung gốc CC BY-SA 4.0 · Bản đồ nền & 34 tỉnh/TP từ Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (CC BY 4.0).",
-  "shortBanner": "Nguồn nền & 34 tỉnh: Cục Đo đạc, Bản đồ & TTĐL VN (CC BY 4.0) · 63 tỉnh cũ chờ cấp dữ liệu VNSDI",
-  "sovereigntyStatement": "Dự án khẳng định chủ quyền Việt Nam đối với Quần đảo Hoàng Sa (Đặc khu Hoàng Sa, TP. Đà Nẵng) và Quần đảo Trường Sa (Đặc khu Trường Sa, tỉnh Khánh Hòa), thể hiện đầy đủ đất liền Việt Nam và Biển Đông từ bản đồ tỷ lệ 1:9.000.000 (CC BY 4.0) của Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam.",
+  "licenseSummary": "Mã nguồn MIT · Nội dung tự biên soạn CC BY-SA 4.0 · Bản đồ nền & 34 tỉnh/TP từ Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (CC BY 4.0).",
+  "shortBanner": "Nguồn nền & 34 tỉnh: Cục Đo đạc, Bản đồ & TTĐL VN (CC BY 4.0) · 63 tỉnh cũ tra cứu danh sách theo NQ 202/2025/QH15",
+  "sovereigntyStatement": "Dự án khẳng định chủ quyền Việt Nam đối với Quần đảo Hoàng Sa (Đặc khu Hoàng Sa, TP. Đà Nẵng) và Quần đảo Trường Sa (Đặc khu Trường Sa, tỉnh Khánh Hòa), thể hiện đầy đủ đất liền Việt Nam và Biển Đông từ Bản đồ hành chính Việt Nam 2025 tỷ lệ 1:9.000.000 (CC BY 4.0) của Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam.",
+  "mapAttribution": {
+    "sourceTitle": "Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (HCVN_9tr_2025)",
+    "publisher": "Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (Bộ Nông nghiệp và Môi trường)",
+    "sourceUrl": "https://dulieu.mae.gov.vn/downloads/01a17658-5a97-763b-a0d0-a94a6c720c35",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changesMade": "Trích xuất lớp địa phận 34 đơn vị hành chính cấp tỉnh trên đất liền và lớp nền quốc gia/lân cận từ tệp PDF gốc; chuyển đổi từ hệ tọa độ trang in VN-2000 Lambert Conformal Conic sang WGS84 [lng, lat], gán mã định danh theo Nghị quyết 202/2025/QH15, giản lược đỉnh và tính tọa độ nhãn cho SVG.",
+    "noEndorsement": "Việc ghi công nguồn CC BY 4.0 không hàm ý Bộ Nông nghiệp và Môi trường hay Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam chứng thực, tài trợ hoặc xác nhận dự án này."
+  },
+  "legalReferences": [
+    {
+      "id": "mae-hcvn-2025",
+      "title": "Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (HCVN_9tr_2025 — CC BY 4.0)",
+      "publisher": "Cổng dữ liệu mở Bộ Nông nghiệp và Môi trường",
+      "url": "https://dulieu.mae.gov.vn/downloads/01a17658-5a97-763b-a0d0-a94a6c720c35"
+    },
+    {
+      "id": "cc-by-4",
+      "title": "Giấy phép Creative Commons Ghi công 4.0 Quốc tế (CC BY 4.0)",
+      "publisher": "Creative Commons",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "cc-by-sa-4",
+      "title": "Giấy phép Creative Commons Ghi công – Chia sẻ tương tự 4.0 Quốc tế (CC BY-SA 4.0)",
+      "publisher": "Creative Commons",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "nq-202-2025",
+      "title": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 về sắp xếp đơn vị hành chính cấp tỉnh (bản ký số PDF)",
+      "publisher": "Quốc hội khóa XV · Cổng TTĐT Chính phủ",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf"
+    },
+    {
+      "id": "luat-do-dac-ban-do",
+      "title": "Luật Đo đạc và bản đồ (Văn bản hợp nhất 70/VBHN-VPQH)",
+      "publisher": "Văn phòng Quốc hội · Cổng TTĐT Chính phủ",
+      "url": "https://chinhphu.vn/?docid=217343&pageid=27160"
+    },
+    {
+      "id": "tt-bien-gioi-lanh-tho",
+      "title": "Quy định kỹ thuật thể hiện đường biên giới quốc gia, chủ quyền lãnh thổ (103/2026/VBHN-TT-BNNMT)",
+      "publisher": "Bộ Nông nghiệp và Môi trường · Cổng TTĐT Chính phủ",
+      "url": "https://vanban.chinhphu.vn/?docid=220164&orggroupid=4&pageid=27160"
+    },
+    {
+      "id": "luat-bien-2012",
+      "title": "Luật Biển Việt Nam số 18/2012/QH13 ngày 21/6/2012",
+      "publisher": "Quốc hội khóa XIII · Cổng TTĐT Chính phủ",
+      "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=163056"
+    },
+    {
+      "id": "luat-shtt",
+      "title": "Luật Sở hữu trí tuệ (Văn bản hợp nhất — Điều 15 & Điều 25)",
+      "publisher": "Văn phòng Quốc hội · Cổng TTĐT Chính phủ",
+      "url": "https://vanban.chinhphu.vn/?classid=2629&docid=219876&orggroupid=1&pageid=27160"
+    }
+  ],
+  "issueLabels": {
+    "historical-correction": [
+      "dinh-chinh-su-lieu",
+      "can-kiem-chung"
+    ],
+    "place-addition": [
+      "bo-sung-tu-lieu",
+      "dia-danh",
+      "can-kiem-chung"
+    ],
+    "campaign-proposal": [
+      "bo-sung-tu-lieu",
+      "chien-dich",
+      "can-kiem-chung"
+    ],
+    "map-sovereignty": [
+      "ban-do-ky-thuat",
+      "chu-quyen"
+    ]
+  },
   "fullDisclaimerSections": [
     {
       "id": "sovereignty-commitment",
-      "heading": "1. Phạm vi sử dụng & Phiên bản phục vụ thẩm định VNSDI",
-      "body": "Đây là dự án giáo dục lịch sử Việt Nam phi lợi nhuận, công khai trực tuyến phục vụ tra cứu học tập và làm hồ sơ giới thiệu sản phẩm đăng ký sử dụng dữ liệu trên Cổng VNSDI. Không sử dụng thay thế bản đồ hành chính pháp lý chính thức hoặc phục vụ dẫn đường."
+      "heading": "1. Phạm vi sử dụng & Miễn trừ bản đồ hành chính pháp lý",
+      "body": "Đại Việt Sử Đồ là dự án giáo dục lịch sử Việt Nam mã nguồn mở, phi lợi nhuận, công khai trên web để phục vụ tra cứu học tập và làm hồ sơ giới thiệu khi đăng ký dữ liệu vector bổ sung qua Cổng VNSDI. Bản đồ trên trang chỉ phục vụ mục đích học tập – trực quan hóa lịch sử, không thay thế bản đồ hành chính pháp lý chính thức của cơ quan Nhà nước và không dùng cho mục đích dẫn đường."
     },
     {
       "id": "historical-vs-modern",
-      "heading": "2. Nguồn bản đồ CC BY 4.0, 34 tỉnh mới & danh sách 63 tỉnh cũ",
-      "body": "Lớp đất liền quốc gia, vùng lân cận nền và ranh giới 34 đơn vị hành chính cấp tỉnh từ 01/7/2025 được trích xuất, chuyển đổi từ hệ tọa độ trang PDF VN-2000 sang WGS84 dựa trên tác phẩm 'Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000' (Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam, giấy phép CC BY 4.0). Các vùng màu 13 thời kỳ lịch sử và giới tuyến quân sự tạm thời 1954 mang tính ước lệ học thuật. Lớp 63 tỉnh trước sắp xếp giữ ở dạng tra cứu danh sách theo Nghị quyết 202/2025/QH15 trong khi chờ VNSDI cấp quyền dữ liệu đa giác."
+      "heading": "2. Ghi công nguồn bản đồ CC BY 4.0, 34 tỉnh mới & danh sách 63 tỉnh cũ",
+      "body": "Lớp đất liền Việt Nam, vùng lân cận nền và ranh giới 34 đơn vị hành chính cấp tỉnh từ 01/7/2025 được trích xuất, chuyển đổi từ hệ tọa độ trang in PDF VN-2000 Lambert Conformal Conic sang WGS84 dựa trên tác phẩm 'Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (HCVN_9tr_2025)' do Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (Bộ Nông nghiệp và Môi trường) phát hành theo giấy phép CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Việc ghi công này không hàm ý cơ quan phát hành chứng thực, tài trợ hay xác nhận dự án. Các vùng màu 13 thời kỳ lịch sử và giới tuyến quân sự tạm thời 1954 mang tính minh họa ước lệ học thuật. Danh sách đối chiếu 63 tỉnh trước sắp xếp căn cứ theo Nghị quyết 202/2025/QH15 (Điều 15 Luật Sở hữu trí tuệ) và được giữ ở dạng bảng tra cứu trong khi chờ VNSDI cấp quyền dữ liệu đa giác."
     },
     {
       "id": "sources-and-academic",
-      "heading": "3. Sử liệu và tác phẩm",
-      "body": "Mục đọc thêm chỉ nêu thông tin thư mục. Quyền đối với nguyên tác, bản dịch, bản chú giải và ấn bản cần được xác định riêng. Ghi nguồn hoặc sử dụng cho giáo dục không tự cấp quyền sao chép và chia sẻ lại."
+      "heading": "3. Sử liệu, văn bản pháp luật và thư mục tác phẩm",
+      "body": "Số liệu sắp xếp đơn vị hành chính trích xuất từ văn bản quy phạm pháp luật (không thuộc đối tượng bảo hộ quyền tác giả theo Điều 15 Luật Sở hữu trí tuệ). Phần biên niên lịch sử và chiến dịch được dự án tự biên soạn tóm tắt dựa trên chính sử và nguồn công khai có ghi rõ xuất xứ. Mục đọc thêm của 33 địa danh chỉ lưu thông tin thư mục (tên tác phẩm, tác giả, nguồn tra cứu), không sao chép nguyên văn tác phẩm hay bản dịch còn thời hạn bảo hộ."
     },
     {
       "id": "free-community-license",
-      "heading": "4. Giấy phép và mục tiêu",
-      "body": "Dự án mã nguồn mở, miễn phí và phi lợi nhuận. MIT áp dụng cho mã do dự án có quyền cấp phép. CC BY-SA 4.0 áp dụng cho phần nội dung gốc do dự án có quyền cấp phép, cho phép cả sử dụng thương mại theo điều kiện giấy phép. Tư liệu bên thứ ba và dữ liệu thuộc phạm vi công cộng được loại trừ."
+      "heading": "4. Giấy phép mở và phạm vi áp dụng",
+      "body": "Dự án phát hành miễn phí và phi lợi nhuận. Giấy phép MIT áp dụng cho mã nguồn do dự án sáng tạo; CC BY-SA 4.0 áp dụng cho phần nội dung biên soạn gốc do dự án có quyền cấp phép. Cả hai giấy phép này cho phép tái sử dụng (kể cả mục đích thương mại) nếu tuân thủ đầy đủ điều kiện ghi công và chia sẻ tương tự. Phần hình học chuyển đổi từ bản đồ của Bộ Nông nghiệp và Môi trường giữ nguyên điều khoản CC BY 4.0; các tài nguyên và phông chữ bên thứ ba tuân theo giấy phép riêng."
     },
     {
       "id": "offline-privacy",
-      "heading": "5. Dữ liệu khi truy cập và góp ý",
-      "body": "Ứng dụng đọc dữ liệu từ các tệp đi kèm. Trang có thể tải phông từ Google Fonts. Khi dùng GitHub Pages, GitHub ghi nhận địa chỉ IP phục vụ bảo mật. Nút mở GitHub chuyển nội dung góp ý và biệt danh trong đường dẫn đến GitHub trước khi đăng. Issue đã đăng là công khai. Tránh thông tin cá nhân, tài liệu mật và bản sao chưa được phép."
+      "heading": "5. Dữ liệu truy cập và quyền riêng tư khi góp ý",
+      "body": "Ứng dụng đọc toàn bộ dữ liệu bản đồ và lịch sử từ các tệp JSON cục bộ đi kèm (không gọi máy chủ bản đồ nền bên thứ ba, không chứa 'Đường lưỡi bò'). Trang có thể tải phông chữ Be Vietnam Pro và Cormorant Garamond từ Google Fonts (SIL OFL 1.1) kèm phông hệ thống dự phòng. Khi lưu trữ trên GitHub Pages, GitHub ghi nhận địa chỉ IP theo chính sách bảo mật nền tảng. Nút mở GitHub Issue sẽ chuyển nội dung góp ý vào trang tạo Issue công khai trên GitHub — vui lòng không đưa thông tin cá nhân, tài liệu mật hoặc bản sao chưa rõ bản quyền."
     }
   ],
   "contributionGuide": {
-    "intro": "Hãy mô tả bằng lời của Bạn và dẫn đến tài liệu gốc. Chỉ gửi nội dung Bạn có quyền công khai.",
+    "intro": "Hãy mô tả bằng lời của Bạn và dẫn liên kết trực tiếp tới tài liệu hoặc văn bản gốc. Chỉ gửi nội dung Bạn có quyền công khai.",
     "rules": [
-      "Ghi rõ nguồn trích dẫn có thể kiểm chứng (chính sử, sách chuyên khảo, văn bản cơ quan Nhà nước, bảo tàng hoặc hồ sơ UNESCO).",
-      "Tuân thủ đầy đủ quy định về chủ quyền lãnh thổ Việt Nam đối với đất liền, Hoàng Sa, Trường Sa và Biển Đông; không gửi dữ liệu có yếu tố 'Đường lưỡi bò'.",
-      "Khi đề xuất địa danh hoặc điểm dừng chiến dịch, vui lòng kèm tên hiện đại, tỉnh/thành phố và tọa độ chuẩn [kinh độ, vĩ độ] nếu có.",
+      "Ghi rõ nguồn trích dẫn kiểm chứng được kèm liên kết trực tiếp tới văn bản/bài viết gốc (không chỉ dẫn trang chủ chung chung); với sách in chính sử, ghi rõ tên sách, tác giả/cơ quan biên soạn, nhà xuất bản, tập/quyển.",
+      "Tuân thủ đầy đủ quy định về chủ quyền lãnh thổ Việt Nam đối với đất liền, Đặc khu Hoàng Sa (TP. Đà Nẵng), Đặc khu Trường Sa (tỉnh Khánh Hòa) và Biển Đông; không gửi dữ liệu có yếu tố 'Đường lưỡi bò'.",
+      "Khi đề xuất địa danh hoặc điểm dừng chiến dịch, vui lòng kèm đơn vị hành chính hiện đại (sau 01/7/2025) và tọa độ chuẩn WGS84 [kinh độ, vĩ độ] nếu có.",
       "Trình bày khách quan bằng tiếng Việt chuẩn mực; phân biệt rõ giữa chính sử, khảo cổ học và truyền thuyết dân gian.",
-      "Với tài liệu bên thứ ba, ghi rõ tác giả, ấn bản, giấy phép và bằng chứng cho phép chia sẻ lại. Nếu chưa rõ quyền, chỉ dẫn nguồn. Dự án sẽ xác minh quyền trước khi đưa vào bản phát hành."
+      "Không gửi bản sao dữ liệu địa giới cấm phân phối lại hay trích đoạn văn bản còn bản quyền. Với dữ liệu bên thứ ba, nêu rõ chủ thể quyền, URL trang dữ liệu trực tiếp và giấy phép cho phép phân phối lại."
     ],
     "categories": [
       {
@@ -80,11 +159,12 @@
         ]
       }
     ],
-    "feedbackNotice": "Mở GitHub sẽ chuyển nội dung và biệt danh trong URL. Issue công khai khi Bạn đăng. Không gửi dữ liệu cá nhân hay bản sao chưa rõ quyền."
+    "feedbackNotice": "Bấm 'Mở trang Góp ý trên GitHub' sẽ điền sẵn nội dung vào trang tạo Issue công khai tại kho Vietnam-Historical-Map. Không gửi thông tin cá nhân hay bản sao chưa rõ quyền."
   },
   "communityPrinciples": [
-    "Mã nguồn mở, phi lợi nhuận, phục vụ giáo dục lịch sử Việt Nam.",
-    "Kiểm tra độ chính xác, quyền sử dụng và quyền phân phối lại trước khi phát hành.",
-    "Ưu tiên tiếp nhận đính chính về chủ quyền, bản quyền và sử liệu."
+    "Mã nguồn mở, phi lợi nhuận, phục vụ giáo dục và tra cứu lịch sử Việt Nam.",
+    "Thể hiện chuẩn xác chủ quyền Việt Nam đối với đất liền, Quần đảo Hoàng Sa, Quần đảo Trường Sa và Biển Đông.",
+    "Kiểm chứng nguồn trực tiếp, quyền sử dụng và nghĩa vụ ghi công trước khi phát hành công khai.",
+    "Ưu tiên tiếp nhận đính chính về chủ quyền, bản quyền và độ chính xác sử liệu."
   ]
 }

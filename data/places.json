@@ -1,19 +1,32 @@
 {
   "meta": {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "reviewStatus": "Đang đối chiếu nguồn và quyền sử dụng từng mục",
-    "note": "33 địa danh lịch sử cổ – kim từ địa đầu phía Bắc, Bắc Bộ, Trung Bộ, Tây Nguyên, Nam Bộ tới hai quần đảo Hoàng Sa, Trường Sa và các đảo ven bờ. Tọa độ theo hệ WGS84 [lng, lat]; mục literature chỉ lưu thông tin thư mục để tra cứu. Địa chỉ trong các hồ sơ có thể là tên cũ."
+    "note": "33 địa danh lịch sử cổ – kim đối chiếu theo 34 đơn vị hành chính cấp tỉnh từ ngày 01/7/2025 (Nghị quyết 202/2025/QH15), kèm địa danh cũ để thuận tiện tra cứu. Tọa độ theo hệ WGS84 [lng, lat]; mục đọc thêm chỉ lưu thông tin thư mục."
   },
   "places": [
     {
       "id": "phong-chau-den-hung",
       "modernName": "Phong Châu – Đền Hùng",
       "ancientNames": [
-        { "eraId": "van-lang-au-lac", "eraLabel": "Thời đại Văn Lang", "name": "Bộ Văn Lang / Phong Châu", "note": "Vùng đất trung tâm của nhà nước Văn Lang theo chính sử cổ, nằm gần ngã ba Bạch Hạc nơi hợp lưu sông Hồng, sông Đà và sông Lô." },
-        { "eraId": "le-so", "eraLabel": "Thế kỷ XV – XIX", "name": "Núi Nghĩa Lĩnh (Đền Hùng)", "note": "Quần thể di tích thờ các Vua Hùng được các triều đại phong kiến bảo hộ và sắc phong." }
+        {
+          "eraId": "van-lang-au-lac",
+          "eraLabel": "Thời đại Văn Lang",
+          "name": "Bộ Văn Lang / Phong Châu",
+          "note": "Vùng đất trung tâm của nhà nước Văn Lang theo chính sử cổ, nằm gần ngã ba Bạch Hạc nơi hợp lưu sông Hồng, sông Đà và sông Lô."
+        },
+        {
+          "eraId": "le-so",
+          "eraLabel": "Thế kỷ XV – XIX",
+          "name": "Núi Nghĩa Lĩnh (Đền Hùng)",
+          "note": "Quần thể di tích thờ các Vua Hùng được các triều đại phong kiến bảo hộ và sắc phong."
+        }
       ],
-      "province": "Xã Hy Cương, TP. Việt Trì, tỉnh Phú Thọ",
-      "coords": [105.321, 21.368],
+      "province": "Tỉnh Phú Thọ (khu vực Hy Cương – Việt Trì)",
+      "coords": [
+        105.321,
+        21.368
+      ],
       "type": "capital",
       "summary": "Vùng đất gắn với kinh đô Văn Lang của các Vua Hùng trên núi Nghĩa Lĩnh, gần ngã ba Bạch Hạc. Tín ngưỡng thờ cúng Hùng Vương ở Phú Thọ được UNESCO ghi danh Di sản Văn hóa phi vật thể đại diện của nhân loại ngày 6/12/2012.",
       "keyEvents": [
@@ -41,12 +54,12 @@
         {
           "title": "Di tích Quốc gia đặc biệt Khu di tích lịch sử Đền Hùng",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         },
         {
           "title": "Tín ngưỡng thờ cúng Hùng Vương ở Phú Thọ",
           "detail": "UNESCO Intangible Cultural Heritage (ghi danh ngày 6/12/2012).",
-          "url": "https://ich.unesco.org/"
+          "url": "https://ich.unesco.org/en/RL/worship-of-hung-kings-in-phu-th-00735"
         }
       ]
     },
@@ -54,12 +67,30 @@
       "id": "co-loa",
       "modernName": "Cổ Loa",
       "ancientNames": [
-        { "eraId": "van-lang-au-lac", "eraLabel": "Âu Lạc (TK III – II TCN)", "name": "Loa Thành / Tư Long Thành", "note": "Kinh đô nước Âu Lạc thời An Dương Vương với ba vòng thành đất xoắn ốc kết hợp hào nước." },
-        { "eraId": "bac-thuoc", "eraLabel": "Thời Bắc thuộc", "name": "Phong Khê", "note": "Trung tâm huyện cổ thuộc quận Giao Chỉ." },
-        { "eraId": "ngo-dinh-tien-le", "eraLabel": "Nhà Ngô (939 – 965)", "name": "Cổ Loa", "note": "Ngô Quyền xưng Vương, chọn lại thành cũ làm kinh đô sau chiến thắng Bạch Đằng năm 938." }
+        {
+          "eraId": "van-lang-au-lac",
+          "eraLabel": "Âu Lạc (TK III – II TCN)",
+          "name": "Loa Thành / Tư Long Thành",
+          "note": "Kinh đô nước Âu Lạc thời An Dương Vương với ba vòng thành đất xoắn ốc kết hợp hào nước."
+        },
+        {
+          "eraId": "bac-thuoc",
+          "eraLabel": "Thời Bắc thuộc",
+          "name": "Phong Khê",
+          "note": "Trung tâm huyện cổ thuộc quận Giao Chỉ."
+        },
+        {
+          "eraId": "ngo-dinh-tien-le",
+          "eraLabel": "Nhà Ngô (939 – 965)",
+          "name": "Cổ Loa",
+          "note": "Ngô Quyền xưng Vương, chọn lại thành cũ làm kinh đô sau chiến thắng Bạch Đằng năm 938."
+        }
       ],
-      "province": "Huyện Đông Anh, TP. Hà Nội",
-      "coords": [105.873, 21.113],
+      "province": "TP. Hà Nội (khu vực Cổ Loa – Đông Anh)",
+      "coords": [
+        105.873,
+        21.113
+      ],
       "type": "capital",
       "summary": "Tòa thành cổ quy mô lớn sớm nhất còn dấu tích khảo cổ tại Việt Nam, từng hai lần làm kinh đô đất nước dưới thời An Dương Vương (Âu Lạc) và Ngô Quyền (Nhà Ngô).",
       "keyEvents": [
@@ -87,12 +118,12 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển I và V)",
           "detail": "Chính sử ghi chép về kinh đô Cổ Loa thời An Dương Vương và Ngô Quyền.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Di tích Quốc gia đặc biệt Cổ Loa",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -100,11 +131,24 @@
       "id": "me-linh",
       "modernName": "Mê Linh",
       "ancientNames": [
-        { "eraId": "van-lang-au-lac", "eraLabel": "Văn Lang – Âu Lạc", "name": "Bộ Mê Linh", "note": "Đất bản bộ của các Lạc tướng vùng cửa ngõ đồng bằng sông Hồng." },
-        { "eraId": "bac-thuoc", "eraLabel": "Trưng Vương (40 – 43)", "name": "Kinh đô Mê Linh", "note": "Kinh đô chính quyền tự chủ đầu tiên trong thời Bắc thuộc do Hai Bà Trưng thiết lập." }
+        {
+          "eraId": "van-lang-au-lac",
+          "eraLabel": "Văn Lang – Âu Lạc",
+          "name": "Bộ Mê Linh",
+          "note": "Đất bản bộ của các Lạc tướng vùng cửa ngõ đồng bằng sông Hồng."
+        },
+        {
+          "eraId": "bac-thuoc",
+          "eraLabel": "Trưng Vương (40 – 43)",
+          "name": "Kinh đô Mê Linh",
+          "note": "Kinh đô chính quyền tự chủ đầu tiên trong thời Bắc thuộc do Hai Bà Trưng thiết lập."
+        }
       ],
-      "province": "Huyện Mê Linh, TP. Hà Nội",
-      "coords": [105.715, 21.178],
+      "province": "TP. Hà Nội (khu vực Mê Linh)",
+      "coords": [
+        105.715,
+        21.178
+      ],
       "type": "capital",
       "summary": "Căn cứ và kinh đô của Trưng Vương (40–43) sau cuộc khởi nghĩa Hai Bà Trưng đánh đuổi Thái thú Tô Định nhà Đông Hán, khôi phục quyền tự chủ suốt ba năm.",
       "keyEvents": [
@@ -126,7 +170,7 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển III)",
           "detail": "Kỷ Trưng Nữ Vương; ghi chép cuộc khởi nghĩa năm 40 và kinh đô Mê Linh.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         }
       ]
     },
@@ -134,11 +178,24 @@
       "id": "ai-nam-quan-huu-nghi",
       "modernName": "Ải Nam Quan – Cửa khẩu Hữu Nghị",
       "ancientNames": [
-        { "eraId": "tran-ho", "eraLabel": "Thế kỷ XV – XIX", "name": "Ải Nam Quan / Trấn Nam Quan / Đại Nam Quan", "note": "Cửa ải biên giới trọng yếu trên tuyến giao thông cổ nối Thăng Long với Quảng Tây." },
-        { "eraId": "vn-1975-2025", "eraLabel": "Từ nửa sau TK XX – nay", "name": "Cửa khẩu quốc tế Hữu Nghị (Cột mốc 1116)", "note": "Cửa khẩu quốc tế đường bộ trên Quốc lộ 1A tại biên giới Việt Nam – Trung Quốc." }
+        {
+          "eraId": "tran-ho",
+          "eraLabel": "Thế kỷ XV – XIX",
+          "name": "Ải Nam Quan / Trấn Nam Quan / Đại Nam Quan",
+          "note": "Cửa ải biên giới trọng yếu trên tuyến giao thông cổ nối Thăng Long với Quảng Tây."
+        },
+        {
+          "eraId": "vn-1975-2025",
+          "eraLabel": "Từ nửa sau TK XX – nay",
+          "name": "Cửa khẩu quốc tế Hữu Nghị (Cột mốc 1116)",
+          "note": "Cửa khẩu quốc tế đường bộ trên Quốc lộ 1A tại biên giới Việt Nam – Trung Quốc."
+        }
       ],
-      "province": "TT. Đồng Đăng, huyện Cao Lộc, tỉnh Lạng Sơn",
-      "coords": [106.711, 21.972],
+      "province": "Tỉnh Lạng Sơn (khu vực Đồng Đăng – Cao Lộc cũ)",
+      "coords": [
+        106.711,
+        21.972
+      ],
       "type": "landmark",
       "summary": "Cửa ngõ địa đầu biên giới phía Bắc trên tuyến đường thiên lý xưa, nơi đón tiễn sứ bộ ngoại giao nhiều triều đại và ghi dấu cuộc chia tay lịch sử giữa Nguyễn Phi Khanh và Nguyễn Trãi năm 1407.",
       "keyEvents": [
@@ -166,12 +223,12 @@
         {
           "title": "Ủy ban Biên giới Quốc gia — Bộ Ngoại giao Việt Nam",
           "detail": "Tư liệu pháp lý và lịch sử về biên giới phía Bắc và Cửa khẩu quốc tế Hữu Nghị.",
-          "url": "https://mofa.gov.vn/"
+          "url": ""
         },
         {
           "title": "Viện Sử học Việt Nam — Lịch sử Việt Nam tập 3",
           "detail": "Tư liệu về Ải Nam Quan và khởi nghĩa Lam Sơn.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -179,10 +236,18 @@
       "id": "tan-trao",
       "modernName": "Tân Trào",
       "ancientNames": [
-        { "eraId": "viet-nam-1945-1975", "eraLabel": "Tháng 5 – 8/1945", "name": "Thủ đô Khu giải phóng Tân Trào", "note": "Trung tâm chỉ đạo cuộc Tổng khởi nghĩa Cách mạng Tháng Tám năm 1945 với Lán Nà Nưa, Đình Tân Trào và Cây đa Tân Trào." }
+        {
+          "eraId": "viet-nam-1945-1975",
+          "eraLabel": "Tháng 5 – 8/1945",
+          "name": "Thủ đô Khu giải phóng Tân Trào",
+          "note": "Trung tâm chỉ đạo cuộc Tổng khởi nghĩa Cách mạng Tháng Tám năm 1945 với Lán Nà Nưa, Đình Tân Trào và Cây đa Tân Trào."
+        }
       ],
-      "province": "Xã Tân Trào, huyện Sơn Dương, tỉnh Tuyên Quang",
-      "coords": [105.435, 21.777],
+      "province": "Tỉnh Tuyên Quang (khu vực Tân Trào – Sơn Dương cũ)",
+      "coords": [
+        105.435,
+        21.777
+      ],
       "type": "capital",
       "summary": "Căn cứ địa trung tâm của Khu giải phóng Việt Bắc giai đoạn tiền khởi nghĩa năm 1945, nơi diễn ra Quốc dân Đại hội (16–17/8/1945) thông qua chủ trương Tổng khởi nghĩa, quy định Quốc kỳ, Quốc ca và bầu Ủy ban Dân tộc Giải phóng Việt Nam.",
       "keyEvents": [
@@ -210,12 +275,12 @@
         {
           "title": "Di tích Quốc gia đặc biệt Khu di tích lịch sử Tân Trào",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         },
         {
           "title": "Cổng Thông tin điện tử Chính phủ — Cách mạng Tháng Tám 1945",
           "detail": "Hồ sơ sự kiện Quốc dân Đại hội Tân Trào ngày 16–17/8/1945.",
-          "url": "https://chinhphu.vn/"
+          "url": ""
         }
       ]
     },
@@ -223,11 +288,24 @@
       "id": "hoa-lu",
       "modernName": "Cố đô Hoa Lư",
       "ancientNames": [
-        { "eraId": "ngo-dinh-tien-le", "eraLabel": "Đinh – Tiền Lê (968 – 1009)", "name": "Kinh đô Hoa Lư (Đại Cồ Việt)", "note": "Kinh đô đầu tiên của nhà nước quân chủ trung ương tập quyền Việt Nam." },
-        { "eraId": "ly", "eraLabel": "Từ năm 1010", "name": "Phủ Trường Yên", "note": "Sau khi vua Lý Thái Tổ dời đô ra Thăng Long, Hoa Lư đổi thành phủ Trường Yên." }
+        {
+          "eraId": "ngo-dinh-tien-le",
+          "eraLabel": "Đinh – Tiền Lê (968 – 1009)",
+          "name": "Kinh đô Hoa Lư (Đại Cồ Việt)",
+          "note": "Kinh đô đầu tiên của nhà nước quân chủ trung ương tập quyền Việt Nam."
+        },
+        {
+          "eraId": "ly",
+          "eraLabel": "Từ năm 1010",
+          "name": "Phủ Trường Yên",
+          "note": "Sau khi vua Lý Thái Tổ dời đô ra Thăng Long, Hoa Lư đổi thành phủ Trường Yên."
+        }
       ],
-      "province": "Xã Trường Yên, TP. Hoa Lư, tỉnh Ninh Bình",
-      "coords": [105.908, 20.285],
+      "province": "Tỉnh Ninh Bình (khu vực Trường Yên – Hoa Lư)",
+      "coords": [
+        105.908,
+        20.285
+      ],
       "type": "capital",
       "summary": "Kinh đô của nước Đại Cồ Việt trong 42 năm (968–1010) qua các triều Đinh, Tiền Lê và đầu triều Lý, tận dụng địa hình núi đá vôi khép kín làm thành lũy phòng thủ tự nhiên.",
       "keyEvents": [
@@ -260,7 +338,7 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển I)",
           "detail": "Kỷ Nhà Đinh và Kỷ Nhà Tiền Lê.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         }
       ]
     },
@@ -268,14 +346,42 @@
       "id": "thang-long-ha-noi",
       "modernName": "Thăng Long – Hà Nội",
       "ancientNames": [
-        { "eraId": "bac-thuoc", "eraLabel": "TK VII – X", "name": "Tống Bình / Thành Đại La", "note": "Trung tâm hành chính vùng châu thổ sông Hồng trước năm 1010." },
-        { "eraId": "ly", "eraLabel": "Lý – Trần (1010 – 1397)", "name": "Thăng Long", "note": "Vua Lý Thái Tổ dời đô năm 1010, đổi tên thành Đại La thành Thăng Long." },
-        { "eraId": "le-so", "eraLabel": "Nhà Hồ và Lê sơ (1397 – 1788)", "name": "Đông Đô / Đông Kinh", "note": "Gọi là Đông Đô (nhà Hồ), Đông Quan (thời Minh đô hộ 1407–1427), Đông Kinh (nhà Lê sơ)." },
-        { "eraId": "nguyen", "eraLabel": "Triều Nguyễn (từ 1831)", "name": "Hà Nội", "note": "Vua Minh Mạng lập tỉnh Hà Nội năm 1831 trong cuộc cải cách hành chính toàn quốc." },
-        { "eraId": "vn-1975-2025", "eraLabel": "Từ 1945 – nay", "name": "Thủ đô Hà Nội", "note": "Thủ đô nước Việt Nam Dân chủ Cộng hòa (1945) và nước CHXHCN Việt Nam (1976 – nay)." }
+        {
+          "eraId": "bac-thuoc",
+          "eraLabel": "TK VII – X",
+          "name": "Tống Bình / Thành Đại La",
+          "note": "Trung tâm hành chính vùng châu thổ sông Hồng trước năm 1010."
+        },
+        {
+          "eraId": "ly",
+          "eraLabel": "Lý – Trần (1010 – 1397)",
+          "name": "Thăng Long",
+          "note": "Vua Lý Thái Tổ dời đô năm 1010, đổi tên thành Đại La thành Thăng Long."
+        },
+        {
+          "eraId": "le-so",
+          "eraLabel": "Nhà Hồ và Lê sơ (1397 – 1788)",
+          "name": "Đông Đô / Đông Kinh",
+          "note": "Gọi là Đông Đô (nhà Hồ), Đông Quan (thời Minh đô hộ 1407–1427), Đông Kinh (nhà Lê sơ)."
+        },
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Triều Nguyễn (từ 1831)",
+          "name": "Hà Nội",
+          "note": "Vua Minh Mạng lập tỉnh Hà Nội năm 1831 trong cuộc cải cách hành chính toàn quốc."
+        },
+        {
+          "eraId": "vn-1975-2025",
+          "eraLabel": "Từ 1945 – nay",
+          "name": "Thủ đô Hà Nội",
+          "note": "Thủ đô nước Việt Nam Dân chủ Cộng hòa (1945) và nước CHXHCN Việt Nam (1976 – nay)."
+        }
       ],
       "province": "Thủ đô Hà Nội",
-      "coords": [105.839, 21.035],
+      "coords": [
+        105.839,
+        21.035
+      ],
       "type": "capital",
       "summary": "Trung tâm chính trị và văn hóa hơn một thiên niên kỷ của đất nước, từ Chiếu dời đô của vua Lý Thái Tổ (1010), Văn Miếu – Quốc Tử Giám (1070) đến Quảng trường Ba Đình nơi đọc Tuyên ngôn Độc lập ngày 2/9/1945.",
       "keyEvents": [
@@ -325,7 +431,7 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư và Cổng TTĐT Chính phủ",
           "detail": "Chính sử từ mốc Thăng Long 1010 đến Thủ đô Hà Nội hiện đại.",
-          "url": "https://chinhphu.vn/"
+          "url": ""
         }
       ]
     },
@@ -333,11 +439,24 @@
       "id": "bach-dang",
       "modernName": "Sông Bạch Đằng",
       "ancientNames": [
-        { "eraId": "ngo-dinh-tien-le", "eraLabel": "Thế kỷ X", "name": "Bạch Đằng Giang / Sông Rừng", "note": "Cửa sông chiến lược vùng Đông Bắc nối Vịnh Bắc Bộ vào sâu nội địa." },
-        { "eraId": "tran-ho", "eraLabel": "Thế kỷ XIII", "name": "Bãi cọc Bạch Đằng (Yên Giang – Chanh Dương)", "note": "Khu vực trận địa cọc ngầm tiêu diệt thủy quân Nguyên – Mông ngày 9/4/1288." }
+        {
+          "eraId": "ngo-dinh-tien-le",
+          "eraLabel": "Thế kỷ X",
+          "name": "Bạch Đằng Giang / Sông Rừng",
+          "note": "Cửa sông chiến lược vùng Đông Bắc nối Vịnh Bắc Bộ vào sâu nội địa."
+        },
+        {
+          "eraId": "tran-ho",
+          "eraLabel": "Thế kỷ XIII",
+          "name": "Bãi cọc Bạch Đằng (Yên Giang – Chanh Dương)",
+          "note": "Khu vực trận địa cọc ngầm tiêu diệt thủy quân Nguyên – Mông ngày 9/4/1288."
+        }
       ],
-      "province": "TX. Quảng Yên (Quảng Ninh) và H. Thủy Nguyên (TP. Hải Phòng)",
-      "coords": [106.785, 20.925],
+      "province": "Tỉnh Quảng Ninh và TP. Hải Phòng (khu vực Quảng Yên – Thủy Nguyên)",
+      "coords": [
+        106.785,
+        20.925
+      ],
       "type": "battlefield",
       "summary": "Cửa sông thuộc hệ thống hạ lưu sông Thái Bình, nơi diễn ra ba trận thủy chiến lớn đánh bại quân xâm lược phương Bắc của Ngô Quyền (938), Lê Hoàn (981) và Trần Quốc Tuấn (1288).",
       "keyEvents": [
@@ -371,12 +490,12 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ Q.V, Bản kỷ Q.I và Q.V)",
           "detail": "Chính sử ghi chép ba trận thủy chiến Bạch Đằng năm 938, 981 và 1288.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Di tích Quốc gia đặc biệt Bạch Đằng",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -384,10 +503,18 @@
       "id": "nhu-nguyet",
       "modernName": "Phòng tuyến Như Nguyệt (Sông Cầu)",
       "ancientNames": [
-        { "eraId": "ly", "eraLabel": "Triều Lý (TK XI)", "name": "Sông Như Nguyệt / Đền Trương Hống – Trương Hát", "note": "Tuyến phòng ngự dài gần 100 km do Lý Thường Kiệt đắp lũy dọc bờ Nam." }
+        {
+          "eraId": "ly",
+          "eraLabel": "Triều Lý (TK XI)",
+          "name": "Sông Như Nguyệt / Đền Trương Hống – Trương Hát",
+          "note": "Tuyến phòng ngự dài gần 100 km do Lý Thường Kiệt đắp lũy dọc bờ Nam."
+        }
       ],
-      "province": "H. Yên Phong (Bắc Ninh) và TX. Việt Yên (Bắc Giang)",
-      "coords": [106.008, 21.228],
+      "province": "Tỉnh Bắc Ninh (vùng Yên Phong và Việt Yên – Bắc Giang cũ)",
+      "coords": [
+        106.008,
+        21.228
+      ],
       "type": "battlefield",
       "summary": "Tuyến phòng thủ thiên nhiên kết hợp lũy đất và cọc tre dọc bờ Nam sông Cầu, nơi Thái úy Lý Thường Kiệt chặn đứng và phản công đánh bại đại quân Tống năm 1077.",
       "keyEvents": [
@@ -409,7 +536,7 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III)",
           "detail": "Chính sử ghi chép trận Như Nguyệt năm 1077 và bài thơ Nam quốc sơn hà.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         }
       ]
     },
@@ -417,11 +544,24 @@
       "id": "van-kiep",
       "modernName": "Vạn Kiếp – Côn Sơn",
       "ancientNames": [
-        { "eraId": "tran-ho", "eraLabel": "Triều Trần (TK XIII)", "name": "Hương Vạn Kiếp (Phủ đệ Hưng Đạo Vương)", "note": "Căn cứ quân sự tại ngã ba Lục Đầu Giang án ngữ tuyến đường thủy bộ vào Thăng Long." },
-        { "eraId": "le-so", "eraLabel": "Triều Lê sơ (TK XV)", "name": "Côn Sơn", "note": "Nơi ẩn cư của Nguyễn Trãi sau khi về trí sĩ." }
+        {
+          "eraId": "tran-ho",
+          "eraLabel": "Triều Trần (TK XIII)",
+          "name": "Hương Vạn Kiếp (Phủ đệ Hưng Đạo Vương)",
+          "note": "Căn cứ quân sự tại ngã ba Lục Đầu Giang án ngữ tuyến đường thủy bộ vào Thăng Long."
+        },
+        {
+          "eraId": "le-so",
+          "eraLabel": "Triều Lê sơ (TK XV)",
+          "name": "Côn Sơn",
+          "note": "Nơi ẩn cư của Nguyễn Trãi sau khi về trí sĩ."
+        }
       ],
-      "province": "TP. Chí Linh, tỉnh Hải Dương",
-      "coords": [106.342, 21.132],
+      "province": "TP. Hải Phòng (khu vực Chí Linh, tỉnh Hải Dương cũ)",
+      "coords": [
+        106.342,
+        21.132
+      ],
       "type": "battlefield",
       "summary": "Vị trí quân sự trọng yếu ở ngã ba Lục Đầu Giang, là đại bản doanh của Quốc công Tiết chế Trần Quốc Tuấn trong kháng chiến chống Nguyên – Mông và nơi gắn với di sản Nguyễn Trãi tại Côn Sơn.",
       "keyEvents": [
@@ -443,12 +583,12 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V)",
           "detail": "Ghi chép về đại bản doanh Vạn Kiếp, Hội nghị Bình Than và Hịch tướng sĩ.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Di tích Quốc gia đặc biệt Côn Sơn – Kiếp Bạc",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -456,10 +596,18 @@
       "id": "thanh-nha-ho",
       "modernName": "Thành Nhà Hồ (Tây Đô)",
       "ancientNames": [
-        { "eraId": "tran-ho", "eraLabel": "1397 – 1407", "name": "Thành Tây Đô / An Tôn", "note": "Kinh đô nước Đại Ngu thời nhà Hồ, xây dựng bằng những khối đá xanh lớn ghép khít không vữa." }
+        {
+          "eraId": "tran-ho",
+          "eraLabel": "1397 – 1407",
+          "name": "Thành Tây Đô / An Tôn",
+          "note": "Kinh đô nước Đại Ngu thời nhà Hồ, xây dựng bằng những khối đá xanh lớn ghép khít không vữa."
+        }
       ],
-      "province": "Huyện Vĩnh Lộc, tỉnh Thanh Hóa",
-      "coords": [105.605, 20.078],
+      "province": "Tỉnh Thanh Hóa (khu vực Vĩnh Lộc cũ)",
+      "coords": [
+        105.605,
+        20.078
+      ],
       "type": "capital",
       "summary": "Tòa thành đá do Hồ Quý Ly chỉ huy xây dựng năm 1397 giữa sông Mã và sông Bưởi, từng làm kinh đô nước Đại Ngu (1400–1407) và được UNESCO ghi danh Di sản Văn hóa Thế giới năm 2011.",
       "keyEvents": [
@@ -489,10 +637,18 @@
       "id": "lam-kinh",
       "modernName": "Lam Kinh – Lam Sơn",
       "ancientNames": [
-        { "eraId": "le-so", "eraLabel": "Triều Lê sơ (1418 – 1527)", "name": "Lam Sơn / Tây Kinh", "note": "Căn cứ khởi nghĩa Lam Sơn (1418) và khu điện miếu, sơn lăng Tây Kinh của triều Hậu Lê." }
+        {
+          "eraId": "le-so",
+          "eraLabel": "Triều Lê sơ (1418 – 1527)",
+          "name": "Lam Sơn / Tây Kinh",
+          "note": "Căn cứ khởi nghĩa Lam Sơn (1418) và khu điện miếu, sơn lăng Tây Kinh của triều Hậu Lê."
+        }
       ],
-      "province": "Huyện Thọ Xuân, tỉnh Thanh Hóa",
-      "coords": [105.411, 19.932],
+      "province": "Tỉnh Thanh Hóa (khu vực Lam Sơn – Thọ Xuân cũ)",
+      "coords": [
+        105.411,
+        19.932
+      ],
       "type": "capital",
       "summary": "Căn cứ phát tích cuộc khởi nghĩa Lam Sơn (1418–1428) của Lê Lợi; sau năm 1428 trở thành Tây Kinh cùng khu lăng tẩm các vị hoàng đế triều Lê sơ, nơi còn lưu giữ bia Vĩnh Lăng do Nguyễn Trãi soạn văn bia.",
       "keyEvents": [
@@ -520,12 +676,12 @@
         {
           "title": "Di tích Quốc gia đặc biệt Lam Kinh",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         },
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X)",
           "detail": "Chính sử ghi chép khởi nghĩa Lam Sơn và Bình Ngô đại cáo.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         }
       ]
     },
@@ -533,11 +689,24 @@
       "id": "chi-lang",
       "modernName": "Ải Chi Lăng",
       "ancientNames": [
-        { "eraId": "ngo-dinh-tien-le", "eraLabel": "TK X – XI", "name": "Chi Lăng / Ải Giáp Khẩu", "note": "Cửa ải hiểm trở trên trục đường từ biên giới Đông Bắc xuống đồng bằng sông Hồng." },
-        { "eraId": "le-so", "eraLabel": "Năm 1427", "name": "Ải Chi Lăng – Núi Mã Yên", "note": "Địa điểm trận mai phục chém chết Tổng binh nhà Minh Liễu Thăng ngày 10/10/1427 (20/9 âm lịch)." }
+        {
+          "eraId": "ngo-dinh-tien-le",
+          "eraLabel": "TK X – XI",
+          "name": "Chi Lăng / Ải Giáp Khẩu",
+          "note": "Cửa ải hiểm trở trên trục đường từ biên giới Đông Bắc xuống đồng bằng sông Hồng."
+        },
+        {
+          "eraId": "le-so",
+          "eraLabel": "Năm 1427",
+          "name": "Ải Chi Lăng – Núi Mã Yên",
+          "note": "Địa điểm trận mai phục chém chết Tổng binh nhà Minh Liễu Thăng ngày 10/10/1427 (20/9 âm lịch)."
+        }
       ],
-      "province": "Huyện Chi Lăng, tỉnh Lạng Sơn",
-      "coords": [106.583, 21.650],
+      "province": "Tỉnh Lạng Sơn (khu vực Chi Lăng)",
+      "coords": [
+        106.583,
+        21.65
+      ],
       "type": "battlefield",
       "summary": "Thung lũng hẹp dài gần 20 km được bao bọc bởi núi đá dựng đứng và sông Thương, là cửa ải chặn đánh nhiều đạo quân xâm lược qua các thời Tiền Lê, Lý, Trần và nổi bật với chiến thắng Chi Lăng năm 1427.",
       "keyEvents": [
@@ -565,7 +734,7 @@
         {
           "title": "Di tích Quốc gia đặc biệt Chi Lăng",
           "detail": "Cục Di sản văn hóa và Cổng TTĐT tỉnh Lạng Sơn.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -573,10 +742,18 @@
       "id": "pho-hien",
       "modernName": "Đô thị cổ Phố Hiến",
       "ancientNames": [
-        { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVI – XVII", "name": "Hiến Doanh / Phố Hiến (Trấn Sơn Nam)", "note": "Thương cảng đường sông quan trọng nhất Đàng Ngoài, nơi buôn bán với thương nhân Hoa, Nhật, Hà Lan và Anh." }
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Thế kỷ XVI – XVII",
+          "name": "Hiến Doanh / Phố Hiến (Trấn Sơn Nam)",
+          "note": "Thương cảng đường sông quan trọng nhất Đàng Ngoài, nơi buôn bán với thương nhân Hoa, Nhật, Hà Lan và Anh."
+        }
       ],
-      "province": "TP. Hưng Yên, tỉnh Hưng Yên",
-      "coords": [106.055, 20.646],
+      "province": "Tỉnh Hưng Yên (khu vực Phố Hiến)",
+      "coords": [
+        106.055,
+        20.646
+      ],
       "type": "port",
       "summary": "Thương cảng đường sông sầm uất của Đàng Ngoài thế kỷ XVII bên tả ngạn sông Hồng, giữ vai trò trạm kiểm soát ngoại thương trước khi thuyền buôn vào Thăng Long và lưu giữ quần thể di tích Văn Miếu Xích Đằng, chùa Chuông, đền Mẫu.",
       "keyEvents": [
@@ -598,7 +775,7 @@
         {
           "title": "Di tích Quốc gia đặc biệt Khu di tích Phố Hiến",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -606,11 +783,24 @@
       "id": "nghe-an-vinh",
       "modernName": "Phượng Hoàng Trung Đô – Vinh (Nghệ An)",
       "ancientNames": [
-        { "eraId": "ly", "eraLabel": "Lý – Trần – Lê", "name": "Châu Hoan / Trấn Nghệ An", "note": "Trấn trọng yếu miền Bắc Trung Bộ, nối vùng châu thổ sông Hồng với xứ Thuận – Quảng." },
-        { "eraId": "tay-son", "eraLabel": "1788 – 1792", "name": "Phượng Hoàng Trung Đô", "note": "Hoàng đế Quang Trung chọn núi Dũng Quyết (Vinh) quy hoạch kinh đô ở vị trí trung tâm đất nước." }
+        {
+          "eraId": "ly",
+          "eraLabel": "Lý – Trần – Lê",
+          "name": "Châu Hoan / Trấn Nghệ An",
+          "note": "Trấn trọng yếu miền Bắc Trung Bộ, nối vùng châu thổ sông Hồng với xứ Thuận – Quảng."
+        },
+        {
+          "eraId": "tay-son",
+          "eraLabel": "1788 – 1792",
+          "name": "Phượng Hoàng Trung Đô",
+          "note": "Hoàng đế Quang Trung chọn núi Dũng Quyết (Vinh) quy hoạch kinh đô ở vị trí trung tâm đất nước."
+        }
       ],
-      "province": "TP. Vinh, tỉnh Nghệ An",
-      "coords": [105.681, 18.679],
+      "province": "Tỉnh Nghệ An (khu vực Vinh)",
+      "coords": [
+        105.681,
+        18.679
+      ],
       "type": "capital",
       "summary": "Vùng đất chiến lược trên tuyến hành quân Bắc – Nam, nơi vua Quang Trung dựng Phượng Hoàng Trung Đô và dừng chân tuyển 10 vạn binh trước chiến dịch Tết Kỷ Dậu (1789); gần làng Kim Liên (Nam Đàn), quê hương Chủ tịch Hồ Chí Minh.",
       "keyEvents": [
@@ -638,7 +828,7 @@
         {
           "title": "Viện Sử học Việt Nam — Triều Tây Sơn và Phượng Hoàng Trung Đô",
           "detail": "Lịch sử Việt Nam tập 4 (NXB Khoa học Xã hội).",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -646,10 +836,18 @@
       "id": "song-gianh",
       "modernName": "Sông Gianh",
       "ancientNames": [
-        { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVII – XVIII", "name": "Linh Giang / Đại Linh Giang", "note": "Giới tuyến phân chia Đàng Ngoài (Chúa Trịnh) và Đàng Trong (Chúa Nguyễn) từ năm 1672 đến năm 1786." }
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Thế kỷ XVII – XVIII",
+          "name": "Linh Giang / Đại Linh Giang",
+          "note": "Giới tuyến phân chia Đàng Ngoài (Chúa Trịnh) và Đàng Trong (Chúa Nguyễn) từ năm 1672 đến năm 1786."
+        }
       ],
-      "province": "TX. Ba Đồn và H. Bố Trạch, tỉnh Quảng Bình",
-      "coords": [106.450, 17.705],
+      "province": "Tỉnh Quảng Trị (khu vực Ba Đồn – Bố Trạch, tỉnh Quảng Bình cũ)",
+      "coords": [
+        106.45,
+        17.705
+      ],
       "type": "landmark",
       "summary": "Dòng sông dài khoảng 160 km chảy từ dãy Trường Sơn ra Cửa Gianh, từng là ranh giới chia cắt Đàng Ngoài và Đàng Trong suốt hơn một thế kỷ thời Trịnh – Nguyễn phân tranh.",
       "keyEvents": [
@@ -677,7 +875,7 @@
         {
           "title": "Khâm Định Việt Sử Thông Giám Cương Mục (Chính biên, Quyển XXXIII)",
           "detail": "Chính sử ghi chép chiến tranh Trịnh – Nguyễn và giới tuyến Linh Giang.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         }
       ]
     },
@@ -685,10 +883,18 @@
       "id": "song-ben-hai-hien-luong",
       "modernName": "Cầu Hiền Lương – Sông Bến Hải (Vĩ tuyến 17)",
       "ancientNames": [
-        { "eraId": "viet-nam-1945-1975", "eraLabel": "1954 – 1975", "name": "Vĩ tuyến 17 — Giới tuyến quân sự tạm thời", "note": "Giới tuyến quân sự tạm thời theo Hiệp định Genève (20/7/1954), chấm dứt ngày 30/4/1975." }
+        {
+          "eraId": "viet-nam-1945-1975",
+          "eraLabel": "1954 – 1975",
+          "name": "Vĩ tuyến 17 — Giới tuyến quân sự tạm thời",
+          "note": "Giới tuyến quân sự tạm thời theo Hiệp định Genève (20/7/1954), chấm dứt ngày 30/4/1975."
+        }
       ],
-      "province": "H. Vĩnh Linh và H. Gio Linh, tỉnh Quảng Trị",
-      "coords": [107.051, 17.004],
+      "province": "Tỉnh Quảng Trị (khu vực Vĩnh Linh – Gio Linh cũ)",
+      "coords": [
+        107.051,
+        17.004
+      ],
       "type": "landmark",
       "summary": "Di tích Quốc gia đặc biệt tại ranh giới Vĩ tuyến 17, ghi dấu 21 năm đất nước bị chia cắt tạm thời sau Hiệp định Genève 1954 đến ngày thống nhất 30/4/1975.",
       "keyEvents": [
@@ -716,7 +922,7 @@
         {
           "title": "Di tích Quốc gia đặc biệt Đôi bờ Hiền Lương – Bến Hải",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -724,11 +930,24 @@
       "id": "thanh-co-quang-tri",
       "modernName": "Thành cổ Quảng Trị",
       "ancientNames": [
-        { "eraId": "nguyen", "eraLabel": "Thế kỷ XIX (1809 – 1837)", "name": "Lỵ sở Dinh / Thành Quảng Trị", "note": "Vua Gia Long đắp thành đất năm 1809, vua Minh Mạng xây lại bằng gạch năm 1837 theo kiểu Vauban." },
-        { "eraId": "viet-nam-1945-1975", "eraLabel": "Mùa hè năm 1972", "name": "Thành cổ Quảng Trị – Sông Thạch Hãn", "note": "Địa điểm cuộc chiến đấu bảo vệ Thành cổ kéo dài 81 ngày đêm (28/6 – 16/9/1972)." }
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Thế kỷ XIX (1809 – 1837)",
+          "name": "Lỵ sở Dinh / Thành Quảng Trị",
+          "note": "Vua Gia Long đắp thành đất năm 1809, vua Minh Mạng xây lại bằng gạch năm 1837 theo kiểu Vauban."
+        },
+        {
+          "eraId": "viet-nam-1945-1975",
+          "eraLabel": "Mùa hè năm 1972",
+          "name": "Thành cổ Quảng Trị – Sông Thạch Hãn",
+          "note": "Địa điểm cuộc chiến đấu bảo vệ Thành cổ kéo dài 81 ngày đêm (28/6 – 16/9/1972)."
+        }
       ],
-      "province": "Thị xã Quảng Trị, tỉnh Quảng Trị",
-      "coords": [107.185, 16.753],
+      "province": "Tỉnh Quảng Trị (khu vực Quảng Trị)",
+      "coords": [
+        107.185,
+        16.753
+      ],
       "type": "battlefield",
       "summary": "Tòa thành triều Nguyễn bên sông Thạch Hãn, nơi diễn ra 81 ngày đêm chiến đấu quyết liệt mùa hè năm 1972, tác động trực tiếp đến tiến trình đàm phán Hiệp định Paris năm 1973.",
       "keyEvents": [
@@ -750,7 +969,7 @@
         {
           "title": "Di tích Quốc gia đặc biệt Thành cổ Quảng Trị và các địa điểm lưu niệm sự kiện 81 ngày đêm năm 1972",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -758,13 +977,36 @@
       "id": "phu-xuan-hue",
       "modernName": "Phú Xuân – Huế",
       "ancientNames": [
-        { "eraId": "tran-ho", "eraLabel": "Từ năm 1306", "name": "Hóa Châu (Thuận Hóa)", "note": "Vùng đất sáp nhập vào Đại Việt năm 1306 dưới triều Trần Anh Tông." },
-        { "eraId": "trinh-nguyen", "eraLabel": "1687 – 1775", "name": "Thủ phủ Phú Xuân", "note": "Chúa Nguyễn Phúc Thái chọn Phú Xuân làm phủ chính năm 1687." },
-        { "eraId": "tay-son", "eraLabel": "1788 – 1801", "name": "Kinh đô Phú Xuân (Tây Sơn)", "note": "Hoàng đế Quang Trung định đô tại Phú Xuân và xuất quân Bắc tiến năm 1788." },
-        { "eraId": "nguyen", "eraLabel": "1802 – 1945", "name": "Kinh đô Huế (Phủ Thừa Thiên)", "note": "Kinh đô thống nhất của vương triều Nguyễn suốt 143 năm." }
+        {
+          "eraId": "tran-ho",
+          "eraLabel": "Từ năm 1306",
+          "name": "Hóa Châu (Thuận Hóa)",
+          "note": "Vùng đất sáp nhập vào Đại Việt năm 1306 dưới triều Trần Anh Tông."
+        },
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "1687 – 1775",
+          "name": "Thủ phủ Phú Xuân",
+          "note": "Chúa Nguyễn Phúc Thái chọn Phú Xuân làm phủ chính năm 1687."
+        },
+        {
+          "eraId": "tay-son",
+          "eraLabel": "1788 – 1801",
+          "name": "Kinh đô Phú Xuân (Tây Sơn)",
+          "note": "Hoàng đế Quang Trung định đô tại Phú Xuân và xuất quân Bắc tiến năm 1788."
+        },
+        {
+          "eraId": "nguyen",
+          "eraLabel": "1802 – 1945",
+          "name": "Kinh đô Huế (Phủ Thừa Thiên)",
+          "note": "Kinh đô thống nhất của vương triều Nguyễn suốt 143 năm."
+        }
       ],
-      "province": "TP. Huế (trực thuộc Trung ương)",
-      "coords": [107.578, 16.469],
+      "province": "Thành phố Huế (trực thuộc Trung ương)",
+      "coords": [
+        107.578,
+        16.469
+      ],
       "type": "capital",
       "summary": "Thủ phủ Đàng Trong, kinh đô triều Tây Sơn và kinh đô triều Nguyễn bên sông Hương; Quần thể Di tích Cố đô Huế là Di sản Văn hóa Thế giới UNESCO đầu tiên của Việt Nam (1993).",
       "keyEvents": [
@@ -803,7 +1045,7 @@
         {
           "title": "Đại Nam Thực Lục — Chính Biên",
           "detail": "Quốc sử quán triều Nguyễn.",
-          "url": "https://archives.org.vn/"
+          "url": ""
         }
       ]
     },
@@ -811,11 +1053,24 @@
       "id": "thanh-dien-hai",
       "modernName": "Thành Điện Hải",
       "ancientNames": [
-        { "eraId": "nguyen", "eraLabel": "1813 – 1834", "name": "Đài Điện Hải (Cửa biển Đà Nẵng)", "note": "Vua Gia Long xây bằng đất năm 1813, vua Minh Mạng dời vào vị trí hiện nay năm 1823 và đổi tên thành Thành Điện Hải năm 1834." },
-        { "eraId": "phap-thuoc", "eraLabel": "1858 – 1860", "name": "Mặt trận Đà Nẵng – Thành Điện Hải", "note": "Phòng tuyến trọng yếu do danh tướng Nguyễn Tri Phương chỉ huy chặn đứng liên quân Pháp – Tây Ban Nha." }
+        {
+          "eraId": "nguyen",
+          "eraLabel": "1813 – 1834",
+          "name": "Đài Điện Hải (Cửa biển Đà Nẵng)",
+          "note": "Vua Gia Long xây bằng đất năm 1813, vua Minh Mạng dời vào vị trí hiện nay năm 1823 và đổi tên thành Thành Điện Hải năm 1834."
+        },
+        {
+          "eraId": "phap-thuoc",
+          "eraLabel": "1858 – 1860",
+          "name": "Mặt trận Đà Nẵng – Thành Điện Hải",
+          "note": "Phòng tuyến trọng yếu do danh tướng Nguyễn Tri Phương chỉ huy chặn đứng liên quân Pháp – Tây Ban Nha."
+        }
       ],
-      "province": "P. Thạch Thang, Q. Hải Châu, TP. Đà Nẵng",
-      "coords": [108.222, 16.076],
+      "province": "TP. Đà Nẵng (khu vực Hải Châu)",
+      "coords": [
+        108.222,
+        16.076
+      ],
       "type": "battlefield",
       "summary": "Pháo đài kiến trúc Vauban bảo vệ cửa biển Đà Nẵng, là mặt trận mở đầu cuộc kháng chiến chống liên quân Pháp – Tây Ban Nha (1858–1860) dưới sự chỉ huy của Nguyễn Tri Phương; xếp hạng Di tích Quốc gia đặc biệt ngày 25/12/2017.",
       "keyEvents": [
@@ -843,12 +1098,12 @@
         {
           "title": "Di tích Quốc gia đặc biệt Thành Điện Hải",
           "detail": "Quyết định xếp hạng ngày 25/12/2017; Cục Di sản văn hóa.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         },
         {
           "title": "Lịch sử Việt Nam — Tập 6 (1858 – 1896)",
           "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -856,11 +1111,24 @@
       "id": "hoi-an",
       "modernName": "Đô thị cổ Hội An",
       "ancientNames": [
-        { "eraId": "tran-ho", "eraLabel": "Thời Chăm Pa cổ", "name": "Lâm Ấp Phố / Đại Chiêm Hải Khẩu", "note": "Cảng thị cổ trên tuyến hàng hải thương mại khu vực của vương quốc Chăm Pa." },
-        { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVI – XVIII", "name": "Hội An Phố / Faifo", "note": "Thương cảng quốc tế lớn nhất Đàng Trong, điểm giao dịch của thương nhân Việt, Hoa, Nhật và châu Âu." }
+        {
+          "eraId": "tran-ho",
+          "eraLabel": "Thời Chăm Pa cổ",
+          "name": "Lâm Ấp Phố / Đại Chiêm Hải Khẩu",
+          "note": "Cảng thị cổ trên tuyến hàng hải thương mại khu vực của vương quốc Chăm Pa."
+        },
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Thế kỷ XVI – XVIII",
+          "name": "Hội An Phố / Faifo",
+          "note": "Thương cảng quốc tế lớn nhất Đàng Trong, điểm giao dịch của thương nhân Việt, Hoa, Nhật và châu Âu."
+        }
       ],
-      "province": "TP. Hội An, tỉnh Quảng Nam",
-      "coords": [108.328, 15.878],
+      "province": "TP. Đà Nẵng (khu vực Hội An, tỉnh Quảng Nam cũ)",
+      "coords": [
+        108.328,
+        15.878
+      ],
       "type": "port",
       "summary": "Thương cảng quốc tế bên hạ lưu sông Thu Bồn, giữ vai trò đầu mối giao thương biển quan trọng của Đàng Trong thế kỷ XVI–XVIII và được UNESCO ghi danh Di sản Văn hóa Thế giới năm 1999.",
       "keyEvents": [
@@ -887,7 +1155,7 @@
         {
           "title": "Phủ Biên Tạp Lục (1776)",
           "detail": "Lê Quý Đôn; tư liệu đương thời về thương cảng Hội An.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         }
       ]
     },
@@ -895,13 +1163,36 @@
       "id": "do-ban-quy-nhon",
       "modernName": "Thành Đồ Bàn – Quy Nhơn",
       "ancientNames": [
-        { "eraId": "ly", "eraLabel": "Thế kỷ X – XV", "name": "Thành Đồ Bàn (Kinh đô Vijaya)", "note": "Kinh đô của vương quốc Chăm Pa trước năm 1471." },
-        { "eraId": "le-so", "eraLabel": "Từ năm 1471", "name": "Phủ Hoài Nhơn (Đạo Quảng Nam)", "note": "Đơn vị hành chính thành lập năm 1471 dưới triều vua Lê Thánh Tông." },
-        { "eraId": "tay-son", "eraLabel": "1778 – 1799", "name": "Thành Hoàng Đế (Kinh đô Trung ương Tây Sơn)", "note": "Nguyễn Nhạc xưng Hoàng đế Thái Đức, xây dựng Thành Hoàng Đế trên nền thành cổ Đồ Bàn." },
-        { "eraId": "nguyen", "eraLabel": "Từ năm 1802", "name": "Trấn / Tỉnh Bình Định — Quy Nhơn", "note": "Trung tâm hành chính tỉnh Bình Định thời Nguyễn." }
+        {
+          "eraId": "ly",
+          "eraLabel": "Thế kỷ X – XV",
+          "name": "Thành Đồ Bàn (Kinh đô Vijaya)",
+          "note": "Kinh đô của vương quốc Chăm Pa trước năm 1471."
+        },
+        {
+          "eraId": "le-so",
+          "eraLabel": "Từ năm 1471",
+          "name": "Phủ Hoài Nhơn (Đạo Quảng Nam)",
+          "note": "Đơn vị hành chính thành lập năm 1471 dưới triều vua Lê Thánh Tông."
+        },
+        {
+          "eraId": "tay-son",
+          "eraLabel": "1778 – 1799",
+          "name": "Thành Hoàng Đế (Kinh đô Trung ương Tây Sơn)",
+          "note": "Nguyễn Nhạc xưng Hoàng đế Thái Đức, xây dựng Thành Hoàng Đế trên nền thành cổ Đồ Bàn."
+        },
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Từ năm 1802",
+          "name": "Trấn / Tỉnh Bình Định — Quy Nhơn",
+          "note": "Trung tâm hành chính tỉnh Bình Định thời Nguyễn."
+        }
       ],
-      "province": "TX. An Nhơn và TP. Quy Nhơn, tỉnh Bình Định",
-      "coords": [109.075, 13.929],
+      "province": "Tỉnh Gia Lai (khu vực An Nhơn – Quy Nhơn, tỉnh Bình Định cũ)",
+      "coords": [
+        109.075,
+        13.929
+      ],
       "type": "capital",
       "summary": "Vùng đất giao thoa nhiều lớp lịch sử, từng là kinh đô Vijaya (Đồ Bàn) của Chăm Pa, dấu mốc lập đạo Quảng Nam năm 1471 thời Lê Thánh Tông và Thành Hoàng Đế của triều Tây Sơn.",
       "keyEvents": [
@@ -929,12 +1220,12 @@
         {
           "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển XII)",
           "detail": "Ghi chép sự kiện năm 1471 lập đạo thừa tuyên Quảng Nam và phủ Hoài Nhơn.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Đại Nam Nhất Thống Chí — Tỉnh Bình Định",
           "detail": "Quốc sử quán triều Nguyễn.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -942,11 +1233,24 @@
       "id": "phu-yen",
       "modernName": "Phú Yên – Núi Đá Bia",
       "ancientNames": [
-        { "eraId": "le-so", "eraLabel": "Năm 1471", "name": "Núi Thạch Bi (Đá Bia)", "note": "Nơi vua Lê Thánh Tông cho khắc chữ lên khối đá đỉnh núi Đèo Cả làm mốc năm 1471." },
-        { "eraId": "trinh-nguyen", "eraLabel": "Từ năm 1611", "name": "Phủ Phú Yên", "note": "Chúa Nguyễn Hoàng sai Văn Phong lập phủ Phú Yên năm 1611 gồm hai huyện Đồng Xuân và Tuy Hòa." }
+        {
+          "eraId": "le-so",
+          "eraLabel": "Năm 1471",
+          "name": "Núi Thạch Bi (Đá Bia)",
+          "note": "Nơi vua Lê Thánh Tông cho khắc chữ lên khối đá đỉnh núi Đèo Cả làm mốc năm 1471."
+        },
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Từ năm 1611",
+          "name": "Phủ Phú Yên",
+          "note": "Chúa Nguyễn Hoàng sai Văn Phong lập phủ Phú Yên năm 1611 gồm hai huyện Đồng Xuân và Tuy Hòa."
+        }
       ],
-      "province": "TX. Đông Hòa và TP. Tuy Hòa, tỉnh Phú Yên",
-      "coords": [109.318, 12.893],
+      "province": "Tỉnh Đắk Lắk (khu vực Đông Hòa – Tuy Hòa, tỉnh Phú Yên cũ)",
+      "coords": [
+        109.318,
+        12.893
+      ],
       "type": "landmark",
       "summary": "Vùng đất đánh dấu hai mốc liên tiếp của tiến trình Nam Tiến: bia ranh giới núi Thạch Bi năm 1471 thời Lê sơ và việc thành lập phủ Phú Yên năm 1611 thời chúa Nguyễn Hoàng.",
       "keyEvents": [
@@ -974,7 +1278,7 @@
         {
           "title": "Đại Nam Thực Lục — Tiền Biên, Quyển I",
           "detail": "Ghi chép việc thành lập phủ Phú Yên năm Tân Hợi (1611).",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         }
       ]
     },
@@ -982,11 +1286,24 @@
       "id": "buon-ma-thuot",
       "modernName": "Buôn Ma Thuột",
       "ancientNames": [
-        { "eraId": "nguyen", "eraLabel": "Thế kỷ XIX – đầu XX", "name": "Cao nguyên Đắk Lắk", "note": "Vùng trung tâm Tây Nguyên, đầu mối giao thông chiến lược nối Trung Bộ với Nam Bộ." },
-        { "eraId": "viet-nam-1945-1975", "eraLabel": "Tháng 3/1975", "name": "Thị xã Buôn Ma Thuột", "note": "Mục tiêu tiến công mở màn Chiến dịch Tây Nguyên (10–11/3/1975)." }
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Thế kỷ XIX – đầu XX",
+          "name": "Cao nguyên Đắk Lắk",
+          "note": "Vùng trung tâm Tây Nguyên, đầu mối giao thông chiến lược nối Trung Bộ với Nam Bộ."
+        },
+        {
+          "eraId": "viet-nam-1945-1975",
+          "eraLabel": "Tháng 3/1975",
+          "name": "Thị xã Buôn Ma Thuột",
+          "note": "Mục tiêu tiến công mở màn Chiến dịch Tây Nguyên (10–11/3/1975)."
+        }
       ],
-      "province": "TP. Buôn Ma Thuột, tỉnh Đắk Lắk",
-      "coords": [108.038, 12.667],
+      "province": "Tỉnh Đắk Lắk (khu vực Buôn Ma Thuột)",
+      "coords": [
+        108.038,
+        12.667
+      ],
       "type": "battlefield",
       "summary": "Đô thị trung tâm vùng Tây Nguyên, nơi diễn ra trận đánh mở màn Chiến dịch Tây Nguyên (10–11/3/1975) tạo chuyển biến quyết định cho Tổng tiến công và Nổi dậy Mùa Xuân 1975.",
       "keyEvents": [
@@ -1008,7 +1325,12 @@
         {
           "title": "Bảo tàng Lịch sử Quốc gia và Cổng TTĐT Chính phủ",
           "detail": "Hồ sơ sự kiện Chiến dịch Tây Nguyên và trận Buôn Ma Thuột tháng 3/1975.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
+        },
+        {
+          "title": "Space of Gong Culture (Không gian Văn hóa Cồng chiêng Tây Nguyên)",
+          "detail": "UNESCO Intangible Cultural Heritage (ghi danh năm 2005/2008).",
+          "url": "https://ich.unesco.org/en/RL/space-of-gong-culture-00120"
         }
       ]
     },
@@ -1016,13 +1338,36 @@
       "id": "gia-dinh-sai-gon",
       "modernName": "Gia Định – Sài Gòn – TP. Hồ Chí Minh",
       "ancientNames": [
-        { "eraId": "trinh-nguyen", "eraLabel": "Từ năm 1698", "name": "Phủ Gia Định (Dinh Phiên Trấn – Bến Nghé)", "note": "Thống suất Nguyễn Hữu Cảnh lập phủ Gia Định năm 1698, xác lập hệ thống hành chính Đàng Trong tại Nam Bộ." },
-        { "eraId": "nguyen", "eraLabel": "1802 – 1859", "name": "Gia Định Thành / Thành Phiên An", "note": "Trung tâm hành chính và thương mại lớn nhất Nam Bộ." },
-        { "eraId": "phap-thuoc", "eraLabel": "1859 – 1975", "name": "Sài Gòn – Chợ Lớn", "note": "Thủ phủ Nam Kỳ thời Pháp thuộc và trung tâm đô thị miền Nam trước 30/4/1975." },
-        { "eraId": "vn-1975-2025", "eraLabel": "Từ 02/07/1976 – nay", "name": "Thành phố Hồ Chí Minh", "note": "Quốc hội khóa VI chính thức đổi tên thành Thành phố Hồ Chí Minh; từ 01/7/2025 hợp nhất thêm Bà Rịa – Vũng Tàu và Bình Dương theo Nghị quyết 202/2025/QH15." }
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Từ năm 1698",
+          "name": "Phủ Gia Định (Dinh Phiên Trấn – Bến Nghé)",
+          "note": "Thống suất Nguyễn Hữu Cảnh lập phủ Gia Định năm 1698, xác lập hệ thống hành chính Đàng Trong tại Nam Bộ."
+        },
+        {
+          "eraId": "nguyen",
+          "eraLabel": "1802 – 1859",
+          "name": "Gia Định Thành / Thành Phiên An",
+          "note": "Trung tâm hành chính và thương mại lớn nhất Nam Bộ."
+        },
+        {
+          "eraId": "phap-thuoc",
+          "eraLabel": "1859 – 1975",
+          "name": "Sài Gòn – Chợ Lớn",
+          "note": "Thủ phủ Nam Kỳ thời Pháp thuộc và trung tâm đô thị miền Nam trước 30/4/1975."
+        },
+        {
+          "eraId": "vn-1975-2025",
+          "eraLabel": "Từ 02/07/1976 – nay",
+          "name": "Thành phố Hồ Chí Minh",
+          "note": "Quốc hội khóa VI chính thức đổi tên thành Thành phố Hồ Chí Minh; từ 01/7/2025 hợp nhất thêm Bà Rịa – Vũng Tàu và Bình Dương theo Nghị quyết 202/2025/QH15."
+        }
       ],
-      "province": "TP. Hồ Chí Minh",
-      "coords": [106.695, 10.777],
+      "province": "Thành phố Hồ Chí Minh",
+      "coords": [
+        106.695,
+        10.777
+      ],
       "type": "capital",
       "summary": "Trung tâm kinh tế, thương mại và lịch sử lớn nhất phương Nam, gắn với mốc Nguyễn Hữu Cảnh lập phủ Gia Định (1698), Bến Nhà Rồng (5/6/1911) và Dinh Độc Lập ngày thống nhất đất nước 30/4/1975.",
       "keyEvents": [
@@ -1056,12 +1401,12 @@
         {
           "title": "Đại Nam Thực Lục — Tiền Biên, Quyển VII",
           "detail": "Chính sử ghi chép việc Nguyễn Hữu Cảnh lập phủ Gia Định năm 1698.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         },
         {
           "title": "Gia Định Thành Thông Chí",
           "detail": "Trịnh Hoài Đức (đầu thế kỷ XIX); địa chí cổ về vùng đất Nam Bộ.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -1069,10 +1414,18 @@
       "id": "rach-gam-xoai-mut",
       "modernName": "Rạch Gầm – Xoài Mút",
       "ancientNames": [
-        { "eraId": "tay-son", "eraLabel": "Năm 1785", "name": "Khúc sông Tiền từ Rạch Gầm đến Xoài Mút (Mỹ Tho)", "note": "Địa điểm trận thủy chiến của Nguyễn Huệ đánh tan quân Xiêm ngày 19/1/1785." }
+        {
+          "eraId": "tay-son",
+          "eraLabel": "Năm 1785",
+          "name": "Khúc sông Tiền từ Rạch Gầm đến Xoài Mút (Mỹ Tho)",
+          "note": "Địa điểm trận thủy chiến của Nguyễn Huệ đánh tan quân Xiêm ngày 19/1/1785."
+        }
       ],
-      "province": "Huyện Châu Thành, tỉnh Tiền Giang",
-      "coords": [106.256, 10.338],
+      "province": "Tỉnh Đồng Tháp (khu vực Châu Thành, tỉnh Tiền Giang cũ)",
+      "coords": [
+        106.256,
+        10.338
+      ],
       "type": "battlefield",
       "summary": "Đoạn sông Tiền dài khoảng 7 km giữa hai nhánh rạch Rạch Gầm và Xoài Mút cùng cù lao Thới Sơn, nơi Nguyễn Huệ bố trí trận địa phục kích tiêu diệt 5 vạn quân Xiêm vào rạng sáng ngày 19/1/1785.",
       "keyEvents": [
@@ -1094,7 +1447,7 @@
         {
           "title": "Di tích Quốc gia đặc biệt Địa điểm Chiến thắng Rạch Gầm – Xoài Mút",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -1102,11 +1455,24 @@
       "id": "ha-tien",
       "modernName": "Hà Tiên",
       "ancientNames": [
-        { "eraId": "trinh-nguyen", "eraLabel": "Từ năm 1708", "name": "Trấn Hà Tiên (Mang Khảm xưa)", "note": "Mạc Cửu khai phá và dâng đất quy phục chúa Nguyễn Phúc Chu năm 1708." },
-        { "eraId": "nguyen", "eraLabel": "Từ năm 1832", "name": "Tỉnh Hà Tiên (Nam Kỳ lục tỉnh)", "note": "Một trong sáu tỉnh của Nam Kỳ lục tỉnh do vua Minh Mạng thiết lập năm 1832." }
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Từ năm 1708",
+          "name": "Trấn Hà Tiên (Mang Khảm xưa)",
+          "note": "Mạc Cửu khai phá và dâng đất quy phục chúa Nguyễn Phúc Chu năm 1708."
+        },
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Từ năm 1832",
+          "name": "Tỉnh Hà Tiên (Nam Kỳ lục tỉnh)",
+          "note": "Một trong sáu tỉnh của Nam Kỳ lục tỉnh do vua Minh Mạng thiết lập năm 1832."
+        }
       ],
-      "province": "TP. Hà Tiên, tỉnh Kiên Giang",
-      "coords": [104.488, 10.383],
+      "province": "Tỉnh An Giang (khu vực Hà Tiên, tỉnh Kiên Giang cũ)",
+      "coords": [
+        104.488,
+        10.383
+      ],
       "type": "port",
       "summary": "Thương cảng và trấn biên hải cực Tây Nam bên Vịnh Thái Lan do Mạc Cửu dâng lên chúa Nguyễn năm 1708, nổi tiếng với Tao đàn Chiêu Anh Các và tập thơ \"Hà Tiên thập vịnh\" của Mạc Thiên Tích.",
       "keyEvents": [
@@ -1134,7 +1500,7 @@
         {
           "title": "Đại Nam Thực Lục — Tiền Biên, Quyển VIII",
           "detail": "Ghi chép việc thành lập trấn Hà Tiên năm 1708.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
         }
       ]
     },
@@ -1142,12 +1508,30 @@
       "id": "dat-mui-ca-mau",
       "modernName": "Đất Mũi – Cà Mau",
       "ancientNames": [
-        { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVIII", "name": "Đạo Long Xuyên (thuộc Trấn Hà Tiên)", "note": "Vùng đất cực Nam bán đảo Cà Mau được lưu dân khai phá và đặt đơn vị quản lý thuộc trấn Hà Tiên." },
-        { "eraId": "nguyen", "eraLabel": "Thế kỷ XIX", "name": "Huyện Long Xuyên (Tỉnh Hà Tiên)", "note": "Điểm cực Nam đất liền của nước Đại Nam thời nhà Nguyễn." },
-        { "eraId": "vn-2025-nay", "eraLabel": "Hiện nay", "name": "Xã Đất Mũi (Tỉnh Cà Mau — Mốc GPS 0001)", "note": "Điểm cực Nam trên đất liền của nước CHXHCN Việt Nam." }
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Thế kỷ XVIII",
+          "name": "Đạo Long Xuyên (thuộc Trấn Hà Tiên)",
+          "note": "Vùng đất cực Nam bán đảo Cà Mau được lưu dân khai phá và đặt đơn vị quản lý thuộc trấn Hà Tiên."
+        },
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Thế kỷ XIX",
+          "name": "Huyện Long Xuyên (Tỉnh Hà Tiên)",
+          "note": "Điểm cực Nam đất liền của nước Đại Nam thời nhà Nguyễn."
+        },
+        {
+          "eraId": "vn-2025-nay",
+          "eraLabel": "Hiện nay",
+          "name": "Xã Đất Mũi (Tỉnh Cà Mau — Mốc GPS 0001)",
+          "note": "Điểm cực Nam trên đất liền của nước CHXHCN Việt Nam."
+        }
       ],
-      "province": "Xã Đất Mũi, huyện Ngọc Hiển, tỉnh Cà Mau",
-      "coords": [104.717, 8.625],
+      "province": "Tỉnh Cà Mau (khu vực Đất Mũi – Ngọc Hiển cũ)",
+      "coords": [
+        104.717,
+        8.625
+      ],
       "type": "landmark",
       "summary": "Điểm cực Nam trên đất liền của Việt Nam, nơi giao tiếp giữa Biển Đông và Vịnh Thái Lan, đánh dấu bước hoàn tất quá trình khai phá mở cõi phương Nam và đặt Mốc tọa độ quốc gia GPS 0001.",
       "keyEvents": [
@@ -1175,12 +1559,12 @@
         {
           "title": "Gia Định Thành Thông Chí và Đại Nam Nhất Thống Chí",
           "detail": "Tư liệu địa chí cổ về vùng đất Long Xuyên – Cà Mau.",
-          "url": "https://vass.gov.vn/"
+          "url": ""
         },
         {
           "title": "Cổng Thông tin điện tử tỉnh Cà Mau",
           "detail": "Tư liệu về Mốc tọa độ quốc gia GPS 0001 và Khu Dự trữ Sinh quyển Thế giới Mũi Cà Mau.",
-          "url": "https://camau.gov.vn/"
+          "url": ""
         }
       ]
     },
@@ -1188,11 +1572,24 @@
       "id": "dien-bien-phu",
       "modernName": "Điện Biên Phủ",
       "ancientNames": [
-        { "eraId": "nguyen", "eraLabel": "Năm 1841", "name": "Phủ Điện Biên (Mường Thanh)", "note": "Vua Thiệu Trị đặt tên phủ Điện Biên năm 1841 (nghĩa là miền biên cương yên ổn)." },
-        { "eraId": "viet-nam-1945-1975", "eraLabel": "Năm 1954", "name": "Chiến trường Điện Biên Phủ", "note": "Chiến thắng 56 ngày đêm (13/3 – 7/5/1954) kết thúc 9 năm kháng chiến chống thực dân Pháp." }
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Năm 1841",
+          "name": "Phủ Điện Biên (Mường Thanh)",
+          "note": "Vua Thiệu Trị đặt tên phủ Điện Biên năm 1841 (nghĩa là miền biên cương yên ổn)."
+        },
+        {
+          "eraId": "viet-nam-1945-1975",
+          "eraLabel": "Năm 1954",
+          "name": "Chiến trường Điện Biên Phủ",
+          "note": "Chiến thắng 56 ngày đêm (13/3 – 7/5/1954) kết thúc 9 năm kháng chiến chống thực dân Pháp."
+        }
       ],
-      "province": "TP. Điện Biên Phủ, tỉnh Điện Biên",
-      "coords": [103.016, 21.386],
+      "province": "Tỉnh Điện Biên (khu vực Điện Biên Phủ)",
+      "coords": [
+        103.016,
+        21.386
+      ],
       "type": "battlefield",
       "summary": "Thung lũng Mường Thanh thuộc vùng Tây Bắc, nơi Quân đội nhân dân Việt Nam do Đại tướng Võ Nguyên Giáp chỉ huy đánh bại tập đoàn cứ điểm của thực dân Pháp ngày 7/5/1954 sau 56 ngày đêm chiến đấu.",
       "keyEvents": [
@@ -1220,7 +1617,7 @@
         {
           "title": "Di tích Quốc gia đặc biệt Chiến trường Điện Biên Phủ",
           "detail": "Cục Di sản văn hóa và Cổng TTĐT Chính phủ Việt Nam.",
-          "url": "https://chinhphu.vn/"
+          "url": ""
         }
       ]
     },
@@ -1228,13 +1625,36 @@
       "id": "hoang-sa",
       "modernName": "Quần đảo Hoàng Sa",
       "ancientNames": [
-        { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVII – XVIII", "name": "Bãi Cát Vàng / Đại Trường Sa / Hoàng Sa", "note": "Chính quyền chúa Nguyễn lập Đội Hoàng Sa hằng năm ra khai thác, tuần tra và đo đạc (ghi chép trong Toản Tập Thiên Nam Tứ Chí Lộ Đồ Thư 1686 và Phủ Biên Tạp Lục 1776)." },
-        { "eraId": "nguyen", "eraLabel": "Thế kỷ XIX", "name": "Hoàng Sa (Đại Nam Nhất Thống Toàn Đồ 1838)", "note": "Vua Gia Long (1816) và Minh Mạng (1833–1838) phái thủy quân cắm cờ, dựng miếu, cắm bài gỗ chủ quyền và vẽ bản đồ nhà nước." },
-        { "eraId": "vn-1975-2025", "eraLabel": "Trước 01/07/2025", "name": "Huyện Hoàng Sa, TP. Đà Nẵng", "note": "Đơn vị hành chính trực thuộc TP. Đà Nẵng." },
-        { "eraId": "vn-2025-nay", "eraLabel": "Từ 01/07/2025 – nay", "name": "Đặc khu Hoàng Sa, TP. Đà Nẵng (Việt Nam)", "note": "Chuyển đổi mô hình từ huyện đảo thành Đặc khu Hoàng Sa trực thuộc Thành phố Đà Nẵng từ ngày 01/7/2025." }
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Thế kỷ XVII – XVIII",
+          "name": "Bãi Cát Vàng / Đại Trường Sa / Hoàng Sa",
+          "note": "Chính quyền chúa Nguyễn lập Đội Hoàng Sa hằng năm ra khai thác, tuần tra và đo đạc (ghi chép trong Toản Tập Thiên Nam Tứ Chí Lộ Đồ Thư 1686 và Phủ Biên Tạp Lục 1776)."
+        },
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Thế kỷ XIX",
+          "name": "Hoàng Sa (Đại Nam Nhất Thống Toàn Đồ 1838)",
+          "note": "Vua Gia Long (1816) và Minh Mạng (1833–1838) phái thủy quân cắm cờ, dựng miếu, cắm bài gỗ chủ quyền và vẽ bản đồ nhà nước."
+        },
+        {
+          "eraId": "vn-1975-2025",
+          "eraLabel": "Trước 01/07/2025",
+          "name": "Huyện Hoàng Sa, TP. Đà Nẵng",
+          "note": "Đơn vị hành chính trực thuộc TP. Đà Nẵng."
+        },
+        {
+          "eraId": "vn-2025-nay",
+          "eraLabel": "Từ 01/07/2025 – nay",
+          "name": "Đặc khu Hoàng Sa, TP. Đà Nẵng (Việt Nam)",
+          "note": "Chuyển đổi mô hình từ huyện đảo thành Đặc khu Hoàng Sa trực thuộc Thành phố Đà Nẵng từ ngày 01/7/2025."
+        }
       ],
       "province": "Đặc khu Hoàng Sa, TP. Đà Nẵng (Việt Nam)",
-      "coords": [112.020, 16.530],
+      "coords": [
+        112.02,
+        16.53
+      ],
       "type": "island",
       "summary": "Quần đảo gồm nhóm An Vĩnh và nhóm Lưỡi Liềm (đảo Phú Lâm, đảo Hoàng Sa, đảo Linh Côn, đảo Tri Tôn...) trên Biển Đông, nơi Nhà nước Việt Nam đã xác lập và thực thi chủ quyền liên tục, hòa bình ít nhất từ thế kỷ XVII.",
       "keyEvents": [
@@ -1273,13 +1693,18 @@
       "sources": [
         {
           "title": "Châu bản triều Nguyễn (Di sản Tư liệu Thế giới UNESCO 2017)",
-          "detail": "Trung tâm Lưu trữ Quốc gia I — lưu giữ bản gốc các văn bản hành chính triều Nguyễn về Hoàng Sa và Trường Sa.",
-          "url": "https://archives.org.vn/"
+          "detail": "UNESCO Memory of the World — lưu giữ văn bản hành chính triều Nguyễn về Hoàng Sa và Trường Sa tại Trung tâm Lưu trữ Quốc gia I.",
+          "url": "https://www.unesco.org/en/memory-world/imperial-archives-nguyen-dynasty-1802-1945"
         },
         {
-          "title": "Bộ Ngoại giao Việt Nam — Tư liệu Chủ quyền Hoàng Sa và Trường Sa",
-          "detail": "Ủy ban Biên giới Quốc gia, Bộ Ngoại giao nước CHXHCN Việt Nam.",
-          "url": "https://mofa.gov.vn/"
+          "title": "Luật Biển Việt Nam số 18/2012/QH13 (21/6/2012)",
+          "detail": "Quốc hội khóa XIII — khẳng định chủ quyền Việt Nam đối với Quần đảo Hoàng Sa và Quần đảo Trường Sa.",
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=163056"
+        },
+        {
+          "title": "Nghị quyết số 1659/NQ-UBTVQH15 ngày 16/6/2025 của Ủy ban Thường vụ Quốc hội",
+          "detail": "Thành lập Đặc khu Hoàng Sa thuộc Thành phố Đà Nẵng từ ngày 01/7/2025.",
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213991"
         }
       ]
     },
@@ -1287,13 +1712,36 @@
       "id": "truong-sa",
       "modernName": "Quần đảo Trường Sa",
       "ancientNames": [
-        { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVII – XVIII", "name": "Bắc Hải / Đại Trường Sa", "note": "Chính quyền chúa Nguyễn lập Đội Bắc Hải (kiêm quản dưới Đội Hoàng Sa) ra tuần tra, khai thác vùng quần đảo phía Nam Biển Đông." },
-        { "eraId": "nguyen", "eraLabel": "Thế kỷ XIX (1838)", "name": "Vạn Lý Trường Sa", "note": "Thể hiện rõ cùng Hoàng Sa trên bản đồ Đại Nam Nhất Thống Toàn Đồ thời vua Minh Mạng." },
-        { "eraId": "vn-1975-2025", "eraLabel": "Trước 01/07/2025", "name": "Huyện Trường Sa, tỉnh Khánh Hòa", "note": "Đơn vị hành chính trực thuộc tỉnh Khánh Hòa, gồm thị trấn Trường Sa và hai xã đảo Song Tử Tây, Sinh Tồn." },
-        { "eraId": "vn-2025-nay", "eraLabel": "Từ 01/07/2025 – nay", "name": "Đặc khu Trường Sa, tỉnh Khánh Hòa (Việt Nam)", "note": "Chuyển đổi mô hình từ huyện đảo thành Đặc khu Trường Sa trực thuộc tỉnh Khánh Hòa từ ngày 01/7/2025." }
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Thế kỷ XVII – XVIII",
+          "name": "Bắc Hải / Đại Trường Sa",
+          "note": "Chính quyền chúa Nguyễn lập Đội Bắc Hải (kiêm quản dưới Đội Hoàng Sa) ra tuần tra, khai thác vùng quần đảo phía Nam Biển Đông."
+        },
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Thế kỷ XIX (1838)",
+          "name": "Vạn Lý Trường Sa",
+          "note": "Thể hiện rõ cùng Hoàng Sa trên bản đồ Đại Nam Nhất Thống Toàn Đồ thời vua Minh Mạng."
+        },
+        {
+          "eraId": "vn-1975-2025",
+          "eraLabel": "Trước 01/07/2025",
+          "name": "Huyện Trường Sa, tỉnh Khánh Hòa",
+          "note": "Đơn vị hành chính trực thuộc tỉnh Khánh Hòa, gồm thị trấn Trường Sa và hai xã đảo Song Tử Tây, Sinh Tồn."
+        },
+        {
+          "eraId": "vn-2025-nay",
+          "eraLabel": "Từ 01/07/2025 – nay",
+          "name": "Đặc khu Trường Sa, tỉnh Khánh Hòa (Việt Nam)",
+          "note": "Chuyển đổi mô hình từ huyện đảo thành Đặc khu Trường Sa trực thuộc tỉnh Khánh Hòa từ ngày 01/7/2025."
+        }
       ],
       "province": "Đặc khu Trường Sa, tỉnh Khánh Hòa (Việt Nam)",
-      "coords": [113.800, 9.850],
+      "coords": [
+        113.8,
+        9.85
+      ],
       "type": "island",
       "summary": "Quần đảo nằm ở phía Nam Biển Đông gồm nhiều đảo nổi và bãi san hô (Trường Sa Lớn, Song Tử Tây, Nam Yết, Sinh Tồn, Sơn Ca, Phan Vinh, An Bang...), thuộc chủ quyền không thể tranh cãi của Việt Nam.",
       "keyEvents": [
@@ -1331,14 +1779,19 @@
       ],
       "sources": [
         {
-          "title": "Bộ Ngoại giao nước CHXHCN Việt Nam — Chủ quyền đối với Trường Sa",
-          "detail": "Tư liệu lịch sử về quần đảo và quy định về các vùng biển theo UNCLOS 1982.",
-          "url": "https://mofa.gov.vn/"
+          "title": "Luật Biển Việt Nam số 18/2012/QH13 (21/6/2012)",
+          "detail": "Quốc hội khóa XIII — khẳng định chủ quyền Việt Nam đối với Quần đảo Hoàng Sa và Quần đảo Trường Sa.",
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=163056"
         },
         {
-          "title": "Luật Biển Việt Nam (Luật số 18/2012/QH13)",
-          "detail": "Quốc hội nước CHXHCN Việt Nam thông qua ngày 21/6/2012.",
-          "url": "https://chinhphu.vn/"
+          "title": "Nghị quyết số 1667/NQ-UBTVQH15 ngày 16/6/2025 của Ủy ban Thường vụ Quốc hội",
+          "detail": "Thành lập Đặc khu Trường Sa thuộc tỉnh Khánh Hòa từ ngày 01/7/2025.",
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213979"
+        },
+        {
+          "title": "Phủ Biên Tạp Lục (1776), Quyển II",
+          "detail": "Lê Quý Đôn; bản dịch Viện Sử học Việt Nam (NXB Khoa học Xã hội) — ghi chép về Đội Hoàng Sa và Đội Bắc Hải.",
+          "url": ""
         }
       ]
     },
@@ -1346,11 +1799,24 @@
       "id": "con-dao",
       "modernName": "Côn Đảo",
       "ancientNames": [
-        { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVII – XVIII", "name": "Côn Lôn / Côn Nôn", "note": "Hải đảo tiền tiêu trên tuyến hàng hải Biển Đông do Đội Bắc Hải tuần tra." },
-        { "eraId": "phap-thuoc", "eraLabel": "1862 – 1975", "name": "Poulo Condore / Nhà tù Côn Đảo", "note": "Nơi giam cầm nhiều thế hệ chiến sĩ yêu nước và cách mạng Việt Nam." }
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Thế kỷ XVII – XVIII",
+          "name": "Côn Lôn / Côn Nôn",
+          "note": "Hải đảo tiền tiêu trên tuyến hàng hải Biển Đông do Đội Bắc Hải tuần tra."
+        },
+        {
+          "eraId": "phap-thuoc",
+          "eraLabel": "1862 – 1975",
+          "name": "Poulo Condore / Nhà tù Côn Đảo",
+          "note": "Nơi giam cầm nhiều thế hệ chiến sĩ yêu nước và cách mạng Việt Nam."
+        }
       ],
-      "province": "Đặc khu Côn Đảo, TP. Hồ Chí Minh (01/7/2025)",
-      "coords": [106.605, 8.685],
+      "province": "Đặc khu Côn Đảo, TP. Hồ Chí Minh (từ 01/7/2025)",
+      "coords": [
+        106.605,
+        8.685
+      ],
       "type": "island",
       "summary": "Quần đảo gồm 16 hòn đảo ngoài khơi Đông Nam Bộ, ghi dấu lịch sử hàng hải cổ và tinh thần đấu tranh kiên trì tại Di tích Quốc gia đặc biệt Nhà tù Côn Đảo (1862–1975).",
       "keyEvents": [
@@ -1378,7 +1844,12 @@
         {
           "title": "Di tích Quốc gia đặc biệt Nhà tù Côn Đảo",
           "detail": "Cục Di sản văn hóa, Bộ Văn hóa, Thể thao và Du lịch.",
-          "url": "https://dsvh.gov.vn/"
+          "url": ""
+        },
+        {
+          "title": "Nghị quyết số 1685/NQ-UBTVQH15 ngày 16/6/2025 của Ủy ban Thường vụ Quốc hội",
+          "detail": "Thành lập Đặc khu Côn Đảo trực thuộc Thành phố Hồ Chí Minh từ ngày 01/7/2025.",
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214007"
         }
       ]
     },
@@ -1386,11 +1857,24 @@
       "id": "phu-quoc",
       "modernName": "Đảo Phú Quốc",
       "ancientNames": [
-        { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVIII", "name": "Đảo Phú Quốc (thuộc Trấn Hà Tiên)", "note": "Hòn đảo lớn nhất Việt Nam, thuộc phạm vi khai phá của trấn Hà Tiên từ đầu thế kỷ XVIII." },
-        { "eraId": "nguyen", "eraLabel": "Thế kỷ XIX", "name": "Tổng Phú Quốc (Tỉnh Hà Tiên)", "note": "Đơn vị hành chính trực thuộc tỉnh Hà Tiên thời Nguyễn." }
+        {
+          "eraId": "trinh-nguyen",
+          "eraLabel": "Thế kỷ XVIII",
+          "name": "Đảo Phú Quốc (thuộc Trấn Hà Tiên)",
+          "note": "Hòn đảo lớn nhất Việt Nam, thuộc phạm vi khai phá của trấn Hà Tiên từ đầu thế kỷ XVIII."
+        },
+        {
+          "eraId": "nguyen",
+          "eraLabel": "Thế kỷ XIX",
+          "name": "Tổng Phú Quốc (Tỉnh Hà Tiên)",
+          "note": "Đơn vị hành chính trực thuộc tỉnh Hà Tiên thời Nguyễn."
+        }
       ],
-      "province": "Đặc khu Phú Quốc, tỉnh An Giang (01/7/2025)",
-      "coords": [103.984, 10.227],
+      "province": "Đặc khu Phú Quốc, tỉnh An Giang (từ 01/7/2025)",
+      "coords": [
+        103.984,
+        10.227
+      ],
       "type": "island",
       "summary": "Hòn đảo lớn nhất Việt Nam nằm trong Vịnh Thái Lan, giữ vị trí trọng yếu về chủ quyền vùng biển Tây Nam và là căn cứ kháng chiến cuối cùng của nghĩa quân Nguyễn Trung Trực năm 1868.",
       "keyEvents": [
@@ -1418,7 +1902,12 @@
         {
           "title": "Gia Định Thành Thông Chí và Đại Nam Nhất Thống Chí",
           "detail": "Tư liệu địa chí cổ về đảo Phú Quốc thuộc trấn/tỉnh Hà Tiên.",
-          "url": "https://baotanglichsu.vn/"
+          "url": ""
+        },
+        {
+          "title": "Nghị quyết số 1654/NQ-UBTVQH15 ngày 16/6/2025 của Ủy ban Thường vụ Quốc hội",
+          "detail": "Thành lập Đặc khu Phú Quốc trực thuộc tỉnh An Giang từ ngày 01/7/2025.",
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214010"
         }
       ]
     }

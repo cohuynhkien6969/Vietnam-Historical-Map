@@ -1,6 +1,6 @@
 # HỒ SƠ NGHIÊN CỨU SỬ HỌC VÀ KIỂM CHỨNG NGUỒN TƯ LIỆU
 **Dự án:** Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam (Dự án mã nguồn mở, phi lợi nhuận)  
-**Phiên bản dữ liệu:** 2.1.0 (Cập nhật đối chiếu 63 ↔ 34 theo Nghị quyết 202/2025/QH15: 2026-12-16)  
+**Phiên bản dữ liệu:** 2.2.0 (Tổng kiểm toán link nguồn trực tiếp và đối chiếu 34 tỉnh/TP sau 01/7/2025: 2026-12-16)  
 **Phạm vi nghiên cứu:** `data/eras.json` (13 giai đoạn), `data/campaigns.json` (7 chiến dịch: 938–1975), `data/places.json` (33 địa danh cổ – kim), `data/provinces.json` (63 tỉnh, thành trước 01/7/2025 và 34 tỉnh, thành từ 01/7/2025).
 
 ---
@@ -89,22 +89,34 @@
 - **Tổng quan cấu trúc**:
   - **Trước 01/7/2025 (`preMerger63`)**: 63 đơn vị (6 TP trực thuộc Trung ương gồm Hà Nội, Huế, Hải Phòng, Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ và 57 tỉnh).
   - **Tại ngày 01/7/2025 (`postMerger34`)**: 34 đơn vị (6 TP trực thuộc Trung ương và 28 tỉnh), bao gồm **11 địa phương không thực hiện sắp xếp** (Khoản 24 Điều 1: Hà Nội, Huế, Cao Bằng, Điện Biên, Hà Tĩnh, Lai Châu, Lạng Sơn, Nghệ An, Quảng Ninh, Thanh Hóa, Sơn La) và **23 tỉnh, thành phố mới hợp nhất từ 52 tỉnh, thành phố cũ** (Khoản 1 đến Khoản 23 Điều 1).
-- **Kiểm chứng số liệu** — Diện tích và dân số 23 đơn vị hợp nhất khớp [Điều 1 Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf). Cần bổ sung nguồn trực tiếp cho 11 đơn vị giữ nguyên. Danh sách chỉ thể hiện đợt năm 2025. Lưu ý rõ 7 địa phương mới có trung tâm chính trị – hành chính đặt tại tỉnh lỵ không trùng tên tỉnh mới: Lào Cai (tại Yên Bái cũ), Bắc Ninh (tại Bắc Giang cũ), Quảng Trị (tại Đồng Hới – Quảng Bình cũ), Gia Lai (tại Quy Nhơn – Bình Định cũ), Tây Ninh (tại Tân An – Long An cũ), Đồng Tháp (tại Mỹ Tho – Tiền Giang cũ), An Giang (tại Rạch Giá – Kiên Giang cũ).
+- **Kiểm chứng số liệu** — Diện tích và dân số 23 đơn vị hợp nhất khớp trực tiếp [Điều 1 Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf). Đối với 11 đơn vị không thực hiện sắp xếp (Khoản 24 Điều 1 Nghị quyết 202/2025/QH15), số liệu diện tích và quy mô dân số (gồm dân số thường trú và tạm trú quy đổi) tổng hợp theo Hồ sơ Đề án sắp xếp đơn vị hành chính cấp tỉnh năm 2025 của Bộ Nội vụ / Chính phủ. Các đặc khu biển đảo trọng yếu được đối chiếu trực tiếp với các Nghị quyết ngày 16/6/2025 của Ủy ban Thường vụ Quốc hội: [1659/NQ-UBTVQH15 (Đà Nẵng — Đặc khu Hoàng Sa)](https://vanban.chinhphu.vn/?pageid=27160&docid=213991), [1667/NQ-UBTVQH15 (Khánh Hòa — Đặc khu Trường Sa)](https://vanban.chinhphu.vn/?pageid=27160&docid=213979), [1685/NQ-UBTVQH15 (TP. Hồ Chí Minh — Đặc khu Côn Đảo)](https://vanban.chinhphu.vn/?pageid=27160&docid=214007), [1654/NQ-UBTVQH15 (An Giang — Đặc khu Phú Quốc)](https://vanban.chinhphu.vn/?pageid=27160&docid=214010). Lưu ý 7 địa phương mới có trung tâm chính trị – hành chính đặt tại tỉnh lỵ không trùng tên tỉnh mới: Lào Cai (tại Yên Bái cũ), Bắc Ninh (tại Bắc Giang cũ), Quảng Trị (tại Đồng Hới – Quảng Bình cũ), Gia Lai (tại Quy Nhơn – Bình Định cũ), Tây Ninh (tại Tân An – Long An cũ), Đồng Tháp (tại Mỹ Tho – Tiền Giang cũ), An Giang (tại Rạch Giá – Kiên Giang cũ).
 
 ---
 
 ## 6. Danh mục Tài liệu Tham khảo Chính thống
 
+### 6.1. Chính sử, Thư tịch cổ và Công trình Nghiên cứu (Bản in học thuật)
 - Ngô Sĩ Liên và các sử thần triều Lê, *Đại Việt Sử Ký Toàn Thư*, bản dịch Viện Khoa học Xã hội Việt Nam, NXB Khoa học Xã hội.
-- Quốc sử quán triều Nguyễn, *Khâm Định Việt Sử Thông Giám Cương Mục*, bản dịch Viện Sử học Việt Nam.
-- Quốc sử quán triều Nguyễn, *Đại Nam Thực Lục* (Tiền Biên và Chính Biên), bản dịch Viện Sử học Việt Nam.
-- Quốc sử quán triều Nguyễn, *Đại Nam Nhất Thống Chí*, bản dịch Viện Sử học Việt Nam.
-- Lê Quý Đôn (1776), *Phủ Biên Tạp Lục*, bản dịch Viện Sử học Việt Nam.
+- Quốc sử quán triều Nguyễn, *Khâm Định Việt Sử Thông Giám Cương Mục*, bản dịch Viện Sử học Việt Nam, NXB Giáo dục.
+- Quốc sử quán triều Nguyễn, *Đại Nam Thực Lục* (Tiền Biên và Chính Biên), bản dịch Viện Sử học Việt Nam, NXB Giáo dục.
+- Quốc sử quán triều Nguyễn, *Đại Nam Nhất Thống Chí*, bản dịch Viện Sử học Việt Nam, NXB Thuận Hóa.
+- Lê Quý Đôn (1776), *Phủ Biên Tạp Lục*, bản dịch Viện Sử học Việt Nam, NXB Khoa học Xã hội.
 - Trịnh Hoài Đức, *Gia Định Thành Thông Chí*.
 - Ngô gia văn phái, *Hoàng Lê Nhất Thống Chí*.
 - Viện Sử học (Viện Hàn lâm KHXH Việt Nam), *Lịch sử Việt Nam* (15 tập, NXB Khoa học Xã hội, 2017).
-- Trung tâm Lưu trữ Quốc gia I — *Châu bản triều Nguyễn* (`https://archives.org.vn/`).
-- Bộ Ngoại giao nước CHXHCN Việt Nam (`https://mofa.gov.vn/`).
-- Cổng Thông tin điện tử Chính phủ nước CHXHCN Việt Nam (`https://chinhphu.vn/`).
-- Bảo tàng Lịch sử Quốc gia (`https://baotanglichsu.vn/`) và Cục Di sản văn hóa (`https://dsvh.gov.vn/`).
-- UNESCO World Heritage Centre: Huế (`678`), Hội An (`948`), Thăng Long (`1328`), Thành Nhà Hồ (`1358`), Tràng An (`1438`) và Di sản Phi vật thể Tín ngưỡng thờ cúng Hùng Vương (2012).
+- Hà Văn Tấn – Phạm Thị Tâm, *Kháng chiến chống xâm lược Nguyên Mông thế kỷ XIII*, NXB Khoa học Xã hội.
+
+### 6.2. Văn bản Pháp luật và Hồ sơ Di sản Trực tuyến (URL trực tiếp đã kiểm chứng)
+- [Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội khóa XV (PDF bản ký chính thức)](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) — Sắp xếp đơn vị hành chính cấp tỉnh (63 → 34).
+- [Nghị quyết số 60-NQ/TW ngày 12/4/2025 (Cổng Xây dựng chính sách, pháp luật — Chính phủ)](https://xaydungchinhsach.chinhphu.vn/du-kien-ten-goi-cac-don-vi-hanh-chinh-cap-tinh-moi-sau-sap-nhap-hop-nhat-119250414065709871.htm) — Tên gọi và trung tâm chính trị – hành chính 34 tỉnh, thành phố.
+- [Danh sách 3.321 đơn vị hành chính cấp xã tại 34 tỉnh, thành phố sau sắp xếp (Chính phủ)](https://xaydungchinhsach.chinhphu.vn/danh-sach-3321-don-vi-hanh-chinh-cap-xa-tai-34-tinh-thanh-sau-sap-xep-sap-nhap-119250710102358656.htm).
+- [Nghị quyết số 175/2024/QH15 ngày 30/11/2024](https://vanban.chinhphu.vn/?pageid=27160&docid=211916) — Thành lập Thành phố Huế trực thuộc Trung ương.
+- [Nghị quyết số 1659/NQ-UBTVQH15 ngày 16/6/2025](https://vanban.chinhphu.vn/?pageid=27160&docid=213991) — ĐVHC cấp xã TP. Đà Nẵng (Đặc khu Hoàng Sa).
+- [Nghị quyết số 1667/NQ-UBTVQH15 ngày 16/6/2025](https://vanban.chinhphu.vn/?pageid=27160&docid=213979) — ĐVHC cấp xã tỉnh Khánh Hòa (Đặc khu Trường Sa).
+- [Nghị quyết số 1685/NQ-UBTVQH15 ngày 16/6/2025](https://vanban.chinhphu.vn/?pageid=27160&docid=214007) — ĐVHC cấp xã TP. Hồ Chí Minh (Đặc khu Côn Đảo).
+- [Nghị quyết số 1654/NQ-UBTVQH15 ngày 16/6/2025](https://vanban.chinhphu.vn/?pageid=27160&docid=214010) — ĐVHC cấp xã tỉnh An Giang (Đặc khu Phú Quốc).
+- [Luật Biển Việt Nam số 18/2012/QH13 ngày 21/6/2012](https://vanban.chinhphu.vn/?pageid=27160&docid=163056).
+- [Châu bản triều Nguyễn — UNESCO Memory of the World (2017)](https://www.unesco.org/en/memory-world/imperial-archives-nguyen-dynasty-1802-1945).
+- [Tín ngưỡng thờ cúng Hùng Vương ở Phú Thọ — UNESCO Intangible Cultural Heritage (2012)](https://ich.unesco.org/en/RL/worship-of-hung-kings-in-phu-th-00735).
+- [Không gian Văn hóa Cồng chiêng Tây Nguyên — UNESCO Intangible Cultural Heritage (2005/2008)](https://ich.unesco.org/en/RL/space-of-gong-culture-00120).
+- UNESCO World Heritage Centre: [Cố đô Huế](https://whc.unesco.org/en/list/678/), [Đô thị cổ Hội An](https://whc.unesco.org/en/list/948/), [Hoàng thành Thăng Long](https://whc.unesco.org/en/list/1328/), [Thành Nhà Hồ](https://whc.unesco.org/en/list/1358/), [Quần thể Tràng An – Hoa Lư](https://whc.unesco.org/en/list/1438/).

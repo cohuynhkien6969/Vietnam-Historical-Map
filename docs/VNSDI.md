@@ -1,6 +1,8 @@
 # Đề nghị cung cấp địa giới cấp tỉnh cho Đại Việt Sử Đồ
 
-Bản nháp ngày 16/12/2026, chưa gửi. Trên [VNSDI](https://vnsdi.mae.gov.vn/home), chọn **Bản đồ hành chính Việt Nam → Đăng ký sử dụng dữ liệu**. Nếu biểu mẫu sau đăng nhập không đủ chỗ, dùng [trang liên hệ](https://vnsdi.mae.gov.vn/contact) hoặc email vnsdi@mae.gov.vn. Chỉ điền thông tin liên hệ thật trong kênh gửi riêng.
+Bản nháp ngày 16/12/2026, chưa gửi. Trên [Cổng thông tin không gian địa lý Việt Nam (VNSDI)](https://vnsdi.mae.gov.vn/home) (cổng đăng ký chính thức), chọn **Bản đồ hành chính Việt Nam → Đăng ký sử dụng dữ liệu**. Nếu biểu mẫu sau đăng nhập không đủ chỗ, dùng [trang liên hệ VNSDI](https://vnsdi.mae.gov.vn/contact) hoặc email `vnsdi@mae.gov.vn`. Chỉ điền thông tin liên hệ thật trong kênh gửi riêng.
+
+> **Ghi chú hiện trạng:** Bản xem trước trực tuyến hiện sử dụng lớp nền đất liền và 34 tỉnh/thành sau sắp xếp chuyển đổi từ [Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (`HCVN_9tr_2025`, CC BY 4.0)](https://dulieu.mae.gov.vn/downloads/01a17658-5a97-763b-a0d0-a94a6c720c35) trên Cổng dữ liệu mở Bộ Nông nghiệp và Môi trường; phần 63 tỉnh trước sắp xếp giữ ở dạng tra cứu danh sách theo [Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) trong khi chờ VNSDI cấp quyền dữ liệu vector chính thức.
 
 ## Nội dung ngắn cho ô mục đích
 
@@ -25,7 +27,7 @@ Website dự kiến gửi dữ liệu đã chuyển đổi tới trình duyệt 
 
 Xin cho biết giấy phép, cách ghi công, phí nếu có, thời hạn, giới hạn sử dụng và điều kiện áp dụng với người nhận tiếp theo, kể cả giới hạn thương mại. Dự án sẽ ghi nhận điều khoản riêng của từng bộ dữ liệu.
 
-Xin hướng dẫn nguồn bản đồ chuẩn biên giới quốc gia, cách đối chiếu phần biển đảo, đặc biệt là Hoàng Sa và Trường Sa, và thủ tục cần thực hiện trước khi công bố bản đồ trực tuyến. Nếu Trung tâm không trực tiếp cấp quyền, kính mong được hướng dẫn đến đơn vị có thẩm quyền.
+Xin hướng dẫn nguồn bản đồ chuẩn biên giới quốc gia, cách đối chiếu phần biển đảo, đặc biệt là Quần đảo Hoàng Sa (Đặc khu Hoàng Sa, TP. Đà Nẵng) và Quần đảo Trường Sa (Đặc khu Trường Sa, tỉnh Khánh Hòa), cùng thủ tục cần thực hiện trước khi công bố bản đồ trực tuyến. Nếu Trung tâm không trực tiếp cấp quyền, kính mong được hướng dẫn đến đơn vị có thẩm quyền.
 
 Xin trân trọng cảm ơn.
 

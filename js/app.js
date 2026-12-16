@@ -126,8 +126,10 @@ class DaiVietSuDoApp {
       this.data.legal = legalDoc;
       this.data.provinces = provincesDoc;
       this.data.provincesGeo = provinces34GeoDoc;
+      this.data.mapAttribution = provinces34GeoDoc?.meta?.attribution || geo?.meta?.attribution || null;
 
       this.legalCtrl.setLegalData(legalDoc);
+      this.legalCtrl.setMapAttribution(this.data.mapAttribution);
       this.renderer.setGeoData(geo);
       this.renderer.setProvincesData(provinces34GeoDoc, provincesDoc);
       this._buildTimeline();
@@ -293,14 +295,21 @@ class DaiVietSuDoApp {
 
     if (this.state.mode === 'eras') {
       if (this.state.selectedProvince && this.data.provinces) {
-        renderProvinceDetailPanel(this.panelContentEl, this.state.selectedProvince, this.data.provinces, handlers);
+        renderProvinceDetailPanel(
+          this.panelContentEl,
+          this.state.selectedProvince,
+          this.data.provinces,
+          handlers,
+          this.data.mapAttribution
+        );
       } else {
         const era = this.data.eras[this.state.eraIndex];
         const adminCtx = this.data.provinces && this.state.adminLayerMode !== 'off'
           ? {
               mode: this.state.adminLayerMode,
               filter: this.state.provinceFilter,
-              provincesData: this.data.provinces
+              provincesData: this.data.provinces,
+              mapAttribution: this.data.mapAttribution
             }
           : null;
         renderEraPanel(this.panelContentEl, era, handlers, adminCtx);

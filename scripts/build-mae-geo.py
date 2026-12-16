@@ -63,16 +63,21 @@ TRUONG_SA_GUARD_BOX = box(111.0, 7.4, 116.5, 12.0)
 
 ATTRIBUTION_META = {
     "sourceTitle": "Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (HCVN_9tr_2025)",
-    "author": "Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam",
+    "author": "Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam · Bộ Nông nghiệp và Môi trường",
     "sourceUrl": "https://dulieu.mae.gov.vn/downloads/01a17658-5a97-763b-a0d0-a94a6c720c35",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "pdfSha256": EXPECTED_SHA256,
     "changesMade": (
-        "Trích xuất lớp địa phận 34 đơn vị hành chính trên đất liền và lớp nền quốc gia/lân cận "
-        "từ tệp PDF gốc; chuyển đổi từ hệ chiếu VN-2000 Lambert Conformal Conic (tọa độ trang PDF) "
-        "sang WGS84 [lng, lat], gán mã định danh theo Nghị quyết 202/2025/QH15, giản lược đỉnh và "
-        "tính tọa độ nhãn phục vụ hiển thị bản đồ SVG trên web."
+        "Trích xuất lớp địa phận 34 đơn vị hành chính trên đất liền, 7 đảo ven bờ tiêu biểu và lớp nền "
+        "quốc gia/lân cận từ tệp PDF gốc; chuyển đổi từ hệ chiếu VN-2000 Lambert Conformal Conic "
+        "(tọa độ trang PDF) sang WGS84 [lng, lat], gán mã định danh theo Nghị quyết 202/2025/QH15, "
+        "giản lược đỉnh, tính tọa độ nhãn và cắt ước lệ 14 lớp minh họa tiến trình lịch sử trên nền đất liền."
+    ),
+    "noEndorsement": (
+        "Việc trích xuất, chuyển đổi hệ tọa độ và hiển thị dữ liệu theo giấy phép CC BY 4.0 "
+        "không hàm ý Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam hay Bộ Nông nghiệp và Môi trường "
+        "bảo trợ hoặc chứng thực dự án này hay cách sử dụng của dự án."
     ),
 }
 
@@ -327,6 +332,7 @@ def rebuild_historical_territories(mainland: MultiPolygon) -> dict[str, Any]:
         out[tid] = {
             "id": tid,
             "label": label,
+            "isSchematicHistorical": True,
             "southLimitNote": south_note,
             "note": note,
             "centroid": [round(c.x, 4), round(c.y, 4)],
@@ -339,6 +345,71 @@ def rebuild_historical_territories(mainland: MultiPolygon) -> dict[str, Any]:
             "geometry": geom_to_geojson(mp, decimals=3),
         }
     return out
+
+
+def sync_islands_with_mae(existing_islands: list[dict[str, Any]], geoms34: dict[str, MultiPolygon]) -> list[dict[str, Any]]:
+    """
+    Cập nhật lớp islands trong data/vietnam-geo.json:
+    - Đồng bộ tên đơn vị hành chính biển đảo sau 01/7/2025 (Đặc khu Hoàng Sa, Đặc khu Trường Sa và các đặc khu ven bờ).
+    - Trích trực tiếp đa giác 7 đảo ven bờ tiêu biểu từ geoms34 (nguồn CC BY 4.0 của Bộ) thay cho đa giác cũ.
+    """
+    coastal_updates: dict[str, tuple[str, str, str]] = {
+        "phu-quoc": (
+            "an-giang",
+            "An Giang",
+            "Đặc khu Phú Quốc, tỉnh An Giang (trước 01/7/2025 thuộc tỉnh Kiên Giang)",
+        ),
+        "con-dao": (
+            "ho-chi-minh",
+            "TP. Hồ Chí Minh",
+            "Đặc khu Côn Đảo, TP. Hồ Chí Minh (trước 01/7/2025 thuộc tỉnh Bà Rịa – Vũng Tàu)",
+        ),
+        "bach-long-vi": (
+            "hai-phong",
+            "TP. Hải Phòng",
+            "Đặc khu Bạch Long Vĩ, TP. Hải Phòng",
+        ),
+        "cat-ba": (
+            "hai-phong",
+            "TP. Hải Phòng",
+            "Đặc khu Cát Hải, TP. Hải Phòng",
+        ),
+        "ly-son": (
+            "quang-ngai",
+            "Quảng Ngãi",
+            "Đặc khu Lý Sơn, tỉnh Quảng Ngãi (nơi xuất phát của Đội Hoàng Sa xưa)",
+        ),
+        "cu-lao-cham": (
+            "da-nang",
+            "TP. Đà Nẵng",
+            "Xã đảo Tân Hiệp (Cù Lao Chàm), TP. Đà Nẵng (trước 01/7/2025 thuộc tỉnh Quảng Nam)",
+        ),
+        "phu-quy": (
+            "lam-dong",
+            "Lâm Đồng",
+            "Đặc khu Phú Quý, tỉnh Lâm Đồng (trước 01/7/2025 thuộc tỉnh Bình Thuận)",
+        ),
+    }
+
+    updated: list[dict[str, Any]] = []
+    for item in existing_islands:
+        entry = dict(item)
+        iid = entry.get("id")
+        if iid == "hoang-sa":
+            entry["adminUnit"] = "Đặc khu Hoàng Sa, TP. Đà Nẵng — Việt Nam"
+        elif iid == "truong-sa":
+            entry["adminUnit"] = "Đặc khu Trường Sa, tỉnh Khánh Hòa — Việt Nam"
+        elif iid in coastal_updates:
+            prov_id, prov_name, note = coastal_updates[iid]
+            entry["province"] = prov_name
+            entry["note"] = note
+            pt = Point(entry["coords"][0], entry["coords"][1])
+            prov_mp = geoms34[prov_id]
+            island_poly = min(prov_mp.geoms, key=lambda poly: poly.distance(pt))
+            assert island_poly.distance(pt) < 0.03, f"Không tìm thấy đa giác MAE cho đảo {iid} trong {prov_id}"
+            entry["geometry"] = geom_to_geojson(to_multipolygon(island_poly), decimals=3)
+        updated.append(entry)
+    return updated
 
 
 def main() -> None:
@@ -436,8 +507,11 @@ def main() -> None:
 
     neighbor_specs = []
     mainland_guard = mainland_mp.buffer(0.003)
+    hainan_guard = unary_union(hainan_polys).buffer(0.05) if hainan_polys else None
     for idx, nmp in enumerate(raw_neighbors):
         clipped = nmp.intersection(VIEW_BOX).difference(mainland_guard)
+        if hainan_guard is not None:
+            clipped = clipped.difference(hainan_guard)
         clipped = clipped.difference(HOANG_SA_GUARD_BOX).difference(TRUONG_SA_GUARD_BOX)
         clean_mp = to_multipolygon(set_precision(clipped.simplify(0.006, preserve_topology=True), 1e-4), min_area=0.5)
         if clean_mp.is_empty:
@@ -485,36 +559,72 @@ def main() -> None:
 
     vgeo["meta"] = {
         "title": "Dữ liệu Địa lý Việt Nam — Đại Việt Sử Đồ",
-        "version": "1.1.0-mae-ccby4",
+        "version": "1.2.0-mae-ccby4",
         "generatedAt": date.today().isoformat(),
         "projection": "WGS84",
         "source": (
-            "Đất liền, đường biên giới, vùng lân cận nền: trích xuất và chuyển đổi từ "
+            "Đất liền, đường biên giới, 7 đảo ven bờ tiêu biểu và vùng lân cận nền: trích xuất và chuyển đổi từ "
             "Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (HCVN_9tr_2025) của "
-            "Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam "
-            "(CC BY 4.0). Quần đảo Hoàng Sa, Trường Sa, các đảo ven bờ và 13 tuyến sông lịch sử "
-            "được chú giải riêng phục vụ học tập."
+            "Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam · "
+            "Bộ Nông nghiệp và Môi trường (CC BY 4.0). Quần đảo Hoàng Sa, Trường Sa hiển thị theo tọa độ "
+            "địa lý chuẩn Việt Nam; 13 tuyến sông lịch sử là tuyến minh họa học tập."
+        ),
+        "riversSource": (
+            "13 tuyến sông lịch sử minh họa phục vụ giáo dục: Sông Hồng, Sông Đà và Sông Lam tham chiếu "
+            "tuyến trung tâm sông phạm vi công cộng (Natural Earth 1:10m Public Domain/CC0); các tuyến sông "
+            "lịch sử khác (Bạch Đằng, Như Nguyệt, Sông Mã, Sông Lô, Sông Gianh, Sông Bến Hải, Sông Hương, "
+            "Sông Thu Bồn, Sông Tiền, Sông Hậu) biên vẽ lược đồ theo tọa độ WGS84."
         ),
         "attribution": ATTRIBUTION_META,
         "sovereigntyCommitment": (
             "Dữ liệu địa lý 100% cục bộ, không dùng tile server bên thứ ba, không chứa đường lưỡi bò; "
-            "thể hiện đầy đủ đất liền Việt Nam, Quần đảo Hoàng Sa (Đà Nẵng), Quần đảo Trường Sa (Khánh Hòa) và Biển Đông."
+            "thể hiện đầy đủ đất liền Việt Nam, Quần đảo Hoàng Sa (Đặc khu Hoàng Sa, TP. Đà Nẵng), "
+            "Quần đảo Trường Sa (Đặc khu Trường Sa, tỉnh Khánh Hòa) và BIỂN ĐÔNG."
         ),
         "historicalTerritoriesNote": (
-            "Các đa giác trong historicalTerritories cắt ước lệ trên phần đất liền để minh họa tiến trình "
-            "lịch sử các triều đại; không đại diện đường biên giới pháp lý cổ đại."
+            "Các đa giác trong historicalTerritories là sơ đồ minh họa ước lệ lịch sử được cắt trên nền "
+            "đất liền hiện đại CC BY 4.0 theo các mốc sử liệu (Đèo Ngang, Sông Gianh, Đèo Hải Vân, "
+            "Đèo Cù Mông, Sông Bến Hải...); không đại diện đường biên giới pháp lý tuyệt đối của các thời kỳ lịch sử."
         ),
         "zeroNineDashLine": True,
         "thirdPartyTiles": False,
     }
     vgeo["mainland"] = geom_to_geojson(mainland_mp, decimals=3)
     vgeo["neighbors"] = neighbor_specs
+    vgeo["islands"] = sync_islands_with_mae(vgeo["islands"], geoms34)
     vgeo["historicalTerritories"] = rebuild_historical_territories(mainland_mp)
 
-    VIETNAM_GEO_PATH.write_text(
-        json.dumps(vgeo, ensure_ascii=False, separators=(",", ":")),
-        encoding="utf-8",
-    )
+    # Kiểm định chất lượng & pháp lý tự động trước khi ghi
+    assert len(post34_features) == 34
+    for feat in post34_features:
+        g_p = shape(feat["geometry"])
+        assert g_p.is_valid and not g_p.is_empty, f"Đa giác 34 tỉnh không hợp lệ: {feat['id']}"
+        assert g_p.buffer(0.002).contains(Point(*feat["labelCoords"])), f"Nhãn ngoài tỉnh: {feat['id']}"
+
+    ht = vgeo["historicalTerritories"]
+    assert len(ht) == 14
+    for tid, td in ht.items():
+        gt = shape(td["geometry"])
+        assert gt.is_valid and not gt.is_empty, f"Vùng lịch sử không hợp lệ: {tid}"
+        assert td.get("isSchematicHistorical") is True
+    assert shape(ht["dang_ngoai"]["geometry"]).intersection(shape(ht["dang_trong"]["geometry"])).area < 1e-4
+    assert shape(ht["vn_bac_1954"]["geometry"]).intersection(shape(ht["vn_nam_1954"]["geometry"])).area < 1e-4
+
+    sea_map = {s["id"]: s for s in vgeo["seaLabels"]}
+    assert sea_map["bien-dong"]["name"] == "BIỂN ĐÔNG" and sea_map["bien-dong"].get("sublabel", "") == ""
+
+    # Bảo đảm không có hai vùng lân cận nào chồng lấn nhau (tránh trùng Đảo Hải Nam)
+    for i in range(len(neighbor_specs)):
+        gi = shape(neighbor_specs[i]["geometry"])
+        for j in range(i + 1, len(neighbor_specs)):
+            gj = shape(neighbor_specs[j]["geometry"])
+            assert gi.intersection(gj).area < 0.01, f"Trùng lặp neighbor: {neighbor_specs[i]['id']} vs {neighbor_specs[j]['id']}"
+
+    vgeo_text = json.dumps(vgeo, ensure_ascii=False, separators=(",", ":"))
+    p34_text = OUT_PROVINCES_34_PATH.read_text(encoding="utf-8")
+    assert "gadm" not in vgeo_text.lower() and "gadm" not in p34_text.lower(), "Phát hiện tàn dư GADM!"
+
+    VIETNAM_GEO_PATH.write_text(vgeo_text, encoding="utf-8")
 
     p34_kb = OUT_PROVINCES_34_PATH.stat().st_size / 1024.0
     vg_kb = VIETNAM_GEO_PATH.stat().st_size / 1024.0

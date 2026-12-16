@@ -116,7 +116,7 @@ export function renderLegend(era, showGhost) {
 
 function renderAdminSwitcherSection(adminCtx) {
   if (!adminCtx || !adminCtx.provincesData) return '';
-  const { mode, filter, provincesData } = adminCtx;
+  const { mode, filter, provincesData, mapAttribution } = adminCtx;
   if (mode !== 'pre63' && mode !== 'post34') return '';
 
   const post34 = provincesData.postMerger34 || [];
@@ -174,6 +174,11 @@ function renderAdminSwitcherSection(adminCtx) {
     `;
   }
 
+  const attr = mapAttribution || null;
+  const post34Note = attr && attr.sourceUrl
+    ? `Hiển thị 34 đơn vị hành chính cấp tỉnh từ 01/7/2025 (nguồn bản đồ: <a href="${escapeHtml(attr.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(attr.sourceTitle || 'Cục Đo đạc, Bản đồ & TTĐL VN')}</a>, giấy phép <a href="${escapeHtml(attr.licenseUrl || 'https://creativecommons.org/licenses/by/4.0/')}" target="_blank" rel="noopener noreferrer">${escapeHtml(attr.license || 'CC BY 4.0')}</a>). Bấm trực tiếp trên bản đồ hoặc chọn trong danh sách.`
+    : 'Hiển thị 34 đơn vị hành chính cấp tỉnh từ 01/7/2025 (nguồn bản đồ: Cục Đo đạc, Bản đồ &amp; TTĐL VN, CC BY 4.0). Bấm trực tiếp trên bản đồ hoặc chọn trong danh sách.';
+
   return `
     <div class="admin-switcher-box">
       <div class="admin-switcher-title">Tra cứu tỉnh, thành · Nghị quyết 202/2025/QH15</div>
@@ -182,7 +187,7 @@ function renderAdminSwitcherSection(adminCtx) {
         <button type="button" class="seg-btn${mode === 'post34' ? ' is-active' : ''}" data-admin-mode="post34">Sau sáp nhập (34)</button>
       </div>
       <p class="event-desc">${mode === 'post34'
-        ? 'Hiển thị 34 đơn vị hành chính cấp tỉnh từ 01/7/2025 (nguồn bản đồ: Cục Đo đạc, Bản đồ &amp; TTĐL VN, CC BY 4.0). Bấm trực tiếp trên bản đồ hoặc chọn trong danh sách.'
+        ? post34Note
         : 'Tra cứu danh sách 63 tỉnh, thành phố trước ngày 01/7/2025. Lớp đa giác 63 tỉnh đang chờ VNSDI cấp quyền dữ liệu vector.'}</p>
       ${listHtml}
     </div>
@@ -277,7 +282,7 @@ export function renderEraPanel(container, era, handlers, adminCtx = null) {
    THẺ CHI TIẾT ĐƠN VỊ HÀNH CHÍNH CẤP TỈNH (63 ↔ 34)
    ========================================================================== */
 
-export function renderProvinceDetailPanel(container, selection, provincesData, handlers) {
+export function renderProvinceDetailPanel(container, selection, provincesData, handlers, mapAttribution = null) {
   if (!selection || !provincesData) return;
   const { id, mode } = selection;
   const meta = provincesData.meta || {};
@@ -305,7 +310,7 @@ export function renderProvinceDetailPanel(container, selection, provincesData, h
         sourceItems.push({
           title: postItem.resolutionArticle || meta.resolution || 'Nghị quyết số 202/2025/QH15',
           detail: postItem.source,
-          url: (meta.sources && meta.sources[0]?.url) || ''
+          url: postItem.sourceUrl || (meta.sources && meta.sources[0]?.url) || ''
         });
       } else {
         sourceItems.push(postItem.source);
@@ -316,6 +321,13 @@ export function renderProvinceDetailPanel(container, selection, provincesData, h
         if (!sourceItems.some((x) => x.url && x.url === s.url)) {
           sourceItems.push(s);
         }
+      });
+    }
+    if (mapAttribution && mapAttribution.sourceUrl) {
+      sourceItems.push({
+        title: `Nguồn hình học bản đồ (${mapAttribution.license || 'CC BY 4.0'})`,
+        detail: `${mapAttribution.sourceTitle || ''} — ${mapAttribution.author || ''}`.replace(/\s+—\s+$/, ''),
+        url: mapAttribution.sourceUrl
       });
     }
 
