@@ -1,0 +1,19 @@
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Node & temporary files
+node_modules/
+*.tmp
+*.temp
+*.log
+.env

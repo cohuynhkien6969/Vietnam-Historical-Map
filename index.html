@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam</title>
+  <meta name="description" content="Bản đồ lịch sử Việt Nam tương tác 100% miễn phí cho cộng đồng: Tiến trình Nam Tiến qua 12 thời kỳ, Chiến dịch giữ nước và Truy nguyên địa danh cổ – kim kèm tư liệu chính sử." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%239E2A2B'/%3E%3Crect x='5' y='5' width='54' height='54' rx='8' fill='none' stroke='%23FAF6EE' stroke-opacity='0.55' stroke-width='2.5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23FAF6EE'%3ES%E1%BB%AD%3C/text%3E%3C/svg%3E" />
+
+  <!-- Typography Tiếng Việt sắc nét (có fallback hệ thống hoàn chỉnh khi offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app" class="atlas-app">
+    <!-- BẢN ĐỒ SVG ĐỊA LÝ CỤC BỘ 100% (KHÔNG TILE BÊN THỨ 3) -->
+    <main class="map-viewport" id="map-viewport" aria-label="Bản đồ lịch sử Việt Nam tương tác">
+      <div class="parchment-grain" aria-hidden="true"></div>
+      <div class="parchment-vignette" aria-hidden="true"></div>
+
+      <svg id="atlas-svg" class="atlas-svg" role="img" aria-label="Bản đồ Đại Việt Sử Đồ thể hiện đất liền Việt Nam, Quần đảo Hoàng Sa, Quần đảo Trường Sa và Biển Đông">
+        <defs>
+          <!-- Họa tiết sóng cổ dịu cho mặt biển -->
+          <pattern id="sea-wave-pattern" width="44" height="22" patternUnits="userSpaceOnUse">
+            <path d="M0 11 Q 5.5 7, 11 11 T 22 11 T 33 11 T 44 11" fill="none" stroke="rgba(42, 74, 82, 0.08)" stroke-width="0.9" />
+            <path d="M0 20 Q 5.5 16, 11 20 T 22 20 T 33 20 T 44 20" fill="none" stroke="rgba(42, 74, 82, 0.05)" stroke-width="0.7" />
+          </pattern>
+
+          <!-- Họa tiết sọc chéo mảnh cho vùng phân tranh / so sánh -->
+          <pattern id="ghost-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <line x1="0" y1="0" x2="0" y2="8" stroke="rgba(158, 42, 43, 0.16)" stroke-width="1.2" />
+          </pattern>
+
+          <!-- Đầu mũi tên cho tuyến hành quân -->
+          <marker id="route-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="context-stroke" />
+          </marker>
+        </defs>
+
+        <!-- Nền biển lam cổ -->
+        <rect id="sea-bg" x="-5000" y="-5000" width="12000" height="12000" fill="url(#sea-wave-pattern)" />
+
+        <!-- Nhóm chính chịu biến đổi Pan/Zoom -->
+        <g id="map-world">
+          <g id="layer-graticule" class="map-layer"></g>
+          <g id="layer-neighbors" class="map-layer"></g>
+          <g id="layer-mainland-base" class="map-layer"></g>
+          <g id="layer-ghost" class="map-layer"></g>
+          <g id="layer-territories" class="map-layer"></g>
+          <g id="layer-provinces" class="map-layer"></g>
+          <g id="layer-provinces-old-ghost" class="map-layer"></g>
+          <g id="layer-rivers" class="map-layer"></g>
+          <g id="layer-modern-border" class="map-layer"></g>
+          <g id="layer-islands" class="map-layer"></g>
+          <g id="layer-sea-labels" class="map-layer"></g>
+          <g id="layer-campaigns" class="map-layer"></g>
+          <g id="layer-places" class="map-layer"></g>
+        </g>
+      </svg>
+
+      <!-- Hoa gió (La bàn cổ điển) trang trí góc trái trên -->
+      <div class="compass-rose" aria-hidden="true" title="Hướng Bắc">
+        <svg viewBox="0 0 80 80" width="58" height="58">
+          <circle cx="40" cy="40" r="34" fill="rgba(250,246,238,0.68)" stroke="rgba(166,124,55,0.55)" stroke-width="1" />
+          <circle cx="40" cy="40" r="28" fill="none" stroke="rgba(166,124,55,0.35)" stroke-width="0.7" stroke-dasharray="2 2" />
+          <polygon points="40,10 45,35 40,40 35,35" fill="#9E2A2B" />
+          <polygon points="40,70 45,45 40,40 35,45" fill="#5C5145" />
+          <polygon points="70,40 45,35 40,40 45,45" fill="#A67C37" />
+          <polygon points="10,40 35,35 40,40 35,45" fill="#A67C37" />
+          <circle cx="40" cy="40" r="3.2" fill="#FAF6EE" stroke="#2A241E" stroke-width="1.2" />
+          <text x="40" y="9" text-anchor="middle" font-size="8.5" font-weight="700" fill="#9E2A2B" font-family="serif">B</text>
+        </svg>
+      </div>
+
+      <!-- Trạng thái đang tải / báo lỗi dữ liệu -->
+      <div id="map-status-overlay" class="map-status-overlay" role="status" aria-live="polite">
+        <div class="status-card">
+          <div class="seal-spinner" aria-hidden="true">Sử</div>
+          <p id="map-status-text">Đang mở cuộn Đại Việt Sử Đồ...</p>
+        </div>
+      </div>
+
+      <!-- Tooltip di chuột bản đồ -->
+      <div id="map-tooltip" class="map-tooltip" role="tooltip" hidden></div>
+    </main>
+
+    <!-- THANH ĐIỀU HƯỚNG NỔI PHÍA TRÊN -->
+    <header class="top-bar" role="banner">
+      <div class="brand-group">
+        <button type="button" id="btn-brand-reset" class="brand-button" title="Trở về toàn cảnh Đại Việt Sử Đồ">
+          <span class="brand-seal" aria-hidden="true">Sử</span>
+          <span class="brand-text">
+            <span class="brand-title">Đại Việt Sử Đồ</span>
+            <span class="brand-subtitle">Bản đồ Lịch sử Việt Nam</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Thanh tìm kiếm nhanh (có dấu & không dấu) -->
+      <div class="search-box" role="search">
+        <svg class="search-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+          <circle cx="8.5" cy="8.5" r="5.8" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <line x1="13" y1="13" x2="17.5" y2="17.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <input
+          type="search"
+          id="global-search"
+          class="search-input"
+          placeholder="Tìm địa danh, tỉnh cũ/mới, triều đại... (/)"
+          autocomplete="off"
+          aria-label="Tìm kiếm địa danh, triều đại hoặc chiến dịch lịch sử"
+        />
+        <button type="button" id="btn-clear-search" class="search-clear" hidden aria-label="Xóa từ khóa">×</button>
+        <div id="search-results" class="search-results" role="listbox" hidden></div>
+      </div>
+
+      <!-- Chuyển chế độ 3 mảng nội dung -->
+      <nav class="mode-tabs" role="tablist" aria-label="Các chuyên mục bản đồ">
+        <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-mode="eras">
+          <span>Nam Tiến &amp; Triều đại</span>
+        </button>
+        <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="campaigns">
+          <span>Chiến dịch Giữ nước</span>
+        </button>
+        <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="places">
+          <span>Địa danh Cổ – Kim</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- CỤM ĐIỀU KHIỂN BẢN ĐỒ & NHẢY VÙNG MIỀN (TRÁI) -->
+    <aside class="map-controls-left" aria-label="Điều khiển góc nhìn và lớp bản đồ">
+      <div class="region-pills" role="group" aria-label="Nhảy nhanh vùng miền">
+        <button type="button" class="region-pill is-active" data-region="overview">Toàn cảnh</button>
+        <button type="button" class="region-pill" data-region="north">Bắc Bộ</button>
+        <button type="button" class="region-pill" data-region="central">Trung Bộ</button>
+        <button type="button" class="region-pill" data-region="south">Nam Bộ</button>
+        <button type="button" class="region-pill region-pill-islands" data-region="islands">Hoàng Sa &amp; Trường Sa</button>
+      </div>
+
+      <div class="zoom-and-layers">
+        <div class="zoom-stack" role="group" aria-label="Phóng to thu nhỏ bản đồ">
+          <button type="button" id="btn-zoom-in" class="icon-btn" title="Phóng to (+)" aria-label="Phóng to bản đồ">+</button>
+          <button type="button" id="btn-zoom-out" class="icon-btn" title="Thu nhỏ (-)" aria-label="Thu nhỏ bản đồ">−</button>
+          <button type="button" id="btn-zoom-reset" class="icon-btn" title="Khôi phục toàn cảnh" aria-label="Khôi phục toàn cảnh">
+            <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true">
+              <path d="M4 8V4h4M16 8V4h-4M4 12v4h4M16 12v4h-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="layers-wrapper">
+          <button type="button" id="btn-layers-toggle" class="icon-btn layers-trigger" aria-expanded="false" aria-controls="layers-popover" title="Bật/tắt lớp bản đồ">
+            <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <polygon points="10,3 18,7.5 10,12 2,7.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+              <polyline points="2,11.5 10,16 18,11.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            </svg>
+            <span class="btn-label-sm">Lớp</span>
+          </button>
+
+          <div id="layers-popover" class="layers-popover" hidden>
+            <div class="popover-title">Hiển thị lớp bản đồ</div>
+            <label class="layer-toggle">
+              <input type="checkbox" id="toggle-rivers" checked />
+              <span>Sông ngòi lịch sử</span>
+            </label>
+            <label class="layer-toggle">
+              <input type="checkbox" id="toggle-modern-border" checked />
+              <span>Ranh giới hiện đại (tham chiếu)</span>
+            </label>
+            <label class="layer-toggle">
+              <input type="checkbox" id="toggle-place-labels" checked />
+              <span>Nhãn địa danh</span>
+            </label>
+            <label class="layer-toggle">
+              <input type="checkbox" id="toggle-ghost" checked />
+              <span>Viền giai đoạn trước (So sánh Nam Tiến)</span>
+            </label>
+            <label class="layer-toggle">
+              <input type="checkbox" id="toggle-places" checked />
+              <span>Điểm địa danh cổ – kim</span>
+            </label>
+            <div class="popover-divider" aria-hidden="true"></div>
+            <label class="layer-toggle">
+              <input type="checkbox" id="toggle-provinces" />
+              <span>Địa giới tỉnh/thành (63 / 34)</span>
+            </label>
+            <label class="layer-toggle">
+              <input type="checkbox" id="toggle-provinces-ghost" checked />
+              <span>Ranh giới 63 tỉnh cũ so sánh</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bảng chú giải (Legend) nổi gọn góc trái dưới -->
+      <section id="map-legend" class="map-legend" aria-label="Chú giải lãnh thổ và triều đại">
+        <div class="legend-header">
+          <span id="legend-era-name" class="legend-era-name">Đang tải...</span>
+          <span id="legend-era-period" class="legend-era-period"></span>
+        </div>
+        <div id="legend-polities" class="legend-polities"></div>
+        <div class="legend-reference">
+          <span class="legend-ref-item" id="legend-ghost-item" hidden>
+            <span class="swatch-dashed"></span>
+            <span>Ranh giới giai đoạn trước</span>
+          </span>
+          <span class="legend-ref-item">
+            <span class="swatch-modern"></span>
+            <span>Biên giới CHXHCN Việt Nam hiện đại</span>
+          </span>
+        </div>
+      </section>
+    </aside>
+
+    <!-- THƯỚC TỶ LỆ BẢN ĐỒ ĐỘNG & TỌA ĐỘ CON TRỎ -->
+    <div id="map-telemetry" class="map-telemetry" aria-label="Thước tỷ lệ bản đồ và tọa độ địa lý">
+      <div class="scale-bar-wrap" id="scale-bar-wrap" title="Tỷ lệ ước tính tại vĩ độ trung tâm Việt Nam (~16°B)">
+        <div class="scale-bar-labels">
+          <span>0</span>
+          <span id="scale-label-mid">100</span>
+          <span id="scale-label-max">200 km</span>
+        </div>
+        <div class="scale-bar-track" id="scale-bar-track" style="width: 100px;">
+          <span class="scale-seg scale-seg-dark"></span>
+          <span class="scale-seg scale-seg-light"></span>
+        </div>
+      </div>
+      <div class="coords-readout" id="coords-readout" aria-live="off">16.00°B · 108.00°Đ</div>
+    </div>
+
+    <!-- BẢNG THÔNG TIN CHI TIẾT BÊN PHẢI (CÓ THỂ THU GỌN) -->
+    <aside id="inspector-panel" class="inspector-panel" aria-label="Thông tin sử liệu chi tiết">
+      <button type="button" id="btn-toggle-panel" class="panel-collapse-btn" title="Thu gọn / Mở bảng thông tin" aria-label="Thu gọn hoặc mở bảng thông tin" aria-expanded="true">
+        <span class="collapse-chevron" aria-hidden="true">›</span>
+      </button>
+
+      <div id="panel-content" class="panel-content">
+        <!-- Nội dung được render động bởi js/panels.js theo chế độ Eras / Campaigns / Places -->
+      </div>
+    </aside>
+
+    <!-- THANH THỜI GIAN NỔI PHÍA DƯỚI -->
+    <section id="timeline-dock" class="timeline-dock" aria-label="Thanh thời gian 13 giai đoạn lịch sử Việt Nam">
+      <div class="timeline-controls">
+        <button type="button" id="btn-era-prev" class="tl-btn" title="Giai đoạn trước (←)" aria-label="Giai đoạn trước">
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><polyline points="10,3.5 5.5,8 10,12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" id="btn-era-play" class="tl-btn tl-btn-play" title="Tự động diễn tiến (Space)" aria-label="Phát hoặc dừng dòng thời gian">
+          <span id="play-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="13" height="13"><polygon points="4.5,3 13,8 4.5,13" fill="currentColor"/></svg>
+          </span>
+        </button>
+        <button type="button" id="btn-era-next" class="tl-btn" title="Giai đoạn tiếp theo (→)" aria-label="Giai đoạn tiếp theo">
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><polyline points="6,3.5 10.5,8 6,12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <div class="timeline-track-wrap">
+        <div id="timeline-nodes" class="timeline-nodes" role="tablist" aria-label="Chọn giai đoạn lịch sử">
+          <div id="timeline-progress-line" class="timeline-progress-line" aria-hidden="true">
+            <div id="timeline-progress-fill" class="timeline-progress-fill">
+              <span id="timeline-playhead" class="timeline-playhead"></span>
+            </div>
+          </div>
+          <!-- Render động 12 mốc giai đoạn từ data/eras.json -->
+        </div>
+      </div>
+
+      <div class="timeline-hint" aria-hidden="true">
+        <kbd class="kbd-arrow" title="Giai đoạn trước">
+          <svg viewBox="0 0 14 14" width="11" height="11"><path d="M10.5 7H3.5M6.5 3.8L3.3 7l3.2 3.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </kbd>
+        <kbd class="kbd-arrow" title="Giai đoạn sau">
+          <svg viewBox="0 0 14 14" width="11" height="11"><path d="M3.5 7h7M7.5 3.8L10.7 7l-3.2 3.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </kbd>
+        <span>·</span>
+        <kbd>Space</kbd>
+      </div>
+    </section>
+
+    <!-- FOOTER PHÁP LÝ, CHỦ QUYỀN & CỘNG ĐỒNG -->
+    <footer class="legal-footer" role="contentinfo">
+      <div class="footer-left">
+        <span class="footer-badge">Dự án 100% Miễn phí &amp; Cộng đồng</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span id="footer-sovereignty-note" class="footer-sovereignty">Dự án mã nguồn mở phi lợi nhuận · Tôn trọng và thể hiện đầy đủ chủ quyền Việt Nam đối với Quần đảo Hoàng Sa, Trường Sa.</span>
+      </div>
+      <div class="footer-actions">
+        <button type="button" id="btn-open-disclaimer" class="footer-link-btn">
+          Miễn trừ trách nhiệm &amp; Chủ quyền
+        </button>
+        <button type="button" id="btn-open-contribute" class="footer-link-btn footer-link-primary">
+          Đóng góp / Góp ý bổ sung
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MODAL 1: MIỄN TRỪ TRÁCH NHIỆM & CHỦ QUYỀN -->
+  <div id="modal-disclaimer" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="disclaimer-title" hidden>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">Pháp lý · Chủ quyền · Minh bạch nguồn tư liệu</span>
+          <h2 id="disclaimer-title" class="modal-title">Miễn trừ Trách nhiệm &amp; Tuyên bố Chủ quyền</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="modal-disclaimer" aria-label="Đóng cửa sổ">×</button>
+      </div>
+      <div id="disclaimer-body" class="modal-body">
+        <!-- Render động từ data/legal.json -->
+      </div>
+      <div class="modal-footer">
+        <span id="disclaimer-license" class="modal-license-note"></span>
+        <button type="button" class="btn-primary" data-close-modal="modal-disclaimer">Đã hiểu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: ĐÓNG GÓP / GÓP Ý BỔ SUNG CỘNG ĐỒNG -->
+  <div id="modal-contribute" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="contribute-title" hidden>
+    <div class="modal-dialog modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">Đóng góp tư liệu mở · Kiểm chứng theo chính sử</span>
+          <h2 id="contribute-title" class="modal-title">Đóng góp / Góp ý Bổ sung Tư liệu</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="modal-contribute" aria-label="Đóng cửa sổ">×</button>
+      </div>
+
+      <div class="modal-body contribute-grid">
+        <form id="contribute-form" class="contribute-form" novalidate>
+          <p id="contribute-intro" class="contribute-intro"></p>
+          <ul id="contribute-rules" class="contribute-rules"></ul>
+
+          <div class="form-field">
+            <label for="contrib-category">Loại góp ý <span class="req">*</span></label>
+            <select id="contrib-category" required></select>
+          </div>
+
+          <div class="form-field">
+            <label for="contrib-target">Đối tượng liên quan (giai đoạn / địa danh / chiến dịch)</label>
+            <input type="text" id="contrib-target" placeholder="VD: Thăng Long – Hà Nội, Nhà Lý, Chiến dịch Chi Lăng..." />
+          </div>
+
+          <div class="form-field">
+            <label for="contrib-detail">Nội dung góp ý hoặc đề xuất bổ sung <span class="req">*</span></label>
+            <textarea id="contrib-detail" rows="4" required placeholder="Mô tả cụ thể điểm cần chỉnh sửa, niên đại, tọa độ hoặc tư liệu lịch sử muốn bổ sung..."></textarea>
+          </div>
+
+          <div class="form-field form-field-highlight">
+            <label for="contrib-source">Nguồn trích dẫn kiểm chứng <span class="req">* (Bắt buộc)</span></label>
+            <textarea id="contrib-source" rows="2" required placeholder="VD: Đại Việt Sử Ký Toàn Thư (Bản kỷ quyển II), Đại Nam Thực Lục, văn bản Bộ Ngoại giao, nghiên cứu Viện Sử học hoặc đường dẫn uy tín..."></textarea>
+            <small class="field-hint">Mọi đóng góp bắt buộc có nguồn sử liệu rõ ràng để cộng đồng đối chiếu, tuyệt đối không tiếp nhận thông tin suy diễn.</small>
+          </div>
+
+          <div class="form-field">
+            <label for="contrib-author">Tên hoặc biệt danh người đóng góp (không bắt buộc)</label>
+            <input type="text" id="contrib-author" placeholder="VD: Độc giả ẩn danh hoặc @username" />
+          </div>
+
+          <div id="contrib-error" class="form-error" role="alert" hidden></div>
+        </form>
+
+        <div class="contribute-preview-pane">
+          <div class="preview-header">
+            <div class="preview-tabs" role="tablist">
+              <button type="button" class="preview-tab is-active" data-preview-format="markdown">Bản xem trước Markdown</button>
+              <button type="button" class="preview-tab" data-preview-format="json">Định dạng JSON</button>
+            </div>
+          </div>
+          <pre id="contrib-preview-code" class="preview-code" aria-live="polite"></pre>
+          <div class="preview-actions">
+            <button type="button" id="btn-open-github-issue" class="btn-primary">Mở trang Góp ý trên GitHub</button>
+            <button type="button" id="btn-copy-contrib" class="btn-secondary">Sao chép Markdown</button>
+            <button type="button" id="btn-download-contrib" class="btn-secondary">Tải tệp (.json)</button>
+            <a href="CONTRIBUTING.md" target="_blank" rel="noopener" class="btn-ghost">Hướng dẫn đóng góp</a>
+          </div>
+          <p id="contrib-feedback-msg" class="contrib-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast thông báo gọn -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Scripts mô-đun ES gọn nhẹ, không phụ thuộc thư viện nặng bên ngoài -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

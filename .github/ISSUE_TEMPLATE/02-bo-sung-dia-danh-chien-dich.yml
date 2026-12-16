@@ -1,0 +1,62 @@
+name: "Đề xuất bổ sung địa danh / chiến dịch"
+description: "Đề xuất thêm địa danh cổ – kim, trích dẫn thơ văn cổ hoặc chiến dịch lịch sử mới kèm nguồn đối chiếu"
+title: "[Bổ sung tư liệu] "
+labels:
+  - "bo-sung-tu-lieu"
+  - "can-kiem-chung"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hoan nghênh bạn đóng góp thêm tư liệu cho **Đại Việt Sử Đồ**. Vui lòng trình bày khách quan, ngắn gọn bằng tiếng Việt chuẩn mực và đính kèm **nguồn trích dẫn kiểm chứng**.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Loại tư liệu đề xuất"
+      options:
+        - "Địa danh cổ – kim mới (data/places.json)"
+        - "Chiến dịch & tuyến hành quân mới (data/campaigns.json)"
+        - "Trích dẫn văn học / sử liệu cho địa danh sẵn có"
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: "Tên địa danh / chiến dịch & Thời kỳ lịch sử"
+      placeholder: "Ví dụ: Lũy Thầy – Đồng Hới (Thế kỷ XVII, Trịnh – Nguyễn phân tranh)"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: "Đơn vị hành chính hiện nay & Tọa độ WGS84 [kinh độ, vĩ độ] (nếu có)"
+      placeholder: "Ví dụ: TP. Đồng Hới, tỉnh Quảng Bình · [106.622, 17.469]"
+    validations:
+      required: false
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "Nội dung tóm tắt (Tên cổ qua các thời kỳ / Các chặng chiến dịch / Trích dẫn)"
+      description: "Ghi rõ tên gọi cổ, mốc sự kiện chính hoặc thứ tự các chặng hành quân kèm thời gian."
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: "Nguồn trích dẫn kiểm chứng (Bắt buộc)"
+      description: "Nêu rõ chính sử, sách chuyên khảo, hồ sơ di tích, bảo tàng hoặc nguồn cơ quan Nhà nước để kiểm chứng."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: "Cam kết cộng đồng"
+      options:
+        - label: "Tôi xác nhận tư liệu có nguồn gốc kiểm chứng, tuân thủ quy chuẩn chủ quyền Việt Nam (docs/LEGAL_AND_SOVEREIGNTY.md) và đồng ý phát hành theo CC BY-SA 4.0."
+          required: true

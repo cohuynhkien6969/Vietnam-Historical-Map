@@ -1,0 +1,49 @@
+# Giấy phép Dự án — Đại Việt Sử Đồ (Bản đồ Lịch sử Việt Nam)
+
+Dự án cộng đồng **Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam** là dự án **100% miễn phí, phi lợi nhuận và mã nguồn mở**, áp dụng mô hình giấy phép kép rõ ràng giữa **Mã nguồn** và **Nội dung tư liệu lịch sử**:
+
+1. **Mã nguồn** (`index.html`, `css/`, `js/`, `scripts/`): Phát hành theo **MIT License** (chi tiết bên dưới).
+2. **Dữ liệu sử liệu, địa danh, chiến dịch và tài liệu biên soạn** (`data/`, `docs/`, `README.md`, `CONTRIBUTING.md`): Phát hành theo **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**.
+3. **Các trích dẫn văn học, thư tịch cổ & dữ liệu địa lý nền**:
+   - Các tác phẩm văn học – lịch sử cổ điển đã thuộc **Phạm vi Công cộng (Public Domain)** hoặc trích dẫn học thuật có ghi nguồn rõ ràng.
+   - Dữ liệu đường bờ biển và ranh giới tự nhiên nền dựa trên dữ liệu phạm vi công cộng (Natural Earth Public Domain) đã được lọc sạch và hiệu đính tọa độ biển đảo theo chuẩn địa lý Việt Nam.
+
+---
+
+## Phần 1: MIT License (Áp dụng cho Mã nguồn)
+
+Copyright (c) 2026 Cộng đồng Đại Việt Sử Đồ (Đại Việt Sử Đồ Contributors)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Phần 2: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+*(Áp dụng cho nội dung biên soạn trong `data/` và `docs/`)*
+
+Bạn được tự do:
+- **Chia sẻ (Share)** — sao chép và phân phối lại tư liệu ở bất kỳ định dạng hay phương tiện nào vì mục đích học tập, giảng dạy và cộng đồng.
+- **Chỉnh sửa (Adapt)** — biên tập, bổ sung và xây dựng tiếp trên nền tư liệu này.
+
+Với các điều kiện sau:
+- **Ghi công (Attribution)** — Bạn phải ghi rõ nguồn gốc từ dự án *Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam*, giữ nguyên nguồn sử liệu tham khảo, dẫn liên kết tới giấy phép và nêu rõ nếu có chỉnh sửa.
+- **Chia sẻ tương tự (ShareAlike)** — Nếu bạn biên tập, bổ sung hoặc tạo sản phẩm phái sinh từ bộ dữ liệu này, bạn phải phân phối phần đóng góp đó theo cùng giấy phép **CC BY-SA 4.0**.
+- **Không áp đặt hạn chế bổ sung** — Không áp dụng các điều khoản pháp lý hay biện pháp công nghệ nhằm cản trở người khác thực hiện các quyền mà giấy phép này cho phép.
+
+Toàn văn pháp lý giấy phép CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode

@@ -1,0 +1,57 @@
+name: "Đính chính sử liệu"
+description: "Báo sai sót năm tháng, nhân vật, địa danh cổ – kim hoặc trích dẫn văn học kèm nguồn kiểm chứng"
+title: "[Đính chính sử liệu] "
+labels:
+  - "dinh-chinh-su-lieu"
+  - "can-kiem-chung"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã hỗ trợ rà soát **Đại Việt Sử Đồ**. Mọi đề xuất đính chính cần kèm **nguồn trích dẫn kiểm chứng được** (chính sử, Viện Sử học, văn bản cơ quan Nhà nước, bảo tàng hoặc hồ sơ UNESCO).
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: "Phạm vi dữ liệu liên quan"
+      options:
+        - "Giai đoạn lịch sử (data/eras.json)"
+        - "Địa danh cổ – kim & văn học (data/places.json)"
+        - "Chiến dịch & tuyến hành quân (data/campaigns.json)"
+        - "Tài liệu biên khảo / Pháp lý (docs/)"
+    validations:
+      required: true
+
+  - type: input
+    id: target
+    attributes:
+      label: "Tên mục, giai đoạn hoặc địa danh cần đính chính"
+      placeholder: "Ví dụ: Giai đoạn Nhà Lý (1009–1225) hoặc Địa danh Cố đô Hoa Lư"
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: "Nội dung hiện tại & Đề xuất hiệu đính"
+      description: "Nêu rõ điểm chưa chính xác và nội dung đề xuất thay thế (ghi rõ đối chiếu âm lịch – dương lịch nếu liên quan)."
+      placeholder: "- Hiện tại:\n- Đề xuất sửa thành:"
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: "Nguồn trích dẫn kiểm chứng (Bắt buộc)"
+      description: "Ghi rõ tên sách/chính sử, tác giả, quyển/trang, cơ quan xuất bản hoặc liên kết tài liệu chính thống."
+      placeholder: "Ví dụ: Đại Việt Sử Ký Toàn Thư, Bản kỷ, Quyển III (Bản dịch Viện KHXH Việt Nam)..."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: "Cam kết cộng đồng"
+      options:
+        - label: "Tôi xác nhận nội dung trích dẫn trung thực, tuân thủ chuẩn chủ quyền lãnh thổ Việt Nam (Hoàng Sa, Trường Sa, Biển Đông) và đồng ý chia sẻ theo giấy phép CC BY-SA 4.0."
+          required: true

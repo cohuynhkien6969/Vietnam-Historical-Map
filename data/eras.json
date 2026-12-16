@@ -1,0 +1,763 @@
+{
+  "meta": {
+    "version": "2.1.0",
+    "lastVerified": "2026-12-16",
+    "note": "Phạm vi lãnh thổ các thời kỳ cổ – trung đại mang tính minh họa khái quát theo sử liệu hành chính cổ, tách bạch với lớp tham chiếu đường biên giới quốc gia và chủ quyền biển đảo hiện đại của nước CHXHCN Việt Nam (gồm đất liền, Quần đảo Hoàng Sa và Quần đảo Trường Sa)."
+  },
+  "eras": [
+    {
+      "id": "van-lang-au-lac",
+      "name": "Thời đại Văn Lang – Âu Lạc",
+      "shortName": "Văn Lang – Âu Lạc",
+      "periodLabel": "Khoảng TK VII TCN – 179 TCN (Sử cũ: 2879 – 179 TCN)",
+      "startYear": -700,
+      "endYear": -179,
+      "capital": "Phong Châu (Phú Thọ) → Cổ Loa (Đông Anh, Hà Nội)",
+      "polities": [
+        {
+          "id": "vanlang-aulac-polity",
+          "name": "Nước Văn Lang và Nước Âu Lạc",
+          "color": "#B5653B",
+          "sovereigns": "Các đời Hùng Vương (truyền thuyết) → An Dương Vương (Thục Phán)",
+          "summary": "Hình thái nhà nước sơ khai đầu tiên của cư dân Việt cổ trên nền tảng nông nghiệp lúa nước lưu vực sông Hồng, sông Mã, sông Cả và nền văn hóa Đông Sơn.",
+          "geoFeatureId": "vanlang_aulac"
+        }
+      ],
+      "ghostFromGeoId": null,
+      "namTienNote": "Lưu ý sử học: Chính sử truyền thống (Đại Việt Sử Ký Toàn Thư, Ngoại kỷ Q.I) ghi thời Hồng Bàng bắt đầu năm 2879 TCN. Nghiên cứu khảo cổ học hiện đại xác định nhà nước Văn Lang – Âu Lạc hình thành gắn với văn hóa Đông Sơn khoảng thế kỷ VII – II TCN, phân bố chủ yếu tại trung du, đồng bằng Bắc Bộ và Bắc Trung Bộ tới vùng Hoành Sơn.",
+      "keyEvents": [
+        {
+          "year": "Khoảng TK VII TCN",
+          "title": "Hình thành nhà nước Văn Lang gắn với văn hóa Đông Sơn",
+          "summary": "Cư dân Lạc Việt liên kết trị thủy vùng châu thổ sông Hồng, lập nhà nước Văn Lang đóng đô tại Phong Châu (Phú Thọ), chia 15 bộ. Chính sử cổ ghi niên đại theo truyền thuyết Hồng Bàng từ năm 2879 TCN.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển I); Viện Sử học Việt Nam – Lịch sử Việt Nam tập 1"
+        },
+        {
+          "year": "Khoảng 257 TCN (hoặc 208 TCN)",
+          "title": "Thục Phán lập nước Âu Lạc, xây thành Cổ Loa",
+          "summary": "Sau cuộc kháng chiến chống quân Tần, Thục Phán hợp nhất bộ tộc Âu Việt và Lạc Việt, xưng An Dương Vương, đặt quốc hiệu Âu Lạc và xây dựng thành Cổ Loa (Đông Anh, Hà Nội) ba vòng khép kín.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển I); Bảo tàng Lịch sử Quốc gia"
+        },
+        {
+          "year": "179 TCN",
+          "title": "Triệu Đà đánh chiếm Âu Lạc",
+          "summary": "Âu Lạc sáp nhập vào nước Nam Việt của Triệu Đà, mở đầu thời kỳ Bắc thuộc kéo dài hơn một nghìn năm.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển II); Khâm Định Việt Sử Thông Giám Cương Mục"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển I & II)",
+          "detail": "Ngô Sĩ Liên và các sử thần triều Lê; bản dịch Hán–Việt của Viện Khoa học Xã hội Việt Nam (NXB Khoa học Xã hội).",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Lịch sử Việt Nam — Tập 1 (Từ khởi thủy đến thế kỷ X)",
+          "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam (NXB Khoa học Xã hội, 2017).",
+          "url": "https://vass.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "bac-thuoc",
+      "name": "Thời kỳ Bắc thuộc và các cuộc khởi nghĩa giành độc lập",
+      "shortName": "Bắc thuộc & Khởi nghĩa",
+      "periodLabel": "179 TCN – 938",
+      "startYear": -179,
+      "endYear": 938,
+      "capital": "Mê Linh (40–43) · Long Biên (544–602) · Đại La",
+      "polities": [
+        {
+          "id": "bac-thuoc-polity",
+          "name": "Giao Chỉ, Giao Châu và các chính quyền tự chủ (Trưng Vương, Vạn Xuân, Họ Khúc)",
+          "color": "#8E7A5E",
+          "sovereigns": "Hai Bà Trưng (40–43), Lý Nam Đế (544–548), Triệu Quang Phục, Mai Thúc Loan, Phùng Hưng, Khúc Thừa Dụ (905), Dương Đình Nghệ (931)",
+          "summary": "Trải qua hơn một thiên niên kỷ dưới ách cai trị của các triều đại Hán, Ngô, Tấn, Tùy, Đường, cư dân Việt bảo tồn tiếng nói, phong tục và liên tục khởi nghĩa giành lại quyền tự chủ.",
+          "geoFeatureId": "bac_thuoc"
+        }
+      ],
+      "ghostFromGeoId": "vanlang_aulac",
+      "namTienNote": "Địa bàn cư trú cốt lõi của người Việt thời Bắc thuộc nằm ở hai quận Giao Chỉ và Cửu Chân (Bắc Bộ đến Hoành Sơn). Thời Hán có đặt thêm quận Nhật Nam ở phía nam Hoành Sơn; từ năm 192 vùng đất phía nam đèo Hải Vân tách ra thành vương quốc Lâm Ấp (tiền thân Chăm Pa).",
+      "keyEvents": [
+        {
+          "year": "40 – 43",
+          "title": "Khởi nghĩa Hai Bà Trưng, dựng chính quyền tại Mê Linh",
+          "summary": "Trưng Trắc và Trưng Nhị khởi nghĩa tại Hát Môn, thu phục 65 thành trì thuộc Giao Chỉ, Cửu Chân, Nhật Nam và Hợp Phố; Trưng Trắc lên ngôi Trưng Vương đóng đô ở Mê Linh.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển III)"
+        },
+        {
+          "year": "544 – 602",
+          "title": "Lý Bí khởi nghĩa, lập nước Vạn Xuân",
+          "summary": "Lý Bí đánh đuổi Thứ sử Tiêu Tư nhà Lương, xưng Lý Nam Đế (544), đặt quốc hiệu Vạn Xuân, mở ra gần 60 năm tự chủ qua các đời Triệu Quang Phục và Lý Phật Tử.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển IV)"
+        },
+        {
+          "year": "905",
+          "title": "Khúc Thừa Dụ giành quyền tự chủ Tĩnh Hải quân",
+          "summary": "Nhân khi nhà Đường suy yếu, hào trưởng Khúc Thừa Dụ tiến vào thành Đại La xưng Tiết độ sứ, mở đầu giai đoạn tự chủ trực tiếp dẫn tới năm 938.",
+          "source": "Khâm Định Việt Sử Thông Giám Cương Mục (Tiền biên, Quyển V)"
+        },
+        {
+          "year": "Cuối năm 938",
+          "title": "Ngô Quyền đánh thắng quân Nam Hán trên sông Bạch Đằng",
+          "summary": "Lợi dụng thủy triều và bãi cọc gỗ bịt sắt, Ngô Quyền đánh tan thủy quân Nam Hán do Lưu Hoằng Tháo chỉ huy, chấm dứt thời kỳ Bắc thuộc.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển V)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển III – V)",
+          "detail": "Chính sử ghi chép các cuộc khởi nghĩa Hai Bà Trưng, Bà Triệu, Lý Bí, Mai Thúc Loan, Phùng Hưng, họ Khúc và trận Bạch Đằng năm 938.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Khâm Định Việt Sử Thông Giám Cương Mục (Tiền biên)",
+          "detail": "Quốc sử quán triều Nguyễn biên soạn; bản dịch Viện Sử học Việt Nam.",
+          "url": "https://vass.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "ngo-dinh-tien-le",
+      "name": "Thời kỳ Ngô – Đinh – Tiền Lê",
+      "shortName": "Ngô – Đinh – Tiền Lê",
+      "periodLabel": "939 – 1009",
+      "startYear": 939,
+      "endYear": 1009,
+      "capital": "Cổ Loa (939–965) → Hoa Lư, Ninh Bình (968–1009)",
+      "polities": [
+        {
+          "id": "ngo-dinh-tienle-polity",
+          "name": "Nhà Ngô và Nước Đại Cồ Việt (Nhà Đinh, Nhà Tiền Lê)",
+          "color": "#9E2A2B",
+          "sovereigns": "Ngô Quyền (939–944), Đinh Tiên Hoàng (968–979), Lê Đại Hành (980–1005)",
+          "summary": "Thiết lập nền độc lập tự chủ hoàn toàn, chấm dứt Loạn 12 sứ quân, xây dựng nhà nước quân chủ tập quyền Đại Cồ Việt và đánh bại cuộc xâm lược nhà Tống lần thứ nhất (981).",
+          "geoFeatureId": "ngo_dinh_tienle"
+        }
+      ],
+      "ghostFromGeoId": "bac_thuoc",
+      "namTienNote": "Lãnh thổ Đại Cồ Việt ổn định từ vùng biên giới phía Bắc đến Đèo Ngang (dãy Hoành Sơn, hết địa phận tỉnh Hà Tĩnh ngày nay), tạo nền tảng cho nhà nước phong kiến độc lập.",
+      "keyEvents": [
+        {
+          "year": "939",
+          "title": "Ngô Quyền xưng Vương, định đô ở Cổ Loa",
+          "summary": "Bỏ chức Tiết độ sứ của triều đại phương Bắc, tổ chức triều đình độc lập tại Cổ Loa.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển V)"
+        },
+        {
+          "year": "968",
+          "title": "Đinh Bộ Lĩnh thống nhất đất nước, lập nước Đại Cồ Việt",
+          "summary": "Dẹp yên 12 sứ quân, lên ngôi Đinh Tiên Hoàng đế, đóng đô tại Hoa Lư (Ninh Bình), đặt niên hiệu Thái Bình (970) và đúc tiền đồng Thái Bình Hưng Bảo.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển I)"
+        },
+        {
+          "year": "981",
+          "title": "Lê Hoàn đánh bại quân Tống xâm lược",
+          "summary": "Vua Lê Đại Hành chỉ huy quân dân đánh tan thủy bộ quân Tống của Hầu Nhân Bảo tại khu vực Bạch Đằng và Chi Lăng, giữ vững chủ quyền Đại Cồ Việt.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển I)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển I)",
+          "detail": "Kỷ Nhà Đinh và Kỷ Nhà Tiền Lê; bản dịch Viện Khoa học Xã hội Việt Nam.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Hồ sơ Di sản Thế giới Quần thể Danh thắng Tràng An – Cố đô Hoa Lư",
+          "detail": "UNESCO World Heritage Centre (ghi danh năm 2014).",
+          "url": "https://whc.unesco.org/en/list/1438/"
+        }
+      ]
+    },
+    {
+      "id": "ly",
+      "name": "Triều Lý (1009–1225)",
+      "shortName": "Triều Lý",
+      "periodLabel": "1009 – 1225",
+      "startYear": 1009,
+      "endYear": 1225,
+      "capital": "Thăng Long (Hà Nội)",
+      "polities": [
+        {
+          "id": "ly-polity",
+          "name": "Đại Việt thời Lý",
+          "color": "#A67C37",
+          "sovereigns": "Lý Thái Tổ (1009–1028), Lý Thái Tông, Lý Thánh Tông, Lý Nhân Tông... (9 đời vua)",
+          "summary": "Định đô Thăng Long (1010), đổi quốc hiệu thành Đại Việt (1054), dựng Văn Miếu – Quốc Tử Giám (1070–1076), thắng quân Tống tại phòng tuyến Như Nguyệt (1077) và mở mốc Nam Tiến đầu tiên năm 1069.",
+          "geoFeatureId": "ly"
+        }
+      ],
+      "ghostFromGeoId": "ngo_dinh_tienle",
+      "namTienNote": "Mốc mở đầu tiến trình Nam Tiến: năm 1069, vua Lý Thánh Tông tiếp nhận ba châu Địa Lý, Ma Linh và Bố Chính (vùng Quảng Bình và Bắc Quảng Trị ngày nay), mở rộng cương vực Đại Việt qua phía nam dãy Hoành Sơn.",
+      "keyEvents": [
+        {
+          "year": "1010",
+          "title": "Lý Thái Tổ ban Chiếu dời đô, định đô Thăng Long",
+          "summary": "Dời kinh đô từ Hoa Lư ra thành Đại La và đổi tên là Thăng Long, xác lập trung tâm chính trị – văn hóa lâu dài ở đồng bằng sông Hồng.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển II)"
+        },
+        {
+          "year": "1054",
+          "title": "Đặt quốc hiệu Đại Việt",
+          "summary": "Vua Lý Thánh Tông đổi quốc hiệu từ Đại Cồ Việt thành Đại Việt.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III)"
+        },
+        {
+          "year": "1069",
+          "title": "Tiếp nhận ba châu Địa Lý, Ma Linh, Bố Chính",
+          "summary": "Vua Chiêm Thành Chế Củ dâng ba châu Địa Lý, Ma Linh, Bố Chính (Quảng Bình và Bắc Quảng Trị ngày nay) cho Đại Việt, đưa biên giới phía Nam vượt qua Đèo Ngang.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III)"
+        },
+        {
+          "year": "1075 – 1077",
+          "title": "Kháng chiến chống Tống tại phòng tuyến Như Nguyệt",
+          "summary": "Thái úy Lý Thường Kiệt chủ động tập kích căn cứ hậu cần Khâm Châu, Liêm Châu, Ung Châu (1075–1076), sau đó chặn đứng và phản công đánh bại đại quân Quách Quỳ trên sông Như Nguyệt (1077).",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển II – IV)",
+          "detail": "Kỷ Nhà Lý; bản dịch Viện Khoa học Xã hội Việt Nam.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Hồ sơ Di sản Thế giới Khu Trung tâm Hoàng thành Thăng Long – Hà Nội",
+          "detail": "UNESCO World Heritage Centre (ghi danh năm 2010).",
+          "url": "https://whc.unesco.org/en/list/1328/"
+        }
+      ]
+    },
+    {
+      "id": "tran-ho",
+      "name": "Triều Trần và Triều Hồ (1226–1407)",
+      "shortName": "Trần – Hồ",
+      "periodLabel": "1226 – 1407",
+      "startYear": 1226,
+      "endYear": 1407,
+      "capital": "Thăng Long (Trần) → Tây Đô / Thành Nhà Hồ, Thanh Hóa (Hồ)",
+      "polities": [
+        {
+          "id": "tran-ho-polity",
+          "name": "Đại Việt (Nhà Trần) và Đại Ngu (Nhà Hồ)",
+          "color": "#7F2B28",
+          "sovereigns": "Trần Thái Tông, Trần Thánh Tông, Trần Nhân Tông, Trần Anh Tông... (12 đời); Hồ Quý Ly, Hồ Hán Thương (1400–1407)",
+          "summary": "Triều Trần ba lần đánh bại quân xâm lược Nguyên – Mông (1258, 1285, 1288), hình thành Thiền phái Trúc Lâm Yên Tử. Năm 1400, Hồ Quý Ly lập nhà Hồ, cải cách hành chính – tiền tệ nhưng thất bại trước quân Minh năm 1407.",
+          "geoFeatureId": "tran_ho"
+        }
+      ],
+      "ghostFromGeoId": "ly",
+      "namTienNote": "Năm 1306, vua Trần Anh Tông tiếp nhận châu Ô và châu Lý (đặt thành Thuận Châu, Hóa Châu thuộc Nam Quảng Trị, Thừa Thiên Huế tới Đèo Hải Vân) qua hôn nhân ngoại giao của Công chúa Huyền Trân. Giai đoạn 1402–1407, nhà Hồ mở thêm lộ Thăng Hoa (Quảng Nam – Quảng Ngãi) trước khi bị gián đoạn bởi chiến tranh chống Minh.",
+      "keyEvents": [
+        {
+          "year": "1258, 1285 và 1288",
+          "title": "Ba lần kháng chiến chống quân Nguyên – Mông thắng lợi",
+          "summary": "Quân dân Đại Việt dưới sự lãnh đạo của triều Trần và Quốc công Tiết chế Trần Quốc Tuấn chiến thắng tại Đông Bộ Đầu, Chương Dương, Hàm Tử, Tây Kết, Vân Đồn và Bạch Đằng (1288).",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V)"
+        },
+        {
+          "year": "1306",
+          "title": "Sáp nhập châu Ô, châu Lý, đặt vùng Thuận Hóa",
+          "summary": "Vua Chiêm Thành Chế Mân dâng châu Ô, châu Lý làm sính lễ cưới Công chúa Huyền Trân; triều Trần đổi thành Thuận Châu và Hóa Châu, mở rộng địa giới đến vùng đèo Hải Vân.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển VI)"
+        },
+        {
+          "year": "1400 – 1407",
+          "title": "Triều Hồ cải cách và cuộc kháng chiến chống Minh",
+          "summary": "Hồ Quý Ly xây Thành Tây Đô (1397), lập quốc hiệu Đại Ngu (1400), phát hành tiền giấy Thông Bảo Hội Sao và mở lộ Thăng Hoa (1402). Năm 1407 quân Minh chiếm Đại Ngu, bắt đầu 20 năm đô hộ (1407–1427).",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển VIII)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V – VIII)",
+          "detail": "Kỷ Nhà Trần; ghi chép ba cuộc kháng chiến chống Nguyên – Mông, mốc 1306 và thời kỳ nhà Hồ.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Hồ sơ Di sản Thế giới Thành Nhà Hồ (Thanh Hóa)",
+          "detail": "UNESCO World Heritage Centre (ghi danh năm 2011).",
+          "url": "https://whc.unesco.org/en/list/1358/"
+        }
+      ]
+    },
+    {
+      "id": "le-so",
+      "name": "Triều Lê Sơ (1428–1527)",
+      "shortName": "Triều Lê Sơ",
+      "periodLabel": "1428 – 1527",
+      "startYear": 1428,
+      "endYear": 1527,
+      "capital": "Đông Kinh (Thăng Long – Hà Nội) và Tây Kinh (Lam Kinh, Thanh Hóa)",
+      "polities": [
+        {
+          "id": "le-so-polity",
+          "name": "Đại Việt thời Lê Sơ",
+          "color": "#255957",
+          "sovereigns": "Lê Thái Tổ (1428–1433), Lê Thái Tông, Lê Nhân Tông, Lê Thánh Tông (1460–1497)... (10 đời vua)",
+          "summary": "Khôi phục nền độc lập sau 10 năm khởi nghĩa Lam Sơn (1418–1428), hoàn chỉnh bộ máy hành chính 13 đạo thừa tuyên, ban hành Quốc triều Hình luật (Luật Hồng Đức) và biên vẽ Hồng Đức bản đồ (1490).",
+          "geoFeatureId": "le_so"
+        }
+      ],
+      "ghostFromGeoId": "tran_ho",
+      "namTienNote": "Năm 1471, vua Lê Thánh Tông lập đạo thừa tuyên thứ 13 mang tên Quảng Nam (từ Quảng Nam, Quảng Ngãi tới Bình Định), quản lý hành chính trực tiếp đến Đèo Cù Mông và khắc chữ đánh dấu tại núi Thạch Bi (Phú Yên).",
+      "keyEvents": [
+        {
+          "year": "1418 – 1428",
+          "title": "Khởi nghĩa Lam Sơn thắng lợi và Bình Ngô đại cáo",
+          "summary": "Lê Lợi và bộ tham mưu (Nguyễn Trãi, Lê Sát, Trần Nguyên Hãn...) đánh bại quân Minh tại Chi Lăng – Xương Giang (1427), kết thúc bằng Hội thề Đông Quan (10/12/1427) và Bình Ngô đại cáo (1428).",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X)"
+        },
+        {
+          "year": "1471",
+          "title": "Thành lập đạo thừa tuyên Quảng Nam, khắc bia Thạch Bi",
+          "summary": "Vua Lê Thánh Tông thu phục thành Đồ Bàn, đặt đạo thừa tuyên Quảng Nam gồm ba phủ Thăng Hoa, Tư Nghĩa, Hoài Nhơn và khắc bia mốc tại núi Thạch Bi.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển XII)"
+        },
+        {
+          "year": "1483 – 1490",
+          "title": "Ban hành Luật Hồng Đức và hoàn thành Hồng Đức bản đồ",
+          "summary": "Hệ thống hóa Quốc triều Hình luật và hoàn thiện tập bản đồ hành chính toàn quốc sớm nhất của Việt Nam còn lưu truyền đến nay (1490).",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển XIII); Khâm Định Việt Sử Thông Giám Cương Mục"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X – XV)",
+          "detail": "Kỷ Nhà Lê; ghi chép khởi nghĩa Lam Sơn, cải cách hành chính và thời kỳ Hồng Đức.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Lịch sử Việt Nam — Tập 3 (Thế kỷ XV – XVI)",
+          "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
+          "url": "https://vass.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "trinh-nguyen",
+      "name": "Nam – Bắc Triều và Trịnh – Nguyễn Phân Tranh (1527–1788)",
+      "shortName": "Đàng Ngoài – Đàng Trong",
+      "periodLabel": "1527 – 1788",
+      "startYear": 1527,
+      "endYear": 1788,
+      "capital": "Thăng Long (Đàng Ngoài) · Phú Xuân / Huế (Đàng Trong)",
+      "polities": [
+        {
+          "id": "dang-ngoai-polity",
+          "name": "Đàng Ngoài (Vua Lê – Chúa Trịnh)",
+          "color": "#3A5F7D",
+          "sovereigns": "Các vua Lê Trung Hưng và các Chúa Trịnh (Trịnh Kiểm đến Trịnh Bồng); trước đó có nhà Mạc (1527–1592)",
+          "summary": "Quản lý khu vực Bắc Bộ và Bắc Trung Bộ từ biên giới phía Bắc tới Sông Gianh (Quảng Bình), phát triển thương cảng sông Phố Hiến và dòng văn học chữ Nôm.",
+          "geoFeatureId": "dang_ngoai"
+        },
+        {
+          "id": "dang-trong-polity",
+          "name": "Đàng Trong (Các Chúa Nguyễn)",
+          "color": "#B85C38",
+          "sovereigns": "Chín đời Chúa Nguyễn từ Nguyễn Hoàng (1558) đến Nguyễn Phúc Thuần",
+          "summary": "Mở mang xứ Thuận – Quảng từ năm 1558, hoàn tất khai phá Nam Trung Bộ và Đồng bằng sông Cửu Long (1757), xây dựng cảng thị Hội An và lập Đội Hoàng Sa, Đội Bắc Hải quản lý Biển Đông.",
+          "geoFeatureId": "dang_trong"
+        }
+      ],
+      "ghostFromGeoId": "le_so",
+      "namTienNote": "Giai đoạn hoàn tất tiến trình Nam Tiến ở miền Nam: Phú Yên (1611), Khánh Hòa (1653), Bình Thuận (1693–1697), phủ Gia Định (1698), trấn Hà Tiên (1708) và vùng Tầm Phong Long (1757). Từ thế kỷ XVII, chính quyền chúa Nguyễn lập Đội Hoàng Sa và Đội Bắc Hải hằng năm ra khai thác, tuần tra Hoàng Sa và Trường Sa.",
+      "keyEvents": [
+        {
+          "year": "1558",
+          "title": "Nguyễn Hoàng vào trấn thủ Thuận Hóa",
+          "summary": "Mở đầu quá trình xây dựng chính quyền họ Nguyễn tại xứ Thuận – Quảng và khai phá vùng đất phía Nam.",
+          "source": "Đại Nam Thực Lục Tiền Biên (Quyển I)"
+        },
+        {
+          "year": "1627 – 1672",
+          "title": "Chiến tranh Trịnh – Nguyễn và giới tuyến Sông Gianh",
+          "summary": "Sau bảy đợt giao tranh bất phân thắng bại, hai bên lấy Sông Gianh (Quảng Bình) làm ranh giới chia cắt Đàng Ngoài và Đàng Trong suốt hơn một thế kỷ.",
+          "source": "Khâm Định Việt Sử Thông Giám Cương Mục (Chính biên, Quyển XXXIII)"
+        },
+        {
+          "year": "Thế kỷ XVII – 1776",
+          "title": "Tổ chức Đội Hoàng Sa và Đội Bắc Hải",
+          "summary": "Chính quyền chúa Nguyễn lập Đội Hoàng Sa (70 suất dân xã An Vĩnh, Quảng Ngãi) và Đội Bắc Hải hằng năm đi thuyền ra Hoàng Sa, Trường Sa đo đạc, thu lượm sản vật theo lệnh nhà nước, được Lê Quý Đôn chép rõ trong Phủ Biên Tạp Lục (1776).",
+          "source": "Lê Quý Đôn – Phủ Biên Tạp Lục (1776), Quyển II; Bộ Ngoại giao Việt Nam"
+        },
+        {
+          "year": "1698 – 1757",
+          "title": "Lập phủ Gia Định (1698), trấn Hà Tiên (1708) và hoàn tất Nam Bộ (1757)",
+          "summary": "Thống suất Nguyễn Hữu Cảnh lập phủ Gia Định (1698), Mạc Cửu dâng đất lập trấn Hà Tiên (1708), đến năm 1757 vùng Tầm Phong Long (Châu Đốc, Sa Đéc) sáp nhập hoàn tất hình hài hành chính Đồng bằng sông Cửu Long.",
+          "source": "Đại Nam Thực Lục Tiền Biên (Quyển VII, VIII và X)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Đại Nam Thực Lục — Tiền Biên (Quyển I – XII)",
+          "detail": "Quốc sử quán triều Nguyễn; bản dịch Viện Sử học Việt Nam.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Phủ Biên Tạp Lục (1776)",
+          "detail": "Lê Quý Đôn; bản dịch Viện Sử học Việt Nam, ghi chép về hành chính Đàng Trong và Đội Hoàng Sa, Đội Bắc Hải.",
+          "url": "https://mofa.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "tay-son",
+      "name": "Phong trào và Triều đại Tây Sơn (1771–1802)",
+      "shortName": "Triều Tây Sơn",
+      "periodLabel": "1771 – 1802",
+      "startYear": 1771,
+      "endYear": 1802,
+      "capital": "Thành Hoàng Đế (Quy Nhơn) và Phú Xuân (Huế)",
+      "polities": [
+        {
+          "id": "tay-son-polity",
+          "name": "Triều Tây Sơn (Thái Đức, Quang Trung, Cảnh Thịnh)",
+          "color": "#B23A2E",
+          "sovereigns": "Nguyễn Nhạc (Thái Đức), Nguyễn Huệ (Quang Trung, 1788–1792), Nguyễn Quang Toản (Cảnh Thịnh)",
+          "summary": "Lật đổ chế độ phân tranh Trịnh – Nguyễn, xóa bỏ giới tuyến Sông Gianh (1786), đánh bại 5 vạn quân Xiêm tại Rạch Gầm – Xoài Mút (1785) và 29 vạn quân Thanh tại Ngọc Hồi – Đống Đa (1789).",
+          "geoFeatureId": "tay_son"
+        }
+      ],
+      "ghostFromGeoId": "dang_ngoai",
+      "namTienNote": "Triều Tây Sơn xóa bỏ ranh giới chia cắt Sông Gianh năm 1786, đặt nền tảng thống nhất đất nước. Phạm vi bản đồ minh họa khu vực kiểm soát ổn định thời Hoàng đế Quang Trung (1788–1792) từ Bắc Hà tới Nam Trung Bộ (giai đoạn 1786–1787 Tây Sơn kiểm soát cả Gia Định trước khi Nguyễn Ánh chiếm lại năm 1788).",
+      "keyEvents": [
+        {
+          "year": "1771",
+          "title": "Khởi nghĩa Tây Sơn tại Bình Định",
+          "summary": "Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ dựng cờ khởi nghĩa tại vùng Tây Sơn thượng đạo (Gia Lai – Bình Định).",
+          "source": "Khâm Định Việt Sử Thông Giám Cương Mục; Viện Sử học Việt Nam"
+        },
+        {
+          "year": "19/01/1785 (9 tháng Chạp Giáp Thìn)",
+          "title": "Chiến thắng Rạch Gầm – Xoài Mút",
+          "summary": "Nguyễn Huệ tổ chức phục kích thủy – bộ trên sông Tiền (Tiền Giang), đánh tan 5 vạn quân Xiêm xâm lược.",
+          "source": "Đại Nam Thực Lục Chính Biên (Đệ nhất kỷ); Bảo tàng Lịch sử Quốc gia"
+        },
+        {
+          "year": "1786",
+          "title": "Tiến ra Bắc Hà, xóa bỏ ranh giới Sông Gianh",
+          "summary": "Nguyễn Huệ giải phóng Phú Xuân rồi vượt Sông Gianh ra Thăng Long lật đổ chính quyền Chúa Trịnh, chấm dứt hơn hai thế kỷ phân chia Đàng Ngoài – Đàng Trong.",
+          "source": "Hoàng Lê Nhất Thống Chí; Khâm Định Việt Sử Thông Giám Cương Mục"
+        },
+        {
+          "year": "30/01/1789 (Mùng 5 Tết Kỷ Dậu)",
+          "title": "Chiến thắng Ngọc Hồi – Đống Đa",
+          "summary": "Sau khi lên ngôi Hoàng đế tại Phú Xuân ngày 22/12/1788 (25/11 âm lịch), Quang Trung hành quân ra Bắc và đánh tan 29 vạn quân Thanh vào sáng mùng 5 Tết Kỷ Dậu.",
+          "source": "Hoàng Lê Nhất Thống Chí (Hồi thứ 14); Viện Sử học Việt Nam"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Hoàng Lê Nhất Thống Chí",
+          "detail": "Ngô gia văn phái; ghi chép đương đại về cuộc hành quân Bắc tiến và chiến thắng Kỷ Dậu 1789.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Lịch sử Việt Nam — Tập 4 (Thế kỷ XVII – XVIII)",
+          "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
+          "url": "https://vass.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "nguyen",
+      "name": "Triều Nguyễn: Thống nhất Lãnh thổ và Chủ quyền Biển Đảo (1802–1884)",
+      "shortName": "Triều Nguyễn",
+      "periodLabel": "1802 – 1884",
+      "startYear": 1802,
+      "endYear": 1884,
+      "capital": "Kinh đô Phú Xuân – Huế",
+      "polities": [
+        {
+          "id": "nguyen-polity",
+          "name": "Việt Nam (1804) / Đại Nam (1839) thời Nguyễn",
+          "color": "#9B7A2F",
+          "sovereigns": "Gia Long (1802–1820), Minh Mạng (1820–1841), Thiệu Trị (1841–1847), Tự Đức (1847–1883)",
+          "summary": "Thống nhất quản lý hành chính toàn dải đất liền từ biên giới phía Bắc đến mũi Cà Mau, đặt quốc hiệu Việt Nam (1804), lập hệ thống 30 tỉnh và 1 phủ Thừa Thiên (1831–1832), đồng thời xác lập chủ quyền nhà nước liên tục tại Hoàng Sa và Trường Sa.",
+          "geoFeatureId": "nguyen"
+        }
+      ],
+      "ghostFromGeoId": "tay_son",
+      "namTienNote": "Hoàn tất thống nhất hành chính toàn bộ đất liền từ Bắc chí Nam. Dưới triều Gia Long (1816) và Minh Mạng (1833–1838), nhà nước cử thủy quân chính quy ra Hoàng Sa và Trường Sa cắm cờ, đo đạc, dựng miếu, cắm bài gỗ chủ quyền và thể hiện rõ \"Hoàng Sa\" cùng \"Vạn Lý Trường Sa\" trên Đại Nam Nhất Thống Toàn Đồ (1838).",
+      "keyEvents": [
+        {
+          "year": "1802 – 1804",
+          "title": "Thống nhất hành chính cả nước, đặt quốc hiệu Việt Nam",
+          "summary": "Nguyễn Ánh lên ngôi Hoàng đế Gia Long tại Phú Xuân (1802); năm 1804 chính thức ban hành quốc hiệu Việt Nam.",
+          "source": "Đại Nam Thực Lục Chính Biên (Đệ nhất kỷ, Quyển XVII và XXIII)"
+        },
+        {
+          "year": "1816",
+          "title": "Vua Gia Long cử thủy quân ra Hoàng Sa xác lập chủ quyền",
+          "summary": "Vua Gia Long phái thủy quân cùng Đội Hoàng Sa ra quần đảo Hoàng Sa thăm dò thủy trình, đo đạc và chính thức khẳng định chủ quyền nhà nước.",
+          "source": "Đại Nam Thực Lục Chính Biên (Đệ nhất kỷ, Quyển LII); Châu bản triều Nguyễn"
+        },
+        {
+          "year": "1831 – 1832",
+          "title": "Cải cách hành chính toàn quốc dưới triều Minh Mạng",
+          "summary": "Bỏ chế độ Bắc Thành và Gia Định Thành, tổ chức cả nước thành 30 tỉnh và phủ Thừa Thiên, tạo nền tảng cho hệ thống tỉnh thành hiện đại.",
+          "source": "Đại Nam Thực Lục Chính Biên (Đệ nhị kỷ)"
+        },
+        {
+          "year": "1833 – 1838",
+          "title": "Đo đạc, cắm mốc Hoàng Sa – Trường Sa và vẽ Đại Nam Nhất Thống Toàn Đồ",
+          "summary": "Vua Minh Mạng sai dựng miếu, trồng cây, cử suất đội Phạm Hữu Nhật (1836) mang bài gỗ khắc chữ cắm mốc; năm 1838 hoàn thành Đại Nam Nhất Thống Toàn Đồ ghi rõ Hoàng Sa và Vạn Lý Trường Sa thuộc lãnh thổ Đại Nam.",
+          "source": "Châu bản triều Nguyễn (Di sản Tư liệu Thế giới UNESCO 2017); Đại Nam Thực Lục Chính Biên"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Đại Nam Thực Lục — Chính Biên (Đệ nhất kỷ và Đệ nhị kỷ)",
+          "detail": "Quốc sử quán triều Nguyễn; bản dịch Viện Sử học Việt Nam.",
+          "url": "https://archives.org.vn/"
+        },
+        {
+          "title": "Châu bản triều Nguyễn (Di sản Tư liệu Thế giới UNESCO 2017)",
+          "detail": "Trung tâm Lưu trữ Quốc gia I, Cục Văn thư và Lưu trữ Nhà nước.",
+          "url": "https://archives.org.vn/"
+        },
+        {
+          "title": "Quần thể Di tích Cố đô Huế",
+          "detail": "UNESCO World Heritage Centre (ghi danh năm 1993).",
+          "url": "https://whc.unesco.org/en/list/678/"
+        }
+      ]
+    },
+    {
+      "id": "phap-thuoc",
+      "name": "Thời kỳ Pháp thuộc và Phong trào Yêu nước (1884–1945)",
+      "shortName": "Pháp thuộc",
+      "periodLabel": "1884 – 1945",
+      "startYear": 1884,
+      "endYear": 1945,
+      "capital": "Huế (triều đình bảo hộ) · Hà Nội (Phủ Toàn quyền Đông Dương)",
+      "polities": [
+        {
+          "id": "phap-thuoc-polity",
+          "name": "Việt Nam thời Pháp thuộc (Bắc Kỳ, Trung Kỳ, Nam Kỳ)",
+          "color": "#6B705C",
+          "sovereigns": "Phong trào Cần Vương, Phan Bội Châu, Phan Châu Trinh, Nguyễn Ái Quốc – Hồ Chí Minh và Mặt trận Việt Minh",
+          "summary": "Sau Hòa ước Patenôtre (1884), thực dân Pháp chia Việt Nam thành ba kỳ với chế độ cai trị khác nhau; các phong trào đấu tranh yêu nước diễn ra liên tục dẫn đến Cách mạng Tháng Tám năm 1945.",
+          "geoFeatureId": "phap_thuoc"
+        }
+      ],
+      "ghostFromGeoId": "nguyen",
+      "namTienNote": "Dù bị chia thành Bắc Kỳ, Trung Kỳ, Nam Kỳ thuộc Liên bang Đông Dương, chính quyền bảo hộ Pháp đại diện cho Việt Nam tiếp tục thực thi quản lý hành chính đối với Trường Sa (Nghị định ngày 21/12/1933 nhập vào tỉnh Bà Rịa) và Hoàng Sa (Dụ số 10 ngày 30/3/1938 và Nghị định ngày 15/6/1938 nhập vào tỉnh Thừa Thiên).",
+      "keyEvents": [
+        {
+          "year": "1858 – 1884",
+          "title": "Từ mặt trận Đà Nẵng (1858) đến Hòa ước Patenôtre (6/6/1884)",
+          "summary": "Liên quân Pháp – Tây Ban Nha nổ súng tại Đà Nẵng ngày 1/9/1858 (bị chặn giữ đến năm 1860), sau đó Pháp đánh chiếm Nam Kỳ và áp đặt chế độ bảo hộ lên Bắc Kỳ, Trung Kỳ qua Hòa ước năm 1884.",
+          "source": "Viện Sử học Việt Nam – Lịch sử Việt Nam tập 6"
+        },
+        {
+          "year": "1885 – 1930",
+          "title": "Phong trào Cần Vương, Đông Du, Duy Tân và thành lập Đảng Cộng sản Việt Nam",
+          "summary": "Các cuộc khởi nghĩa Hương Khê, Bãi Sậy, Yên Thế, phong trào Đông Du – Duy Tân nổ ra liên tiếp; ngày 3/2/1930, Nguyễn Ái Quốc chủ trì hợp nhất thành lập Đảng Cộng sản Việt Nam.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam; Bảo tàng Lịch sử Quốc gia"
+        },
+        {
+          "year": "1933 và 1938",
+          "title": "Các văn bản hành chính về quản lý Trường Sa và Hoàng Sa",
+          "summary": "Nghị định số 4762-CP ngày 21/12/1933 của Thống đốc Nam Kỳ nhập quần đảo Trường Sa vào tỉnh Bà Rịa; Dụ số 10 ngày 30/3/1938 của vua Bảo Đại và Nghị định ngày 15/6/1938 của Toàn quyền Đông Dương lập đơn vị hành chính Hoàng Sa thuộc tỉnh Thừa Thiên.",
+          "source": "Bộ Ngoại giao Việt Nam (Ủy ban Biên giới Quốc gia); Trung tâm Lưu trữ Quốc gia"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lịch sử Việt Nam — Tập 6 – 9 (1858 – 1945)",
+          "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
+          "url": "https://vass.gov.vn/"
+        },
+        {
+          "title": "Tư liệu pháp lý về chủ quyền Việt Nam đối với Hoàng Sa và Trường Sa",
+          "detail": "Bộ Ngoại giao nước CHXHCN Việt Nam và Cổng Thông tin điện tử Chính phủ.",
+          "url": "https://mofa.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "viet-nam-1945-1975",
+      "name": "Cách mạng Tháng Tám, Hai cuộc Kháng chiến và Thống nhất (1945–1975)",
+      "shortName": "1945 – 1975",
+      "periodLabel": "1945 – 1975",
+      "startYear": 1945,
+      "endYear": 1975,
+      "capital": "Hà Nội (Thủ đô nước Việt Nam Dân chủ Cộng hòa)",
+      "polities": [
+        {
+          "id": "vn-bac-1954-polity",
+          "name": "Miền Bắc — Việt Nam Dân chủ Cộng hòa",
+          "color": "#A3262A",
+          "sovereigns": "Chủ tịch Hồ Chí Minh (1945–1969), Chủ tịch Tôn Đức Thắng",
+          "summary": "Khai sinh ngày 2/9/1945, giành thắng lợi tại Điện Biên Phủ (1954) và làm hậu phương chi viện miền Nam cho đến ngày thống nhất đất nước 30/4/1975.",
+          "geoFeatureId": "vn_bac_1954"
+        },
+        {
+          "id": "vn-nam-1954-polity",
+          "name": "Miền Nam (Phía Nam Vĩ tuyến 17 — Giới tuyến quân sự tạm thời 1954–1975)",
+          "color": "#5C6F8C",
+          "sovereigns": "Vùng giải phóng (MTDTGP / CPCMLT CHMNVN) và chính quyền Việt Nam Cộng hòa trước 30/4/1975",
+          "summary": "Theo Hiệp định Genève (20/7/1954), Vĩ tuyến 17 (Sông Bến Hải) chỉ là giới tuyến quân sự tạm thời chờ tổng tuyển cử thống nhất, không phải biên giới quốc gia. Giới tuyến chấm dứt ngày 30/4/1975.",
+          "geoFeatureId": "vn_nam_1954"
+        }
+      ],
+      "ghostFromGeoId": "nguyen",
+      "namTienNote": "Lưu ý pháp lý: Điều 6 Tuyên bố cuối cùng Hội nghị Genève (1954) khẳng định Vĩ tuyến 17 (Sông Bến Hải) chỉ là giới tuyến quân sự tạm thời, không được coi là biên giới chính trị hay lãnh thổ. Trong giai đoạn này, chủ quyền Việt Nam đối với Hoàng Sa và Trường Sa tiếp tục được thực thi và bảo vệ, đến tháng 4/1975 Hải quân nhân dân Việt Nam tiếp quản các đảo thuộc Trường Sa.",
+      "keyEvents": [
+        {
+          "year": "02/09/1945",
+          "title": "Tuyên ngôn Độc lập tại Quảng trường Ba Đình",
+          "summary": "Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam"
+        },
+        {
+          "year": "07/05/1954",
+          "title": "Chiến thắng Điện Biên Phủ và Hiệp định Genève (20/7/1954)",
+          "summary": "Sau 56 ngày đêm chiến đấu (13/3 – 7/5/1954), Quân đội nhân dân Việt Nam hạ tập đoàn cứ điểm Điện Biên Phủ; Hiệp định Genève công nhận độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ Việt Nam.",
+          "source": "Bảo tàng Lịch sử Quốc gia; Cổng Thông tin điện tử Chính phủ"
+        },
+        {
+          "year": "27/01/1973",
+          "title": "Ký kết Hiệp định Paris",
+          "summary": "Hoa Kỳ cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ Việt Nam và rút toàn bộ quân đội viễn chinh khỏi miền Nam.",
+          "source": "Bộ Ngoại giao Việt Nam; Viện Sử học Việt Nam"
+        },
+        {
+          "year": "30/04/1975",
+          "title": "Chiến dịch Hồ Chí Minh toàn thắng, thống nhất đất nước",
+          "summary": "Lúc 11 giờ 30 phút ngày 30/4/1975, miền Nam hoàn toàn giải phóng, giới tuyến tạm thời Vĩ tuyến 17 chấm dứt, đất nước thống nhất về mặt lãnh thổ.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam; Viện Sử học Việt Nam"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cổng Thông tin điện tử Chính phủ nước CHXHCN Việt Nam — Tư liệu Lịch sử",
+          "detail": "Tài liệu chính thức về Cách mạng Tháng Tám 1945, Điện Biên Phủ 1954, Hiệp định Genève, Hiệp định Paris và Tổng tiến công Mùa Xuân 1975.",
+          "url": "https://chinhphu.vn/"
+        },
+        {
+          "title": "Lịch sử Việt Nam — Tập 10 – 14 (1945 – 1975)",
+          "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
+          "url": "https://vass.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "vn-1975-2025",
+      "name": "Cộng hòa Xã hội Chủ nghĩa Việt Nam (1975–6/2025)",
+      "shortName": "1975 – 6/2025",
+      "periodLabel": "1975 – 6/2025",
+      "startYear": 1975,
+      "endYear": 2025,
+      "capital": "Thủ đô Hà Nội",
+      "adminLayerMode": "pre63",
+      "polities": [
+        {
+          "id": "vn-1975-2025-polity",
+          "name": "Nước Cộng hòa Xã hội Chủ nghĩa Việt Nam (63 tỉnh, thành phố trước 01/7/2025)",
+          "color": "#9E2A2B",
+          "sovereigns": "Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam (Quốc hội khóa VI thông qua ngày 2/7/1976)",
+          "summary": "Thống nhất toàn vẹn lãnh thổ đất liền từ địa đầu Hà Giang đến mũi Cà Mau cùng hai quần đảo Hoàng Sa (TP. Đà Nẵng) và Trường Sa (tỉnh Khánh Hòa); tiến hành công cuộc Đổi mới từ năm 1986 và ổn định hệ thống 63 tỉnh, thành phố đến hết tháng 6/2025.",
+          "geoFeatureId": "vn_hien_dai"
+        }
+      ],
+      "ghostFromGeoId": "vn_bac_1954",
+      "namTienNote": "Toàn vẹn lãnh thổ nước CHXHCN Việt Nam bao gồm đất liền hình chữ S, các đảo ven bờ và hai quần đảo Hoàng Sa (TP. Đà Nẵng), Trường Sa (tỉnh Khánh Hòa) trên Biển Đông, được khẳng định trong Luật Biển Việt Nam năm 2012 phù hợp với UNCLOS 1982. Đến hết ngày 30/6/2025, cả nước gồm 63 đơn vị hành chính cấp tỉnh (trong đó Thành phố Huế trở thành thành phố trực thuộc Trung ương từ ngày 01/01/2025 theo Nghị quyết 175/2024/QH15).",
+      "keyEvents": [
+        {
+          "year": "02/07/1976",
+          "title": "Quốc hội khóa VI quyết định quốc hiệu CHXHCN Việt Nam",
+          "summary": "Kỳ họp thứ nhất Quốc hội thống nhất quyết định đặt tên nước là Cộng hòa Xã hội Chủ nghĩa Việt Nam, thủ đô là Hà Nội, đổi tên thành phố Sài Gòn – Gia Định thành Thành phố Hồ Chí Minh.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam"
+        },
+        {
+          "year": "12/1986",
+          "title": "Khởi xướng công cuộc Đổi mới",
+          "summary": "Đại hội VI đề ra đường lối Đổi mới kinh tế – xã hội và mở rộng quan hệ đối ngoại.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam"
+        },
+        {
+          "year": "1994 và 2012",
+          "title": "Phê chuẩn UNCLOS 1982 và ban hành Luật Biển Việt Nam",
+          "summary": "Quốc hội phê chuẩn Công ước Liên Hợp Quốc về Luật Biển năm 1982 (23/6/1994) và thông qua Luật Biển Việt Nam số 18/2012/QH13 (21/6/2012), khẳng định cơ sở pháp lý về chủ quyền đối với Hoàng Sa, Trường Sa và các vùng biển của Việt Nam.",
+          "source": "Bộ Ngoại giao Việt Nam; Cổng Thông tin điện tử Chính phủ Việt Nam"
+        },
+        {
+          "year": "01/01/2025",
+          "title": "Thành lập Thành phố Huế trực thuộc Trung ương",
+          "summary": "Theo Nghị quyết số 175/2024/QH15 ngày 30/11/2024 của Quốc hội khóa XV, tỉnh Thừa Thiên Huế chính thức trở thành Thành phố Huế trực thuộc Trung ương, nâng tổng số thành phố trực thuộc Trung ương lên 6 trong hệ thống 63 tỉnh, thành.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam; Nghị quyết 175/2024/QH15"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cổng Thông tin điện tử Chính phủ nước CHXHCN Việt Nam",
+          "detail": "Tài liệu chính thức về Quốc hội khóa VI (1976), Đổi mới (1986), Luật Biển Việt Nam (2012) và Nghị quyết 175/2024/QH15.",
+          "url": "https://chinhphu.vn/"
+        },
+        {
+          "title": "Bộ Ngoại giao nước CHXHCN Việt Nam — Chủ quyền biển đảo và Đối ngoại",
+          "detail": "Lập trường pháp lý nhất quán của Việt Nam đối với Hoàng Sa, Trường Sa và Biển Đông theo UNCLOS 1982.",
+          "url": "https://mofa.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "vn-2025-nay",
+      "name": "Sắp xếp 34 đơn vị hành chính cấp tỉnh (Từ 7/2025)",
+      "shortName": "7/2025 – Nay",
+      "periodLabel": "Từ 7/2025",
+      "startYear": 2025,
+      "endYear": 2026,
+      "capital": "Thủ đô Hà Nội",
+      "adminLayerMode": "post34",
+      "polities": [
+        {
+          "id": "vn-2025-nay-polity",
+          "name": "Nước Cộng hòa Xã hội Chủ nghĩa Việt Nam (34 tỉnh, thành phố từ 01/7/2025)",
+          "color": "#9E2A2B",
+          "sovereigns": "Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam (Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội khóa XV)",
+          "summary": "Thực hiện sắp xếp đơn vị hành chính cấp tỉnh từ 63 xuống còn 34 đơn vị (6 thành phố trực thuộc Trung ương và 28 tỉnh; 11 địa phương giữ nguyên, 23 địa phương hợp nhất) gắn với mô hình chính quyền địa phương 2 cấp vận hành từ ngày 01/7/2025.",
+          "geoFeatureId": "vn_hien_dai"
+        }
+      ],
+      "ghostFromGeoId": null,
+      "namTienNote": "Đường nét đứt trên bản đồ thể hiện ranh giới 63 tỉnh, thành phố trước ngày 01/7/2025 để đối chiếu trực quan với 34 đơn vị hành chính cấp tỉnh mới. Từ ngày 01/7/2025, hai quần đảo chủ quyền của Việt Nam trên Biển Đông được tổ chức thành Đặc khu Hoàng Sa (trực thuộc Thành phố Đà Nẵng) và Đặc khu Trường Sa (trực thuộc tỉnh Khánh Hòa).",
+      "keyEvents": [
+        {
+          "year": "12/04/2025",
+          "title": "Ban hành Nghị quyết số 60-NQ/TW của Ban Chấp hành Trung ương khóa XIII",
+          "summary": "Thông qua chủ trương sắp xếp lại đơn vị hành chính cấp tỉnh cả nước còn 34 tỉnh, thành phố và xác định nơi đặt trung tâm chính trị – hành chính của từng địa phương mới.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam; Nghị quyết 60-NQ/TW"
+        },
+        {
+          "year": "12/06/2025",
+          "title": "Quốc hội khóa XV thông qua Nghị quyết số 202/2025/QH15",
+          "summary": "Quyết nghị sắp xếp 52 tỉnh, thành phố cũ thành 23 tỉnh, thành phố mới và giữ nguyên 11 địa phương, hình thành 34 đơn vị hành chính cấp tỉnh (6 thành phố trực thuộc Trung ương và 28 tỉnh).",
+          "source": "Nghị quyết 202/2025/QH15; Cổng TTĐT Chính phủ (xaydungchinhsach.chinhphu.vn)"
+        },
+        {
+          "year": "01/07/2025",
+          "title": "Chính thức vận hành 34 tỉnh, thành phố và mô hình chính quyền địa phương 2 cấp",
+          "summary": "Bộ máy hành chính 34 tỉnh, thành phố đi vào hoạt động đồng bộ trên cả nước; các huyện đảo chuyển đổi thành đặc khu, trong đó có Đặc khu Hoàng Sa (TP. Đà Nẵng) và Đặc khu Trường Sa (tỉnh Khánh Hòa).",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam; Bộ Ngoại giao Việt Nam"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội khóa XV",
+          "detail": "Về việc sắp xếp đơn vị hành chính cấp tỉnh trên toàn quốc (63 → 34 tỉnh, thành phố).",
+          "url": "https://xaydungchinhsach.chinhphu.vn/"
+        },
+        {
+          "title": "Cổng Thông tin điện tử Chính phủ — Sắp xếp đơn vị hành chính 2025",
+          "detail": "Tài liệu chính thức về 34 đơn vị hành chính cấp tỉnh và Đặc khu Hoàng Sa, Đặc khu Trường Sa từ 01/7/2025.",
+          "url": "https://chinhphu.vn/"
+        }
+      ]
+    }
+  ]
+}

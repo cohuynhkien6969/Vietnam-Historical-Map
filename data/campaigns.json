@@ -1,0 +1,499 @@
+{
+  "meta": {
+    "version": "2.0.0",
+    "lastVerified": "2026-12-16",
+    "note": "7 chiến dịch giữ nước và thống nhất tiêu biểu theo đúng trình tự lịch sử (938 – 1975). Tọa độ từng chặng theo hệ WGS84 [lng, lat]; các mốc sự kiện trước thế kỷ XX ghi rõ đối chiếu âm lịch và dương lịch."
+  },
+  "campaigns": [
+    {
+      "id": "bach-dang-938",
+      "name": "Chiến thắng Bạch Đằng (938)",
+      "eraId": "bac-thuoc",
+      "yearLabel": "937 – 939",
+      "leader": "Ngô Quyền",
+      "opponent": "Thủy quân Nam Hán (Lưu Hoằng Tháo)",
+      "summary": "Cuộc tiến quân từ Ái Châu ra thành Đại La xử tội Kiều Công Tiễn, sau đó tổ chức trận địa cọc ngầm lợi dụng thủy triều trên sông Bạch Đằng đánh tan thủy quân Nam Hán, chấm dứt hơn một nghìn năm Bắc thuộc.",
+      "color": "#9E2A2B",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Ái Châu (Thanh Hóa)",
+          "dateLabel": "Cuối năm 937 – đầu năm 938",
+          "coords": [105.776, 19.807],
+          "action": "Tập hợp lực lượng, tiến quân ra Bắc",
+          "detail": "Nghe tin Kiều Công Tiễn sát hại Tiết độ sứ Dương Đình Nghệ để đoạt quyền, Ngô Quyền từ căn cứ Ái Châu tập hợp binh sĩ kéo ra thành Đại La hỏi tội và chuẩn bị chống quân Nam Hán.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển V)"
+        },
+        {
+          "order": 2,
+          "name": "Thành Đại La (Hà Nội)",
+          "dateLabel": "Năm 938",
+          "coords": [105.839, 21.035],
+          "action": "Diệt Kiều Công Tiễn, nắm quyền chủ động phòng thủ",
+          "detail": "Kiều Công Tiễn cầu cứu vua Nam Hán Lưu Cung. Trước khi quân Nam Hán kéo sang, Ngô Quyền nhanh chóng hạ thành Đại La, xử tử Kiều Công Tiễn để trừ nội ứng rồi khẩn trương bố trí phòng tuyến ngoài biển Đông Bắc.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển V)"
+        },
+        {
+          "order": 3,
+          "name": "Cửa sông Bạch Đằng (Quảng Yên – Thủy Nguyên)",
+          "dateLabel": "Cuối năm 938",
+          "coords": [106.785, 20.925],
+          "action": "Trận địa cọc ngầm đánh tan thủy quân Lưu Hoằng Tháo",
+          "detail": "Ngô Quyền cho đóng cọc gỗ đầu nhọn bịt sắt ngầm dưới lòng sông gần cửa biển. Khi thủy triều lên, thuyền nhẹ của ta nhử chiến thuyền nặng của Lưu Hoằng Tháo vượt qua bãi cọc; lúc triều rút mạnh, quân ta phản công khiến thuyền địch va cọc vỡ đắm quá nửa, Lưu Hoằng Tháo tử trận.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển V); Bảo tàng Lịch sử Quốc gia"
+        },
+        {
+          "order": 4,
+          "name": "Thành Cổ Loa (Đông Anh, Hà Nội)",
+          "dateLabel": "Mùa xuân năm 939",
+          "coords": [105.873, 21.113],
+          "action": "Xưng Vương, định đô, mở kỷ nguyên độc lập",
+          "detail": "Ngô Quyền bỏ chức Tiết độ sứ, xưng Ngô Vương, chọn kinh đô cũ Cổ Loa làm nơi đóng đô, lập ra triều Ngô và mở đầu thời kỳ độc lập tự chủ lâu dài.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển V)"
+        }
+      ],
+      "significance": "Chấm dứt hơn 1.000 năm đô hộ phương Bắc, khẳng định nền độc lập tự chủ của người Việt và đặt tiền đề cho nghệ thuật thủy chiến trên sông Bạch Đằng.",
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Ngoại kỷ, Quyển V)",
+          "detail": "Kỷ Nhà Ngô; ghi chép cuộc khởi binh từ Ái Châu, trận Bạch Đằng năm 938 và lời bình của sử gia Lê Văn Hưu.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Lịch sử Việt Nam — Tập 1",
+          "detail": "Viện Sử học, Viện Hàn lâm Khoa học Xã hội Việt Nam.",
+          "url": "https://vass.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "nhu-nguyet-1077",
+      "name": "Kháng chiến chống Tống và Phòng tuyến Như Nguyệt (1075–1077)",
+      "eraId": "ly",
+      "yearLabel": "1075 – 1077",
+      "leader": "Thái úy Lý Thường Kiệt",
+      "opponent": "Đại quân nhà Tống (Quách Quỳ, Triệu Tiết)",
+      "summary": "Thực hiện đòn tập kích phủ đầu vào căn cứ hậu cần nhà Tống (1075–1076), sau đó lập phòng tuyến bờ Nam sông Như Nguyệt (sông Cầu) chặn đứng đại quân Quách Quỳ và phản công thắng lợi mùa xuân 1077.",
+      "color": "#A67C37",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Kinh thành Thăng Long",
+          "dateLabel": "Cuối năm 1075 – đầu năm 1076",
+          "coords": [105.839, 21.035],
+          "action": "Triển khai chiến lược \"Tiên phát chế nhân\"",
+          "detail": "Trước kế hoạch xâm lược của nhà Tống, Thái úy Lý Thường Kiệt chủ động xuất quân đánh phá kho lương và căn cứ địch tại Khâm Châu, Liêm Châu và thành Ung Châu, rồi rút về chuẩn bị phòng tuyến giữ Thăng Long.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III)"
+        },
+        {
+          "order": 2,
+          "name": "Biên ải Lạng Sơn (Ải Quyết Lý – Giáp Khẩu)",
+          "dateLabel": "08/01/1077",
+          "coords": [106.761, 21.853],
+          "action": "Đánh tiêu hao làm chậm bước tiến quân Tống",
+          "detail": "Đại quân nhà Tống do Quách Quỳ và Triệu Tiết chỉ huy vượt biên giới tiến vào Lạng Sơn; lực lượng địa phương của phò mã Thân Cảnh Phúc liên tục phục kích dọc đường tiến quân.",
+          "source": "Viện Sử học Việt Nam; Bảo tàng Lịch sử Quốc gia"
+        },
+        {
+          "order": 3,
+          "name": "Phòng tuyến bờ Nam sông Như Nguyệt (Sông Cầu)",
+          "dateLabel": "18/01/1077 – tháng 02/1077",
+          "coords": [106.008, 21.228],
+          "action": "Chặn đứng quân Tống, lưu truyền bài thơ \"Nam quốc sơn hà\"",
+          "detail": "Lý Thường Kiệt đắp lũy đất, dựng hàng rào tre nhiều lớp dọc bờ Nam sông Như Nguyệt; ngoài biển Đông Bắc, thủy quân Lý Kế Nguyên chặn thủy binh Tống khiến địch không thể hợp binh. Hai đợt bắc cầu phao vượt sông của quân Tống đều bị đẩy lùi.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III)"
+        },
+        {
+          "order": 4,
+          "name": "Bờ Bắc Như Nguyệt (Khu vực Mai Đình – Hiệp Hòa)",
+          "dateLabel": "Cuối mùa xuân 1077 (tháng 3/1077)",
+          "coords": [106.042, 21.302],
+          "action": "Vượt sông tập kích doanh trại Triệu Tiết và Quách Quỳ",
+          "detail": "Khi quân Tống cạn lương và suy kiệt vì dịch bệnh, Lý Thường Kiệt dùng thủy binh đánh nghi binh ở hướng Đông rồi tung chủ lực vượt sông đánh úp doanh trại bờ Bắc trong đêm, khiến quân Tống tổn thất hơn một nửa.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III); Bảo tàng Lịch sử Quốc gia"
+        },
+        {
+          "order": 5,
+          "name": "Cửa ải phía Bắc — Quân Tống rút về nước",
+          "dateLabel": "Cuối tháng 3/1077",
+          "coords": [106.583, 21.650],
+          "action": "Chủ động giảng hòa, kết thúc chiến tranh",
+          "detail": "Lý Thường Kiệt cử sứ sang nghị hòa để Quách Quỳ rút quân về nước, sớm chấm dứt chiến tranh và khôi phục quan hệ bang giao bình thường giữa Đại Việt và nhà Tống.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III)"
+        }
+      ],
+      "significance": "Bảo vệ vững chắc biên cương và nền độc lập Đại Việt thời Lý, để lại bài thơ \"Nam quốc sơn hà\" khẳng định rõ ràng cương giới và chủ quyền quốc gia.",
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III)",
+          "detail": "Kỷ Nhà Lý; ghi chép trận phòng tuyến Như Nguyệt năm Đinh Tỵ (1077).",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Bảo tàng Lịch sử Quốc gia — Tư liệu kháng chiến chống Tống 1075–1077",
+          "detail": "Nghiên cứu biên niên và diễn biến phòng tuyến sông Cầu.",
+          "url": "https://baotanglichsu.vn/"
+        }
+      ]
+    },
+    {
+      "id": "bach-dang-1288",
+      "name": "Chiến dịch Bạch Đằng chống quân Nguyên – Mông (1288)",
+      "eraId": "tran-ho",
+      "yearLabel": "01/1288 – 04/1288",
+      "leader": "Quốc công Tiết chế Trần Quốc Tuấn (cùng Thượng hoàng Trần Thánh Tông, Vua Trần Nhân Tông)",
+      "opponent": "Đế quốc Nguyên – Mông (Thoát Hoan, Ô Mã Nhi, Trương Văn Hổ)",
+      "summary": "Trận quyết chiến kết thúc cuộc kháng chiến chống Nguyên – Mông lần thứ ba: kết hợp kế \"vườn không nhà trống\", đánh đắm đoàn thuyền lương Vân Đồn và tiêu diệt thủy quân Ô Mã Nhi trên bãi cọc sông Bạch Đằng.",
+      "color": "#7F2B28",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Kinh thành Thăng Long",
+          "dateLabel": "Đầu năm 1288",
+          "coords": [105.839, 21.035],
+          "action": "Thực hiện kế \"vườn không nhà trống\"",
+          "detail": "Triều Trần chủ động sơ tán khỏi Thăng Long và mang theo lương thảo, khiến quân Thoát Hoan chiếm được kinh thành trống rỗng và sớm lâm vào tình trạng thiếu lương thực.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V)"
+        },
+        {
+          "order": 2,
+          "name": "Thương cảng Vân Đồn (Quảng Ninh)",
+          "dateLabel": "Tháng 1/1288 (tháng Chạp năm Đinh Hợi)",
+          "coords": [107.425, 21.072],
+          "action": "Trần Khánh Dư tiêu diệt đoàn thuyền lương Trương Văn Hổ",
+          "detail": "Nhân Huệ Vương Trần Khánh Dư phục kích đánh tan đoàn thuyền chở lương thực và quân trang của Trương Văn Hổ tại vùng biển Vân Đồn – Cửa Lục, cắt đứt nguồn tiếp tế buộc quân Nguyên phải rút lui.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V)"
+        },
+        {
+          "order": 3,
+          "name": "Vạn Kiếp (Chí Linh, Hải Dương)",
+          "dateLabel": "Cuối tháng 3/1288",
+          "coords": [106.342, 21.132],
+          "action": "Quân Nguyên chia đường thủy – bộ rút quân",
+          "detail": "Tại Vạn Kiếp, Thoát Hoan lệnh cho thủy quân Ô Mã Nhi rút theo sông Bạch Đằng ra biển, còn bộ binh theo đường Lạng Sơn về nước, đi đúng vào hướng bố phòng đã chuẩn bị của Trần Quốc Tuấn.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V)"
+        },
+        {
+          "order": 4,
+          "name": "Trúc Động (Thủy Nguyên, Hải Phòng)",
+          "dateLabel": "08/04/1288 (7/3 âm lịch năm Mậu Tý)",
+          "coords": [106.685, 20.962],
+          "action": "Chặn đánh dồn thủy quân địch xuống hạ lưu",
+          "detail": "Các đơn vị quân Trần chặn đánh đội hình tiên phong của Ô Mã Nhi qua khu vực Trúc Động – sông Giá, ép hạm đội địch xuôi về vùng bãi cọc cửa sông Bạch Đằng.",
+          "source": "Hà Văn Tấn – Phạm Thị Tâm, Kháng chiến chống xâm lược Nguyên Mông thế kỷ XIII"
+        },
+        {
+          "order": 5,
+          "name": "Bãi cọc Sông Bạch Đằng (Quảng Yên – Thủy Nguyên)",
+          "dateLabel": "09/04/1288 (8/3 âm lịch năm Mậu Tý)",
+          "coords": [106.785, 20.925],
+          "action": "Tiêu diệt thủy quân Nguyên, bắt sống Ô Mã Nhi",
+          "detail": "Khi triều lên che khuất bãi cọc gỗ lim cắm tại cửa sông Chanh và sông Kênh, thuyền nhẹ nhà Trần nhử hạm đội Ô Mã Nhi tiến sâu. Lúc nước triều rút, hàng trăm chiến thuyền địch mắc cạn va cọc vỡ đắm; quân Trần từ hai bờ tổng công kích, thu hơn 400 thuyền và bắt sống Ô Mã Nhi, Tích Lệ Cơ Ngọc.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V)"
+        }
+      ],
+      "significance": "Chấm dứt hoàn toàn các cuộc chiến tranh xâm lược của đế quốc Nguyên – Mông vào Đại Việt, bảo vệ nền độc lập suốt hơn một thế kỷ sau đó.",
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V)",
+          "detail": "Kỷ Nhà Trần; ghi chép trận Vân Đồn và chiến thắng Bạch Đằng năm Mậu Tý (1288).",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Kháng chiến chống xâm lược Nguyên Mông thế kỷ XIII",
+          "detail": "Hà Văn Tấn và Phạm Thị Tâm (NXB Khoa học Xã hội).",
+          "url": "https://vass.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "chi-lang-xuong-giang-1427",
+      "name": "Chiến dịch Chi Lăng – Xương Giang và Hội thề Đông Quan (1427)",
+      "eraId": "le-so",
+      "yearLabel": "10/1427 – 12/1427",
+      "leader": "Bình Định Vương Lê Lợi, Nguyễn Trãi, Lê Sát, Lưu Nhân Chú, Trần Nguyên Hãn",
+      "opponent": "15 vạn viện binh nhà Minh (Liễu Thăng, Mộc Thạnh) và Vương Thông ở Đông Quan",
+      "summary": "Chiến dịch quyết định kết thúc 10 năm khởi nghĩa Lam Sơn: vây chặt thành Đông Quan, tập trung tiêu diệt đạo viện binh chủ lực 10 vạn quân của Liễu Thăng từ ải Chi Lăng tới Xương Giang, buộc Vương Thông giảng hòa rút quân.",
+      "color": "#255957",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Doanh trại Bồ Đề (Gia Lâm, Hà Nội)",
+          "dateLabel": "Tháng 9/1427",
+          "coords": [105.870, 21.042],
+          "action": "Áp dụng chiến lược \"vây thành diệt viện\"",
+          "detail": "Từ đại bản doanh Bồ Đề bờ Bắc sông Hồng, Lê Lợi và Nguyễn Trãi giữ chặt vòng vây quanh Vương Thông ở thành Đông Quan, đồng thời điều lực lượng tinh nhuệ lên biên giới đón đánh đạo quân chủ lực của Liễu Thăng.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X)"
+        },
+        {
+          "order": 2,
+          "name": "Ải Chi Lăng – Núi Mã Yên (Chi Lăng, Lạng Sơn)",
+          "dateLabel": "10/10/1427 (20/9 âm lịch năm Đinh Mùi)",
+          "coords": [106.583, 21.650],
+          "action": "Phục kích chém chủ tướng Liễu Thăng",
+          "detail": "Tướng Trần Lựu giả thua nhử Liễu Thăng đuổi sâu vào thung lũng hẹp ải Chi Lăng. Phục binh của Lê Sát, Lưu Nhân Chú từ hai sườn núi đánh xuống, chém chết Liễu Thăng dưới chân núi Mã Yên.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X); Bình Ngô đại cáo"
+        },
+        {
+          "order": 3,
+          "name": "Cần Trạm và Phố Cát (Lạng Giang, Bắc Giang)",
+          "dateLabel": "15/10 – 18/10/1427 (25 – 28/9 âm lịch)",
+          "coords": [106.385, 21.455],
+          "action": "Truy kích diệt Phó tổng binh Lương Minh và Lý Khánh",
+          "detail": "Nghĩa quân Lam Sơn tiếp tục chặn đánh quân Minh rút xuống phía Nam: ngày 15/10 (25/9 âm lịch) chém Phó tổng binh Lương Minh ở Cần Trạm, ngày 18/10 (28/9 âm lịch) đánh tan quân địch ở Phố Cát khiến Thượng thư Lý Khánh tự vẫn.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X)"
+        },
+        {
+          "order": 4,
+          "name": "Thành Xương Giang (TP. Bắc Giang)",
+          "dateLabel": "03/11/1427 (15/10 âm lịch)",
+          "coords": [106.195, 21.273],
+          "action": "Tiêu diệt đạo viện binh, bắt sống Thôi Tụ và Hoàng Phúc",
+          "detail": "Thành Xương Giang đã bị nghĩa quân hạ từ trước; tàn quân Minh do Thôi Tụ và Hoàng Phúc chỉ huy bị vây giữa cánh đồng và bị tiêu diệt, bắt sống hàng vạn tên. Đạo quân Mộc Thạnh ở hướng Vân Nam nghe tin liền rút chạy về nước.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X)"
+        },
+        {
+          "order": 5,
+          "name": "Hội thề Đông Quan (Hà Nội)",
+          "dateLabel": "10/12/1427 (22/11 âm lịch)",
+          "coords": [105.845, 21.028],
+          "action": "Vương Thông giảng hòa, cấp thuyền ngựa cho quân Minh rút về nước",
+          "detail": "Bị cô lập hoàn toàn, Tổng binh Vương Thông chấp nhận dự Hội thề Đông Quan cam kết rút quân. Lê Lợi và Nguyễn Trãi cấp phương tiện, lương thảo cho quân Minh rút về nước vào đầu tháng 1/1428, kết thúc 20 năm đô hộ nhà Minh.",
+          "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X); Bình Ngô đại cáo"
+        }
+      ],
+      "significance": "Chấm dứt 20 năm đô hộ của nhà Minh, khôi phục nền độc lập Đại Việt và mở ra triều đại Lê sơ.",
+      "sources": [
+        {
+          "title": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X)",
+          "detail": "Kỷ Nhà Lê; ghi chép chi tiết mốc âm lịch các trận Chi Lăng, Cần Trạm, Phố Cát, Xương Giang và Hội thề Đông Quan năm 1427.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Bình Ngô đại cáo (1428)",
+          "detail": "Nguyễn Trãi; bản dịch Hán–Việt của Ngô Tất Tố (Ức Trai di tập).",
+          "url": "https://baotanglichsu.vn/"
+        }
+      ]
+    },
+    {
+      "id": "quang-trung-1789",
+      "name": "Chiến dịch Ngọc Hồi – Đống Đa của Quang Trung (1788–1789)",
+      "eraId": "tay-son",
+      "yearLabel": "12/1788 – 01/1789",
+      "leader": "Hoàng đế Quang Trung (Nguyễn Huệ)",
+      "opponent": "29 vạn quân nhà Thanh (Tôn Sĩ Nghị, Hứa Thế Hanh, Sầm Nghi Đống)",
+      "summary": "Cuộc hành quân tốc độ cao từ Phú Xuân ra Thăng Long giữa mùa đông, vừa đi vừa tuyển quân, tổ chức năm đạo tiến công bất ngờ trong dịp Tết Kỷ Dậu và đánh tan 29 vạn quân Thanh trong 5 ngày.",
+      "color": "#B23A2E",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Phú Xuân – Núi Bân (Huế)",
+          "dateLabel": "22/12/1788 (25/11 âm lịch năm Mậu Thân)",
+          "coords": [107.578, 16.469],
+          "action": "Lên ngôi Hoàng đế Quang Trung, xuất quân Bắc tiến",
+          "detail": "Nghe tin quân Thanh chiếm Thăng Long, Nguyễn Huệ lập đàn tế trời đất tại núi Bân, lên ngôi Hoàng đế lấy niên hiệu Quang Trung, đọc lời hiệu dụ tướng sĩ rồi lập tức tiến quân ra Bắc.",
+          "source": "Hoàng Lê Nhất Thống Chí (Hồi thứ 14); Viện Sử học Việt Nam"
+        },
+        {
+          "order": 2,
+          "name": "Thành Nghệ An (Vinh, Nghệ An)",
+          "dateLabel": "26/12/1788 – 05/01/1789 (29/11 – 10 tháng Chạp âm lịch)",
+          "coords": [105.681, 18.679],
+          "action": "Tuyển quân, duyệt 10 vạn binh và hỏi kế Nguyễn Thiếp",
+          "detail": "Quang Trung dừng chân tại Nghệ An hơn 10 ngày tuyển thêm hàng vạn binh sĩ, tổ chức duyệt binh lớn với lời thề giữ nước và trao đổi kế sách cùng La Sơn Phu Tử Nguyễn Thiếp.",
+          "source": "Hoàng Lê Nhất Thống Chí (Hồi thứ 14); Cổng TTĐT tỉnh Nghệ An"
+        },
+        {
+          "order": 3,
+          "name": "Phòng tuyến Tam Điệp (Ninh Bình)",
+          "dateLabel": "15/01/1789 (20 tháng Chạp năm Mậu Thân)",
+          "coords": [105.913, 20.156],
+          "action": "Hội quân Ngô Văn Sở, ăn Tết sớm, chia 5 đạo tiến công",
+          "detail": "Hội hợp với cánh quân Ngô Văn Sở và Ngô Thì Nhậm rút từ Thăng Long về, Quang Trung cho toàn quân ăn Tết sớm, tuyên bố hẹn mùng 7 Tết sẽ vào Thăng Long và chia năm đạo quân xuất kích đúng đêm 30 Tết (25/1/1789).",
+          "source": "Hoàng Lê Nhất Thống Chí (Hồi thứ 14); Bảo tàng Lịch sử Quốc gia"
+        },
+        {
+          "order": 4,
+          "name": "Đồn Hà Hồi (Thường Tín, Hà Nội)",
+          "dateLabel": "Đêm 28/01/1789 (đêm mùng 3 Tết Kỷ Dậu)",
+          "coords": [105.862, 20.892],
+          "action": "Bao vây bức hàng đồn tiền tiêu trong đêm",
+          "detail": "Sau khi vượt sông Gián Khẩu hạ các đồn tiền tiêu, đại quân Quang Trung vây kín đồn Hà Hồi đêm mùng 3 Tết và gọi hàng đồng loạt, khiến quân Thanh đầu hàng không kịp giao chiến.",
+          "source": "Hoàng Lê Nhất Thống Chí (Hồi thứ 14); Viện Hàn lâm KHXH Việt Nam"
+        },
+        {
+          "order": 5,
+          "name": "Đồn Ngọc Hồi và Đồn Khương Thượng – Gò Đống Đa",
+          "dateLabel": "Rạng sáng 30/01/1789 (mùng 5 Tết Kỷ Dậu)",
+          "coords": [105.845, 20.935],
+          "action": "Đánh phá hệ thống đồn chủ lực Ngọc Hồi – Đống Đa",
+          "detail": "Rạng sáng mùng 5 Tết, Quang Trung trực tiếp chỉ huy tượng binh và đội quân dùng ván gỗ quấn rơm ướt phá đồn Ngọc Hồi, tiêu diệt Hứa Thế Hanh; cùng lúc cánh quân Đô đốc Long hạ đồn Khương Thượng – Đống Đa khiến Sầm Nghi Đống tự vẫn.",
+          "source": "Hoàng Lê Nhất Thống Chí (Hồi thứ 14); Bảo tàng Lịch sử Quốc gia"
+        },
+        {
+          "order": 6,
+          "name": "Kinh thành Thăng Long",
+          "dateLabel": "Trưa 30/01/1789 (mùng 5 Tết Kỷ Dậu)",
+          "coords": [105.839, 21.035],
+          "action": "Giải phóng Thăng Long sớm hơn dự kiến hai ngày",
+          "detail": "Tổng đốc Tôn Sĩ Nghị bỏ ấn tín vượt cầu phao sông Nhị rút chạy. Trưa mùng 5 Tết Kỷ Dậu, Hoàng đế Quang Trung tiến vào kinh thành Thăng Long, kết thúc thắng lợi cuộc kháng chiến.",
+          "source": "Hoàng Lê Nhất Thống Chí (Hồi thứ 14)"
+        }
+      ],
+      "significance": "Chặn đứng mưu đồ xâm lược của nhà Thanh chỉ trong 5 ngày tác chiến mùa xuân, bảo vệ nền độc lập và mở ra bang giao bình đẳng thời Quang Trung.",
+      "sources": [
+        {
+          "title": "Hoàng Lê Nhất Thống Chí (Hồi thứ 14)",
+          "detail": "Ngô gia văn phái; đối chiếu ngày âm lịch Tết Kỷ Dậu 1789.",
+          "url": "https://baotanglichsu.vn/"
+        },
+        {
+          "title": "Viện Sử học Việt Nam — Nghiên cứu chiến thắng Kỷ Dậu 1789",
+          "detail": "Viện Hàn lâm Khoa học Xã hội Việt Nam.",
+          "url": "https://vass.gov.vn/"
+        }
+      ]
+    },
+    {
+      "id": "dien-bien-phu-1954",
+      "name": "Chiến dịch Điện Biên Phủ (1954)",
+      "eraId": "viet-nam-1945-1975",
+      "yearLabel": "13/03/1954 – 07/05/1954",
+      "leader": "Đại tướng Võ Nguyên Giáp (Tư lệnh kiêm Bí thư Đảng ủy Chiến dịch)",
+      "opponent": "Tập đoàn cứ điểm Điện Biên Phủ của thực dân Pháp (Tướng Henri Navarre, Tướng Christian de Castries)",
+      "summary": "Chiến dịch tiến công kéo dài 56 ngày đêm (3 đợt) tiêu diệt tập đoàn cứ điểm mạnh nhất của Pháp tại Đông Dương theo phương châm \"đánh chắc, tiến chắc\", trực tiếp dẫn đến Hiệp định Genève năm 1954.",
+      "color": "#8C3B2B",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Tuần Giáo (Điện Biên)",
+          "dateLabel": "Đầu năm 1954",
+          "coords": [103.418, 21.588],
+          "action": "Đầu mối tiếp vận hậu cần qua Đường 41 và đèo Pha Đin",
+          "detail": "Hơn 26 vạn dân công hỏa tuyến cùng hàng vạn xe đạp thồ mở rộng tuyến đường 41 từ hậu phương Việt Bắc – Liên khu 3, 4 qua đèo Pha Đin về Tuần Giáo, bảo đảm đạn dược và lương thực cho mặt trận.",
+          "source": "Bảo tàng Lịch sử Quốc gia; Cổng TTĐT Chính phủ Việt Nam"
+        },
+        {
+          "order": 2,
+          "name": "Sở chỉ huy Mường Phăng (Điện Biên)",
+          "dateLabel": "31/01/1954 – 15/05/1954",
+          "coords": [103.133, 21.417],
+          "action": "Điều hành chiến dịch theo phương châm \"đánh chắc, tiến chắc\"",
+          "detail": "Sau quyết định lịch sử ngày 26/1/1954 chuyển phương châm từ \"đánh nhanh, thắng nhanh\" sang \"đánh chắc, tiến chắc\", Bộ Chỉ huy đặt tại rừng Mường Phăng tổ chức đào hàng trăm kilômét giao thông hào bao vây chia cắt từng phân khu.",
+          "source": "Bảo tàng Chiến thắng Lịch sử Điện Biên Phủ; Cổng TTĐT Chính phủ"
+        },
+        {
+          "order": 3,
+          "name": "Cụm cứ điểm Him Lam (Béatrice)",
+          "dateLabel": "13/03/1954 – 14/03/1954",
+          "coords": [103.033, 21.400],
+          "action": "Mở màn Đợt 1, hạ cửa ngõ Đông Bắc tập đoàn cứ điểm",
+          "detail": "Chiều 13/3/1954, pháo binh ta bất ngờ khai hỏa mở màn chiến dịch; Đại đoàn 312 tiêu diệt cụm cứ điểm Him Lam ngay trong đêm, tiếp theo là Độc Lập (15/3) và bức hàng Bản Kéo (17/3), phá vỡ phân khu Bắc.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam"
+        },
+        {
+          "order": 4,
+          "name": "Đồi A1 (Eliane 2)",
+          "dateLabel": "30/03/1954 – sáng 07/05/1954",
+          "coords": [103.022, 21.380],
+          "action": "39 ngày đêm giành giật cứ điểm then chốt phía Đông",
+          "detail": "Trong Đợt 2 và Đợt 3, bộ đội ta cắt đứt sân bay Mường Thanh và chiến đấu quyết liệt suốt 39 ngày đêm tại Đồi A1. Đêm 6/5/1954, khối bộc phá gần 1.000 kg đặt trong đường hầm lòng đồi phát nổ, mở đường làm chủ hoàn toàn Đồi A1 rạng sáng 7/5.",
+          "source": "Bảo tàng Lịch sử Quốc gia; Cổng TTĐT tỉnh Điện Biên"
+        },
+        {
+          "order": 5,
+          "name": "Hầm chỉ huy De Castries (Mường Thanh)",
+          "dateLabel": "17 giờ 30 phút, 07/05/1954",
+          "coords": [103.014, 21.389],
+          "action": "Bắt sống tướng De Castries, chiến dịch toàn thắng",
+          "detail": "Chiều 7/5/1954, các mũi tiến công đồng loạt đánh vào phân khu trung tâm. Lúc 17 giờ 30 phút, tổ xung kích Đại đoàn 312 do đại đội trưởng Tạ Quốc Luật chỉ huy bắt sống tướng Christian de Castries và toàn bộ Bộ Tham mưu, kết thúc 56 ngày đêm chiến dịch.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam; Bảo tàng Lịch sử Quốc gia"
+        }
+      ],
+      "significance": "Giáng đòn quyết định làm phá sản kế hoạch Navarre, chấm dứt 9 năm kháng chiến chống thực dân Pháp và đưa đến Hiệp định Genève (20/7/1954) công nhận độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ Việt Nam.",
+      "sources": [
+        {
+          "title": "Cổng Thông tin điện tử Chính phủ — Hồ sơ Chiến dịch Điện Biên Phủ (1954)",
+          "detail": "Biên niên 56 ngày đêm và ba đợt tiến công (13/3 – 7/5/1954).",
+          "url": "https://chinhphu.vn/"
+        },
+        {
+          "title": "Bảo tàng Lịch sử Quốc gia — Di tích Quốc gia đặc biệt Chiến trường Điện Biên Phủ",
+          "detail": "Tài liệu lưu trữ và bản đồ trận địa tập đoàn cứ điểm Mường Thanh.",
+          "url": "https://baotanglichsu.vn/"
+        }
+      ]
+    },
+    {
+      "id": "mua-xuan-1975",
+      "name": "Tổng tiến công và Nổi dậy Mùa Xuân 1975",
+      "eraId": "viet-nam-1945-1975",
+      "yearLabel": "04/03/1975 – 30/04/1975",
+      "leader": "Bộ Chính trị, Quân ủy Trung ương và Bộ Chỉ huy Chiến dịch (Đại tướng Võ Nguyên Giáp, Đại tướng Văn Tiến Dũng)",
+      "opponent": "Chính quyền và Quân lực Việt Nam Cộng hòa",
+      "summary": "Cuộc tổng tiến công chiến lược kéo dài 55 ngày đêm gồm ba chiến dịch liên tiếp (Tây Nguyên, Huế – Đà Nẵng và Chiến dịch Hồ Chí Minh), giải phóng hoàn toàn miền Nam, thống nhất đất nước ngày 30/4/1975.",
+      "color": "#9E2A2B",
+      "stops": [
+        {
+          "order": 1,
+          "name": "Buôn Ma Thuột (Đắk Lắk)",
+          "dateLabel": "10/03/1975 – 11/03/1975",
+          "coords": [108.038, 12.667],
+          "action": "Trận mở màn Chiến dịch Tây Nguyên",
+          "detail": "Sau đòn nghi binh ở Bắc Tây Nguyên, quân Giải phóng tiến công bất ngờ và làm chủ thị xã Buôn Ma Thuột trong 33 giờ, khiến hệ thống phòng thủ Tây Nguyên tan vỡ.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam; Bảo tàng Lịch sử Quốc gia"
+        },
+        {
+          "order": 2,
+          "name": "Thành phố Huế (Thừa Thiên Huế)",
+          "dateLabel": "26/03/1975",
+          "coords": [107.578, 16.469],
+          "action": "Giải phóng Huế trong Chiến dịch Huế – Đà Nẵng",
+          "detail": "Các mũi hợp vây cắt đứt tuyến rút quân của Quân khu 1, giải phóng toàn bộ thành phố Huế và tỉnh Thừa Thiên vào ngày 26/3/1975.",
+          "source": "Bảo tàng Lịch sử Quốc gia; Viện Sử học Việt Nam"
+        },
+        {
+          "order": 3,
+          "name": "Thành phố Đà Nẵng",
+          "dateLabel": "29/03/1975",
+          "coords": [108.220, 16.054],
+          "action": "Giải phóng căn cứ liên hợp quân sự lớn thứ hai miền Nam",
+          "detail": "Sau hơn 30 giờ tổng công kích từ nhiều hướng, quân Giải phóng làm chủ thành phố cảng Đà Nẵng ngày 29/3/1975, giải phóng khu vực duyên hải Bắc Trung Bộ – Trung Trung Bộ.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam"
+        },
+        {
+          "order": 4,
+          "name": "Phòng tuyến Xuân Lộc (Đồng Nai)",
+          "dateLabel": "09/04/1975 – 21/04/1975",
+          "coords": [107.243, 10.927],
+          "action": "Phá vỡ tuyến phòng thủ phía Đông Sài Gòn",
+          "detail": "Sau 12 ngày đêm chiến đấu quyết liệt, quân Giải phóng phá tan tuyến phòng thủ Xuân Lộc, mở hành lang phía Đông cho năm cánh quân chủ lực tiến vào Chiến dịch Hồ Chí Minh.",
+          "source": "Bảo tàng Lịch sử Quốc gia; Viện Sử học Việt Nam"
+        },
+        {
+          "order": 5,
+          "name": "Dinh Độc Lập (Sài Gòn – TP. Hồ Chí Minh)",
+          "dateLabel": "11 giờ 30 phút, 30/04/1975",
+          "coords": [106.695, 10.777],
+          "action": "Chiến dịch Hồ Chí Minh toàn thắng, thống nhất đất nước",
+          "detail": "Năm cánh quân đồng loạt đánh chiếm các mục tiêu trọng yếu tại Sài Gòn. Lúc 11 giờ 30 phút ngày 30/4/1975, quân Giải phóng tiến vào Dinh Độc Lập, Tổng thống Dương Văn Minh tuyên bố đầu hàng không điều kiện. Trong tháng 4/1975 (14–29/4), Hải quân nhân dân Việt Nam tiếp quản các đảo thuộc quần đảo Trường Sa.",
+          "source": "Cổng Thông tin điện tử Chính phủ Việt Nam; Bộ Ngoại giao Việt Nam"
+        }
+      ],
+      "significance": "Kết thúc 30 năm chiến tranh giải phóng dân tộc (1945–1975), xóa bỏ giới tuyến quân sự tạm thời Vĩ tuyến 17 và thống nhất trọn vẹn lãnh thổ nước CHXHCN Việt Nam.",
+      "sources": [
+        {
+          "title": "Cổng Thông tin điện tử Chính phủ — Tổng tiến công và Nổi dậy Mùa Xuân 1975",
+          "detail": "Hồ sơ tư liệu chính thức về ba chiến dịch Tây Nguyên, Huế – Đà Nẵng và Chiến dịch Hồ Chí Minh.",
+          "url": "https://chinhphu.vn/"
+        },
+        {
+          "title": "Bảo tàng Lịch sử Quốc gia — Tư liệu Mùa Xuân 1975",
+          "detail": "Biên niên sự kiện và hiện vật lịch sử tháng 3–4/1975.",
+          "url": "https://baotanglichsu.vn/"
+        }
+      ]
+    }
+  ]
+}

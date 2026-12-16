@@ -1,0 +1,54 @@
+name: "Góp ý bản đồ & kỹ thuật"
+description: "Báo lỗi hiển thị, tọa độ, hiệu năng thu phóng hoặc vấn đề chủ quyền trên bản đồ SVG"
+title: "[Bản đồ / Kỹ thuật] "
+labels:
+  - "ban-do-ky-thuat"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mọi phản ánh liên quan đến **chủ quyền lãnh thổ Việt Nam** (đất liền, Quần đảo Hoàng Sa, Quần đảo Trường Sa, Biển Đông) được ưu tiên xử lý cao nhất (P0).
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Phân loại vấn đề"
+      options:
+        - "Chủ quyền lãnh thổ / Địa danh biển đảo (Ưu tiên cao)"
+        - "Tọa độ địa danh / Ranh giới lịch sử trên bản đồ"
+        - "Hiệu năng thu phóng (zoom/pan) hoặc lỗi hiển thị"
+        - "Giao diện, tìm kiếm hoặc truy cập trên thiết bị di động"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: "Trình duyệt & Thiết bị (nếu báo lỗi giao diện/hiệu năng)"
+      placeholder: "Ví dụ: Chrome 131 trên Windows 11 (1440×900) hoặc Safari iOS"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Mô tả chi tiết vấn đề & Cách tái hiện"
+      description: "Nêu rõ bước thao tác, khu vực bản đồ hoặc lỗi gặp phải (có thể dán thêm ảnh chụp màn hình)."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: "Nguồn đối chiếu địa lý hoặc đề xuất khắc phục (nếu có)"
+      placeholder: "Ví dụ: Tọa độ chuẩn WGS84 theo Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: "Tuân thủ kiến trúc bản đồ cục bộ"
+      options:
+        - label: "Tôi hiểu dự án dùng 100% bản đồ SVG cục bộ (không sử dụng dịch vụ bản đồ nền bên thứ ba và tuân thủ chính sách Zero Nine-Dash Line)."
+          required: true
