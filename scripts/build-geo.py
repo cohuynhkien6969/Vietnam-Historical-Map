@@ -7,8 +7,8 @@ Nguồn hình học:
   ne_10m_rivers_lake_centerlines.geojson): chỉ lọc thuần hình học đường bờ biển,
   biên giới đất liền Việt Nam và vùng đất liền lân cận trung tính.
 - Loại bỏ tuyệt đối mọi đảo thuộc Quần đảo Hoàng Sa / Trường Sa bị gắn nhầm
-  trong dữ liệu quốc tế; hiệu đính đầy đủ tọa độ Quần đảo Hoàng Sa (Việt Nam),
-  Quần đảo Trường Sa (Việt Nam), các đảo ven bờ và 11 tuyến sông lịch sử.
+  trong dữ liệu quốc tế; bổ sung tọa độ Quần đảo Hoàng Sa (Việt Nam),
+  Quần đảo Trường Sa (Việt Nam), các đảo ven bờ và 13 tuyến sông lịch sử.
 - 100% cục bộ, ZERO Nine-Dash Line, ZERO tile server bên thứ ba.
 """
 
@@ -604,7 +604,7 @@ def build_rivers(rivers_gj: dict[str, Any], mainland: MultiPolygon) -> list[dict
 
 def build_historical_territories(mainland: MultiPolygon) -> dict[str, Any]:
     """
-    Cắt chính xác 14 vùng phạm vi hành chính lịch sử dựa trực tiếp trên polygon
+    Ước lệ 14 vùng phạm vi hành chính lịch sử dựa trực tiếp trên polygon
     đất liền chuẩn Việt Nam (khớp 100% danh sách geoFeatureId của @research).
     """
     # Các đường phân chia tự nhiên theo địa danh / vĩ độ lịch sử
@@ -987,22 +987,9 @@ def main() -> None:
             "version": "1.1.0",
             "generatedAt": date.today().isoformat(),
             "projection": "WGS84",
-            "source": (
-                "Natural Earth 10m public domain (đã lọc thuần đường bờ biển, biên giới đất liền Việt Nam "
-                "và vùng đất liền lân cận trung tính; loại bỏ hoàn toàn các đảo bị gán sai chủ quyền) "
-                "+ hiệu đính tọa độ Quần đảo Hoàng Sa, Quần đảo Trường Sa, các đảo ven bờ và 13 tuyến sông "
-                "lịch sử theo dữ liệu địa lý chuẩn Việt Nam."
-            ),
-            "sovereigntyCommitment": (
-                "Dữ liệu địa lý 100% cục bộ, tuyệt đối không chứa đường lưỡi bò (Nine-Dash Line), "
-                "không phụ thuộc tile server bên thứ ba; thể hiện đầy đủ đất liền hình chữ S, "
-                "Quần đảo Hoàng Sa (Việt Nam), Quần đảo Trường Sa (Việt Nam) và Biển Đông."
-            ),
-            "historicalTerritoriesNote": (
-                "Các đa giác trong historicalTerritories minh họa phạm vi hành chính lịch sử mang tính "
-                "ước lệ qua từng triều đại, được cắt khớp theo bờ biển và biên giới chuẩn; luôn tách bạch "
-                "với đường biên giới quốc gia và chủ quyền hiện đại của nước CHXHCN Việt Nam."
-            ),
+            "source": "Dữ liệu nền Natural Earth 1:10m thuộc phạm vi công cộng. Các phần bổ sung của dự án cần rà soát riêng về nguồn và quyền phân phối.",
+            "sovereigntyCommitment": "Mục tiêu thể hiện đầy đủ Việt Nam, quần đảo Hoàng Sa, quần đảo Trường Sa và Biển Đông. Bản nghiên cứu đang chờ đối chiếu biên giới và biển đảo với nguồn chuẩn.",
+            "historicalTerritoriesNote": "Các vùng lịch sử được ước lệ bằng cách cắt lớp đất liền hiện đại, chỉ dùng nghiên cứu.",
             "zeroNineDashLine": True,
             "thirdPartyTiles": False,
         },

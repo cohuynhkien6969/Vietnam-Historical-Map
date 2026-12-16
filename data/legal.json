@@ -3,64 +3,44 @@
   "tagline": "Bản đồ tương tác lịch sử Việt Nam mã nguồn mở, phi lợi nhuận, dành cho cộng đồng",
   "isFreeCommunity": true,
   "repositoryUrl": "https://github.com/cohuynhkien6969/Vietnam-Historical-Map",
-  "licenseSummary": "Dự án phi lợi nhuận, miễn phí hoàn toàn. Mã nguồn phát hành theo giấy phép MIT; dữ liệu sử liệu và tài liệu biên soạn phát hành theo CC BY-SA 4.0.",
-  "shortBanner": "Dự án mã nguồn mở phi lợi nhuận · Tôn trọng và thể hiện đầy đủ chủ quyền Việt Nam đối với Quần đảo Hoàng Sa, Trường Sa",
-  "sovereigntyStatement": "Bản đồ thể hiện đầy đủ lãnh thổ đất liền hình chữ S, Quần đảo Hoàng Sa (Đặc khu Hoàng Sa, TP. Đà Nẵng; trước 01/7/2025 là huyện Hoàng Sa), Quần đảo Trường Sa (Đặc khu Trường Sa, tỉnh Khánh Hòa; trước 01/7/2025 là huyện Trường Sa) và danh xưng Biển Đông theo chuẩn mực địa lý Việt Nam. Toàn bộ hình học bản đồ được dựng cục bộ bằng SVG từ dữ liệu đã kiểm duyệt, không sử dụng dịch vụ bản đồ nền bên thứ ba và kiên quyết loại trừ mọi yếu tố liên quan đến 'Đường lưỡi bò' phi pháp.",
-  "issueLabels": {
-    "historical-correction": [
-      "dinh-chinh-su-lieu",
-      "can-kiem-chung"
-    ],
-    "place-addition": [
-      "bo-sung-tu-lieu",
-      "dia-danh",
-      "can-kiem-chung"
-    ],
-    "campaign-proposal": [
-      "bo-sung-tu-lieu",
-      "chien-dich",
-      "can-kiem-chung"
-    ],
-    "map-sovereignty": [
-      "ban-do-ky-thuat",
-      "chu-quyen"
-    ]
-  },
+  "licenseSummary": "Mã nguồn MIT · Nội dung gốc CC BY-SA 4.0 · Bản đồ nền & 34 tỉnh/TP từ Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (CC BY 4.0).",
+  "shortBanner": "Nguồn nền & 34 tỉnh: Cục Đo đạc, Bản đồ & TTĐL VN (CC BY 4.0) · 63 tỉnh cũ chờ cấp dữ liệu VNSDI",
+  "sovereigntyStatement": "Dự án khẳng định chủ quyền Việt Nam đối với Quần đảo Hoàng Sa (Đặc khu Hoàng Sa, TP. Đà Nẵng) và Quần đảo Trường Sa (Đặc khu Trường Sa, tỉnh Khánh Hòa), thể hiện đầy đủ đất liền Việt Nam và Biển Đông từ bản đồ tỷ lệ 1:9.000.000 (CC BY 4.0) của Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam.",
   "fullDisclaimerSections": [
     {
       "id": "sovereignty-commitment",
-      "heading": "1. Chủ quyền Lãnh thổ & Chính sách Zero Nine-Dash Line",
-      "body": "Đại Việt Sử Đồ tuân thủ Luật Đo đạc và Bản đồ năm 2018, Luật Biển Việt Nam năm 2012 và các quy định hiện hành về thể hiện lãnh thổ quốc gia. Bản đồ luôn hiển thị rõ ràng phần đất liền Việt Nam, Quần đảo Hoàng Sa (TP. Đà Nẵng), Quần đảo Trường Sa (tỉnh Khánh Hòa) cùng danh xưng Biển Đông. Ứng dụng dựng bản đồ trực tiếp bằng đồ họa vector cục bộ, không kết nối máy chủ bản đồ nền bên thứ ba và không chứa bất kỳ đường nét hay chú thích nào liên quan đến 'Đường lưỡi bò' phi pháp."
+      "heading": "1. Phạm vi sử dụng & Phiên bản phục vụ thẩm định VNSDI",
+      "body": "Đây là dự án giáo dục lịch sử Việt Nam phi lợi nhuận, công khai trực tuyến phục vụ tra cứu học tập và làm hồ sơ giới thiệu sản phẩm đăng ký sử dụng dữ liệu trên Cổng VNSDI. Không sử dụng thay thế bản đồ hành chính pháp lý chính thức hoặc phục vụ dẫn đường."
     },
     {
       "id": "historical-vs-modern",
-      "heading": "2. Phân biệt Phạm vi Lịch sử, Địa giới 63 ↔ 34 & Biên giới Quốc gia Hiện đại",
-      "body": "Đường biên giới đất liền hiện đại của nước CHXHCN Việt Nam cùng hai quần đảo Hoàng Sa và Trường Sa luôn được giữ làm lớp tham chiếu chuẩn. Các lớp màu theo 13 giai đoạn lịch sử chỉ minh họa khái quát phạm vi hành chính và tiến trình mở cõi qua từng thời kỳ dựa trên chính sử, nhằm phục vụ tra cứu và giảng dạy. Những giai đoạn cổ sử còn nhiều giả thuyết niên đại (như thời Văn Lang) hay giới tuyến quân sự tạm thời tại Vĩ tuyến 17 (1954–1975 theo Hiệp định Genève) đều được ghi chú rành mạch. Đối với lớp đối chiếu 63 ↔ 34 đơn vị hành chính cấp tỉnh, dữ liệu căn cứ theo Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội khóa XV (vận hành từ 01/7/2025); ranh giới cấp tỉnh trên bản đồ phục vụ mục đích tra cứu lịch sử – giáo dục trực quan và không thay thế bản đồ hành chính pháp lý chính thức của cơ quan Nhà nước."
+      "heading": "2. Nguồn bản đồ CC BY 4.0, 34 tỉnh mới & danh sách 63 tỉnh cũ",
+      "body": "Lớp đất liền quốc gia, vùng lân cận nền và ranh giới 34 đơn vị hành chính cấp tỉnh từ 01/7/2025 được trích xuất, chuyển đổi từ hệ tọa độ trang PDF VN-2000 sang WGS84 dựa trên tác phẩm 'Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000' (Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam, giấy phép CC BY 4.0). Các vùng màu 13 thời kỳ lịch sử và giới tuyến quân sự tạm thời 1954 mang tính ước lệ học thuật. Lớp 63 tỉnh trước sắp xếp giữ ở dạng tra cứu danh sách theo Nghị quyết 202/2025/QH15 trong khi chờ VNSDI cấp quyền dữ liệu đa giác."
     },
     {
       "id": "sources-and-academic",
-      "heading": "3. Nguồn Sử liệu & Bản quyền Trích dẫn Văn học",
-      "body": "Các mốc sự kiện, địa danh cổ – kim và chiến dịch trong dự án được đối chiếu từ chính sử (Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục, Đại Nam Thực Lục, Phủ Biên Tạp Lục...), công trình của Viện Sử học, cơ quan Nhà nước và hồ sơ di sản UNESCO. Các trích đoạn văn học cổ thuộc phạm vi công cộng hoặc trích dẫn phục vụ nghiên cứu, giáo dục phi thương mại theo Luật Sở hữu trí tuệ Việt Nam, luôn ghi rõ tác giả và bản dịch nguồn. Mọi đóng góp đính chính kèm nguồn đối chiếu đều được tiếp nhận công khai."
+      "heading": "3. Sử liệu và tác phẩm",
+      "body": "Mục đọc thêm chỉ nêu thông tin thư mục. Quyền đối với nguyên tác, bản dịch, bản chú giải và ấn bản cần được xác định riêng. Ghi nguồn hoặc sử dụng cho giáo dục không tự cấp quyền sao chép và chia sẻ lại."
     },
     {
       "id": "free-community-license",
-      "heading": "4. Tính chất Phi lợi nhuận & Giấy phép Dữ liệu Mở",
-      "body": "Dự án hoạt động hoàn toàn miễn phí, không quảng cáo, không thu phí truy cập và không thu thập thông tin cá nhân của người dùng. Mã nguồn được công bố theo giấy phép MIT; bộ dữ liệu lịch sử và tài liệu hướng dẫn được chia sẻ theo giấy phép Creative Commons Ghi công – Chia sẻ tương tự 4.0 Quốc tế (CC BY-SA 4.0), thuận tiện cho việc học tập, giảng dạy và phát triển tiếp trong cộng đồng."
+      "heading": "4. Giấy phép và mục tiêu",
+      "body": "Dự án mã nguồn mở, miễn phí và phi lợi nhuận. MIT áp dụng cho mã do dự án có quyền cấp phép. CC BY-SA 4.0 áp dụng cho phần nội dung gốc do dự án có quyền cấp phép, cho phép cả sử dụng thương mại theo điều kiện giấy phép. Tư liệu bên thứ ba và dữ liệu thuộc phạm vi công cộng được loại trừ."
     },
     {
       "id": "offline-privacy",
-      "heading": "5. Xử lý Cục bộ & Minh bạch Dữ liệu",
-      "body": "Toàn bộ dữ liệu địa lý và lịch sử được lưu dưới dạng tệp JSON công khai trong kho dự án và xử lý trực tiếp trên trình duyệt của người đọc. Biểu mẫu góp ý tạo sẵn nội dung định dạng Markdown/JSON hoặc mở trang tạo Issue công khai trên GitHub kèm nội dung do chính bạn xem trước, không gửi dữ liệu ngầm."
+      "heading": "5. Dữ liệu khi truy cập và góp ý",
+      "body": "Ứng dụng đọc dữ liệu từ các tệp đi kèm. Trang có thể tải phông từ Google Fonts. Khi dùng GitHub Pages, GitHub ghi nhận địa chỉ IP phục vụ bảo mật. Nút mở GitHub chuyển nội dung góp ý và biệt danh trong đường dẫn đến GitHub trước khi đăng. Issue đã đăng là công khai. Tránh thông tin cá nhân, tài liệu mật và bản sao chưa được phép."
     }
   ],
   "contributionGuide": {
-    "intro": "Mọi người đều có thể chung tay hoàn thiện Đại Việt Sử Đồ bằng cách đính chính sử liệu, bổ sung địa danh cổ – kim, đề xuất chiến dịch hoặc phản ánh vấn đề bản đồ. Để bảo đảm độ tin cậy học thuật, mỗi góp ý cần kèm nguồn trích dẫn kiểm chứng được.",
+    "intro": "Hãy mô tả bằng lời của Bạn và dẫn đến tài liệu gốc. Chỉ gửi nội dung Bạn có quyền công khai.",
     "rules": [
       "Ghi rõ nguồn trích dẫn có thể kiểm chứng (chính sử, sách chuyên khảo, văn bản cơ quan Nhà nước, bảo tàng hoặc hồ sơ UNESCO).",
       "Tuân thủ đầy đủ quy định về chủ quyền lãnh thổ Việt Nam đối với đất liền, Hoàng Sa, Trường Sa và Biển Đông; không gửi dữ liệu có yếu tố 'Đường lưỡi bò'.",
       "Khi đề xuất địa danh hoặc điểm dừng chiến dịch, vui lòng kèm tên hiện đại, tỉnh/thành phố và tọa độ chuẩn [kinh độ, vĩ độ] nếu có.",
       "Trình bày khách quan bằng tiếng Việt chuẩn mực; phân biệt rõ giữa chính sử, khảo cổ học và truyền thuyết dân gian.",
-      "Đóng góp được chấp nhận sẽ phát hành miễn phí cho cộng đồng theo giấy phép CC BY-SA 4.0."
+      "Với tài liệu bên thứ ba, ghi rõ tác giả, ấn bản, giấy phép và bằng chứng cho phép chia sẻ lại. Nếu chưa rõ quyền, chỉ dẫn nguồn. Dự án sẽ xác minh quyền trước khi đưa vào bản phát hành."
     ],
     "categories": [
       {
@@ -100,13 +80,11 @@
         ]
       }
     ],
-    "feedbackNotice": "Bạn có thể mở thẳng trang tạo GitHub Issue điền sẵn nội dung (khi truy cập bản xuất bản trên GitHub Pages), sao chép bản Markdown/JSON để gửi thủ công, hoặc tải tệp .json theo hướng dẫn trong CONTRIBUTING.md."
+    "feedbackNotice": "Mở GitHub sẽ chuyển nội dung và biệt danh trong URL. Issue công khai khi Bạn đăng. Không gửi dữ liệu cá nhân hay bản sao chưa rõ quyền."
   },
   "communityPrinciples": [
-    "Hoạt động phi lợi nhuận, mã nguồn mở, miễn phí hoàn toàn cho giáo dục và cộng đồng.",
-    "Thể hiện đầy đủ, chuẩn xác chủ quyền Việt Nam đối với Quần đảo Hoàng Sa và Quần đảo Trường Sa.",
-    "Mọi dữ liệu lịch sử đều gắn nguồn trích dẫn kiểm chứng, không suy diễn hay thêm nội dung vô căn cứ.",
-    "Trao đổi học thuật lịch sự, khách quan, tôn trọng chứng cứ sử liệu.",
-    "Dữ liệu bản đồ lưu trữ cục bộ, minh bạch, không phụ thuộc máy chủ bản đồ bên thứ ba."
+    "Mã nguồn mở, phi lợi nhuận, phục vụ giáo dục lịch sử Việt Nam.",
+    "Kiểm tra độ chính xác, quyền sử dụng và quyền phân phối lại trước khi phát hành.",
+    "Ưu tiên tiếp nhận đính chính về chủ quyền, bản quyền và sử liệu."
   ]
 }

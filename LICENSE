@@ -1,14 +1,20 @@
-# Giấy phép Dự án — Đại Việt Sử Đồ (Bản đồ Lịch sử Việt Nam)
+# Đại Việt Sử Đồ — Phạm vi cấp phép
 
-Dự án cộng đồng **Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam** là dự án **100% miễn phí, phi lợi nhuận và mã nguồn mở**, áp dụng mô hình giấy phép kép rõ ràng giữa **Mã nguồn** và **Nội dung tư liệu lịch sử**:
+Dự án mã nguồn mở, phi lợi nhuận, phục vụ giáo dục lịch sử Việt Nam.
+Mục tiêu phi lợi nhuận của nhóm không hạn chế các quyền mà MIT hoặc
+CC BY-SA 4.0 trao cho người sử dụng, bao gồm cả sử dụng thương mại.
 
-1. **Mã nguồn** (`index.html`, `css/`, `js/`, `scripts/`): Phát hành theo **MIT License** (chi tiết bên dưới).
-2. **Dữ liệu sử liệu, địa danh, chiến dịch và tài liệu biên soạn** (`data/`, `docs/`, `README.md`, `CONTRIBUTING.md`): Phát hành theo **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**.
-3. **Các trích dẫn văn học, thư tịch cổ & dữ liệu địa lý nền**:
-   - Các tác phẩm văn học – lịch sử cổ điển đã thuộc **Phạm vi Công cộng (Public Domain)** hoặc trích dẫn học thuật có ghi nguồn rõ ràng.
-   - Dữ liệu đường bờ biển và ranh giới tự nhiên nền dựa trên dữ liệu phạm vi công cộng (Natural Earth Public Domain) đã được lọc sạch và hiệu đính tọa độ biển đảo theo chuẩn địa lý Việt Nam.
+- MIT áp dụng cho mã nguồn do dự án có quyền cấp phép trong index.html,
+  css/, js/ và scripts/.
+- CC BY-SA 4.0 áp dụng cho phần diễn giải, biên soạn và tài liệu gốc
+  mà các tác giả có quyền và đã đồng ý chia sẻ theo giấy phép này.
+- Tên thư mục hoặc việc đưa một liên kết vào dự án không xác lập quyền.
+  Tác phẩm của bên thứ ba, bản dịch, hình học bản đồ, phông chữ và các
+  nguồn được dẫn không được cấp phép lại theo hai mục trên. Dự án không
+  đặt thêm hạn chế đối với dữ kiện hay tư liệu thuộc phạm vi công cộng.
 
----
+Xem docs/LEGAL_AND_SOVEREIGNTY.md để biết tình trạng từng nhóm dữ liệu
+và các điều kiện phải kiểm tra trước khi phát hành bản đồ.
 
 ## Phần 1: MIT License (Áp dụng cho Mã nguồn)
 
@@ -35,15 +41,15 @@ SOFTWARE.
 ---
 
 ## Phần 2: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
-*(Áp dụng cho nội dung biên soạn trong `data/` và `docs/`)*
 
-Bạn được tự do:
-- **Chia sẻ (Share)** — sao chép và phân phối lại tư liệu ở bất kỳ định dạng hay phương tiện nào vì mục đích học tập, giảng dạy và cộng đồng.
-- **Chỉnh sửa (Adapt)** — biên tập, bổ sung và xây dựng tiếp trên nền tư liệu này.
+Khi chia sẻ nội dung thuộc phạm vi này, ghi công các tác giả và dự án
+Đại Việt Sử Đồ, giữ thông báo liên quan, dẫn nguồn, liên kết giấy phép
+và ghi rõ thay đổi. Khi chia sẻ bản chuyển thể, áp dụng cùng giấy phép
+hoặc giấy phép tương thích theo điều khoản CC BY-SA 4.0. Không đặt
+thêm ràng buộc làm hạn chế quyền do giấy phép trao.
 
-Với các điều kiện sau:
-- **Ghi công (Attribution)** — Bạn phải ghi rõ nguồn gốc từ dự án *Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam*, giữ nguyên nguồn sử liệu tham khảo, dẫn liên kết tới giấy phép và nêu rõ nếu có chỉnh sửa.
-- **Chia sẻ tương tự (ShareAlike)** — Nếu bạn biên tập, bổ sung hoặc tạo sản phẩm phái sinh từ bộ dữ liệu này, bạn phải phân phối phần đóng góp đó theo cùng giấy phép **CC BY-SA 4.0**.
-- **Không áp đặt hạn chế bổ sung** — Không áp dụng các điều khoản pháp lý hay biện pháp công nghệ nhằm cản trở người khác thực hiện các quyền mà giấy phép này cho phép.
+Điều khoản đầy đủ áp dụng cho nội dung trên
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
-Toàn văn pháp lý giấy phép CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Nguồn dự án
+https://github.com/cohuynhkien6969/Vietnam-Historical-Map

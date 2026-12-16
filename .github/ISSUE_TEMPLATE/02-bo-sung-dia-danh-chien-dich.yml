@@ -48,7 +48,7 @@ body:
   - type: textarea
     id: source
     attributes:
-      label: "Nguồn trích dẫn kiểm chứng (Bắt buộc)"
+      label: "Nguồn, ấn bản và căn cứ cho phép sử dụng (bắt buộc)"
       description: "Nêu rõ chính sử, sách chuyên khảo, hồ sơ di tích, bảo tàng hoặc nguồn cơ quan Nhà nước để kiểm chứng."
     validations:
       required: true
@@ -58,5 +58,5 @@ body:
     attributes:
       label: "Cam kết cộng đồng"
       options:
-        - label: "Tôi xác nhận tư liệu có nguồn gốc kiểm chứng, tuân thủ quy chuẩn chủ quyền Việt Nam (docs/LEGAL_AND_SOVEREIGNTY.md) và đồng ý phát hành theo CC BY-SA 4.0."
+        - label: "Tôi có quyền đăng phần góp ý gốc và đồng ý chia sẻ phần tự biên soạn theo CC BY-SA 4.0. Tôi tuân thủ quy định chủ quyền và chỉ dẫn nguồn đối với tài liệu chưa rõ quyền."
           required: true

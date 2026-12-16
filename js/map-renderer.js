@@ -123,7 +123,7 @@ export class AtlasMapRenderer {
 
     // Trạng thái camera (translate tx, ty và scale k)
     this.camera = { x: 0, y: 0, k: 1 };
-    this.minScale = 0.65;
+    this.minScale = 0.25;
     this.maxScale = 9.0;
     this.animFrame = null;
 
@@ -1239,19 +1239,20 @@ export class AtlasMapRenderer {
 
   _getUsableViewport() {
     const rect = this.viewport.getBoundingClientRect();
+    const isNarrow = rect.width <= 600;
     const isMobile = rect.width <= 860;
-    const padLeft = isMobile ? 20 : 120;
-    const padRight = isMobile ? 20 : this.panelOffsetRight + 24;
-    const padTop = isMobile ? 120 : 88;
-    const padBottom = isMobile ? 120 : 126;
+    const padLeft = isNarrow ? 50 : isMobile ? 64 : 120;
+    const padRight = isMobile ? 16 : this.panelOffsetRight + 24;
+    const padTop = isNarrow ? 204 : isMobile ? 162 : 88;
+    const padBottom = isMobile ? 132 : 126;
 
     return {
       width: rect.width,
       height: rect.height,
-      usableW: Math.max(220, rect.width - padLeft - padRight),
-      usableH: Math.max(220, rect.height - padTop - padBottom),
-      centerX: padLeft + Math.max(220, rect.width - padLeft - padRight) / 2,
-      centerY: padTop + Math.max(220, rect.height - padTop - padBottom) / 2
+      usableW: Math.max(180, rect.width - padLeft - padRight),
+      usableH: Math.max(180, rect.height - padTop - padBottom),
+      centerX: padLeft + Math.max(180, rect.width - padLeft - padRight) / 2,
+      centerY: padTop + Math.max(180, rect.height - padTop - padBottom) / 2
     };
   }
 

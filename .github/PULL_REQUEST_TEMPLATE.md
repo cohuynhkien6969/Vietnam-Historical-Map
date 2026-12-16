@@ -16,4 +16,6 @@
 
 ### 3. Kiểm thử & Giấy phép
 - [ ] Đã chạy thử cục bộ trên trình duyệt, không phát sinh lỗi Console hoặc HTTP 404.
-- [ ] Đồng ý phát hành phần mã nguồn đóng góp theo **MIT License** và phần dữ liệu/tài liệu theo **CC BY-SA 4.0**.
+- [ ] Tôi có quyền công khai phần đóng góp gốc và đồng ý cấp phép mã theo MIT, nội dung do tôi tự biên soạn theo CC BY-SA 4.0.
+- [ ] Tôi liệt kê riêng từng tài liệu bên thứ ba, chủ thể quyền, ấn bản, liên kết giấy phép, quyền chỉnh sửa và phân phối lại, cùng nghĩa vụ ghi công. Nếu chưa xác minh được, tôi chỉ dẫn nguồn.
+- [ ] Không kèm dữ liệu GADM hoặc trích văn chưa rõ quyền. Thay đổi bản đồ có căn cứ đối chiếu nguồn chuẩn. Kiểm tra kỹ thuật không thay thế duyệt quyền.

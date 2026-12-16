@@ -1,26 +1,19 @@
 #!/usr/bin/env python3
 """
-Build script for data/provinces-geo.json — Đại Việt Sử Đồ (Bản đồ Lịch sử Việt Nam).
-
-Tạo dữ liệu hình học 100% cục bộ cho:
-- pre63: 63 tỉnh, thành phố trực thuộc Trung ương trước 01/07/2025.
-- post34: 34 đơn vị hành chính cấp tỉnh sau sắp xếp theo Nghị quyết số 202/2025/QH15
-  (11 đơn vị giữ nguyên + 23 đơn vị hợp nhất bằng thuật toán shapely.ops.unary_union).
-
-Nguồn hình học:
-- GADM 4.1 ADM1 Việt Nam (chuẩn tọa độ WGS84, phi thương mại phục vụ giáo dục & nghiên cứu).
-- Kiểm định chủ quyền 100%, ZERO Nine-Dash Line, ZERO tile server bên thứ ba.
-- Quần đảo Hoàng Sa (TP. Đà Nẵng) và Quần đảo Trường Sa (tỉnh Khánh Hòa) hiển thị trang trọng
-  từ lớp #layer-islands trong data/vietnam-geo.json.
+Mã nghiên cứu cũ cho lớp địa giới 63 ↔ 34. Đã bỏ trình tải và xuất dữ liệu.
+Chưa có bằng chứng cấp quyền phân phối lại GADM hoặc xác minh biên giới.
 """
 
 from __future__ import annotations
 
-import argparse
+if __name__ == "__main__":
+    raise SystemExit(
+        "Đã dừng tạo địa giới từ GADM. Chưa xác minh được quyền phân phối lại. "
+        "Xem docs/LEGAL_AND_SOVEREIGNTY.md."
+    )
+
 import json
 import math
-import tempfile
-import urllib.request
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -31,10 +24,7 @@ from shapely.ops import unary_union
 from shapely.validation import make_valid
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-OUTPUT_PATH = ROOT_DIR / "data" / "provinces-geo.json"
 PROVINCES_META_PATH = ROOT_DIR / "data" / "provinces.json"
-
-GADM_VNM_ADM1_URL = "https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_VNM_1.json"
 
 # Vùng bảo vệ chủ quyền Hoàng Sa & Trường Sa (lớp địa giới đất liền + đảo ven bờ không tạo trùng lặp)
 HOANG_SA_GUARD_BOX = box(111.0, 15.5, 113.1, 17.5)
@@ -157,16 +147,6 @@ POST34_SPECS: list[tuple[str, str, list[str]]] = [
     ("ca-mau", "Tỉnh Cà Mau", ["bac-lieu", "ca-mau"]),
     ("an-giang", "Tỉnh An Giang", ["kien-giang", "an-giang"]),
 ]
-
-
-def download_if_needed(url: str, dest: Path) -> Path:
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    if not dest.exists():
-        print(f"Downloading {url} -> {dest}")
-        req = urllib.request.Request(url, headers={"User-Agent": "DaiVietSuDo-ProvincesBuilder/1.0"})
-        with urllib.request.urlopen(req, timeout=60) as resp, open(dest, "wb") as f:
-            f.write(resp.read())
-    return dest
 
 
 def round_coords(obj: Any, decimals: int = 3) -> Any:
@@ -501,45 +481,3 @@ def write_preview_svg(data: dict[str, Any], out_svg: Path) -> None:
     out_svg.parent.mkdir(parents=True, exist_ok=True)
     out_svg.write_text("\n".join(lines), encoding="utf-8")
     print(f"[OK] Đã xuất bản xem trước kiểm chứng 34/63 tỉnh: {out_svg}")
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Build data/provinces-geo.json (63 -> 34 provinces)")
-    parser.add_argument(
-        "--cache-dir",
-        type=Path,
-        default=Path(tempfile.gettempdir()) / "daivietsudo_provinces_cache",
-        help="Thư mục tạm lưu dữ liệu GADM thô",
-    )
-    parser.add_argument(
-        "--simplify",
-        type=float,
-        default=0.006,
-        help="Độ giản lược Douglas-Peucker (độ WGS84, mặc định 0.006)",
-    )
-    parser.add_argument(
-        "--preview-svg",
-        type=Path,
-        default=None,
-        help="Xuất bản xem trước SVG để kiểm tra hình học trực quan",
-    )
-    args = parser.parse_args()
-
-    gadm_path = download_if_needed(GADM_VNM_ADM1_URL, args.cache_dir / "gadm41_VNM_1.json")
-    with open(gadm_path, encoding="utf-8") as f:
-        gadm_gj = json.load(f)
-
-    dataset = build_datasets(gadm_gj, simplify_tol=args.simplify)
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    serialized = json.dumps(dataset, ensure_ascii=False, separators=(",", ":"))
-    OUTPUT_PATH.write_text(serialized, encoding="utf-8")
-
-    validate_provinces_geo(dataset, len(serialized.encode("utf-8")))
-    print(f"[DONE] Đã tạo {OUTPUT_PATH} ({len(serialized.encode('utf-8')) / 1024:.1f} KB)")
-
-    if args.preview_svg:
-        write_preview_svg(dataset, args.preview_svg)
-
-
-if __name__ == "__main__":
-    main()

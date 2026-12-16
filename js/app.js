@@ -58,12 +58,12 @@ class DaiVietSuDoApp {
       selectedCampaignId: null,
       campaignStopIndex: 0,
       adminLayerMode: 'off', // 'off' | 'pre63' | 'post34'
-      showProvincesOldGhost: true,
+      provincesOverlayEnabled: false,
       selectedProvince: null, // { id, mode } | null
       provinceFilter: 'all', // 'all' | 'merged' | 'unchanged'
       isTimelinePlaying: false,
       isCampaignPlaying: false,
-      panelCollapsed: false,
+      panelCollapsed: window.innerWidth <= 860,
       activeRegion: 'overview'
     };
 
@@ -109,14 +109,14 @@ class DaiVietSuDoApp {
     this._bindKeyboardShortcuts();
 
     try {
-      const [geo, erasDoc, placesDoc, campaignsDoc, legalDoc, provincesDoc, provincesGeoDoc] = await Promise.all([
+      const [geo, erasDoc, placesDoc, campaignsDoc, legalDoc, provincesDoc, provinces34GeoDoc] = await Promise.all([
         fetchJsonSafe('data/vietnam-geo.json'),
         fetchJsonSafe('data/eras.json'),
         fetchJsonSafe('data/places.json'),
         fetchJsonSafe('data/campaigns.json'),
         fetchJsonSafe('data/legal.json'),
-        fetchJsonSafe('data/provinces.json').catch(() => null),
-        fetchJsonSafe('data/provinces-geo.json').catch(() => null)
+        fetchJsonSafe('data/provinces.json'),
+        fetchJsonSafe('data/provinces-34-mae.json').catch(() => null)
       ]);
 
       this.data.geo = geo;
@@ -125,13 +125,11 @@ class DaiVietSuDoApp {
       this.data.campaigns = Array.isArray(campaignsDoc.campaigns) ? campaignsDoc.campaigns : [];
       this.data.legal = legalDoc;
       this.data.provinces = provincesDoc;
-      this.data.provincesGeo = provincesGeoDoc;
+      this.data.provincesGeo = provinces34GeoDoc;
 
       this.legalCtrl.setLegalData(legalDoc);
       this.renderer.setGeoData(geo);
-      if (provincesGeoDoc && provincesDoc) {
-        this.renderer.setProvincesData(provincesGeoDoc, provincesDoc);
-      }
+      this.renderer.setProvincesData(provinces34GeoDoc, provincesDoc);
       this._buildTimeline();
 
       // Khôi phục trạng thái từ Deep Link (?era=, ?place=, ?campaign=, ?province=)
@@ -167,16 +165,15 @@ class DaiVietSuDoApp {
     }
 
     if (provinceId && this.data.provinces) {
-      const postMatch = (this.data.provinces.postMerger34 || []).find((p) => p.id === provinceId);
-      const preMatch = !postMatch
-        ? (this.data.provinces.preMerger63 || []).find((p) => p.id === provinceId)
-        : null;
+      const preMatch = this.data.provinces.preMerger63.some((p) => p.id === provinceId);
+      const postMatch = !(preMatch && eraId === 'vn-1975-2025') &&
+        this.data.provinces.postMerger34.some((p) => p.id === provinceId);
       if (postMatch || preMatch) {
         const targetEraId = postMatch ? 'vn-2025-nay' : 'vn-1975-2025';
         const targetEraIdx = this.data.eras.findIndex((e) => e.id === targetEraId);
         if (targetEraIdx >= 0) this.state.eraIndex = targetEraIdx;
         this.setEraIndex(this.state.eraIndex, false);
-        this.selectProvince(provinceId, postMatch ? 'post34' : 'pre63', true, false);
+        this.selectProvince(provinceId, postMatch ? 'post34' : 'pre63', true);
         return;
       }
     }
@@ -196,6 +193,9 @@ class DaiVietSuDoApp {
     // Mặc định hiển thị giai đoạn đầu tiên (hoặc giai đoạn theo ?era=)
     this.setEraIndex(this.state.eraIndex, false);
     this.renderCurrentMode();
+    if (this.state.panelCollapsed) {
+      this.setPanelCollapsed(true);
+    }
   }
 
   _syncUrl() {
@@ -275,12 +275,7 @@ class DaiVietSuDoApp {
       onZoomPlace: (place) => {
         if (place?.coords) this.renderer.flyToPoint(place.coords, 3.0, true);
       },
-      onAdminModeChange: (mode) => this.setAdminLayerMode(mode, true),
-      onToggleOldProvinceGhost: (checked) => {
-        this.state.showProvincesOldGhost = Boolean(checked);
-        this._syncProvincesUI();
-        this._renderProvincesLayer();
-      },
+      onAdminModeChange: (mode) => this.setAdminLayerMode(mode),
       onProvinceFilterChange: (filterId) => {
         this.state.provinceFilter = filterId;
         this.renderCurrentMode();
@@ -288,12 +283,12 @@ class DaiVietSuDoApp {
       onSelectProvince: (id, mode) => this.selectProvince(id, mode, true),
       onBackFromProvince: () => {
         this.state.selectedProvince = null;
-        this._renderProvincesLayer();
+        this._syncProvincesOverlay();
         this.renderCurrentMode();
         this._syncUrl();
       },
-      onZoomProvince: (id, mode) => this._zoomToProvince(id, mode, true),
-      onJumpToPost34: (postId) => this.jumpToMergedProvince(postId, true)
+      onZoomProvince: (provId, mode) => this._zoomToProvince(provId, mode),
+      onJumpToPost34: (postId) => this.jumpToMergedProvince(postId)
     };
 
     if (this.state.mode === 'eras') {
@@ -304,7 +299,6 @@ class DaiVietSuDoApp {
         const adminCtx = this.data.provinces && this.state.adminLayerMode !== 'off'
           ? {
               mode: this.state.adminLayerMode,
-              showOldGhost: this.state.showProvincesOldGhost,
               filter: this.state.provinceFilter,
               provincesData: this.data.provinces
             }
@@ -337,7 +331,7 @@ class DaiVietSuDoApp {
   }
 
   /* ========================================================================
-     TIMELINE 12 GIAI ĐOẠN LỊCH SỬ
+     TIMELINE 13 GIAI ĐOẠN LỊCH SỬ
      ======================================================================== */
 
   _timelineShortLabel(era) {
@@ -347,7 +341,7 @@ class DaiVietSuDoApp {
       'ngo-dinh-tien-le': 'Ngô – Đinh – Lê',
       'trinh-nguyen': 'Trịnh – Nguyễn',
       'vn-1975-2025': '1975 – 6/2025',
-      'vn-2025-nay': '7/2025 – Nay'
+      'vn-2025-nay': 'Tháng 7/2025'
     };
     return map[era.id] || era.shortName || era.name;
   }
@@ -466,19 +460,13 @@ class DaiVietSuDoApp {
     this.renderer.renderPlaces(this.data.places, this.state.selectedPlaceId);
     renderLegend(era, this.renderer.layerVisibility.ghost);
 
-    // Tự động đồng bộ lớp địa giới 63 ↔ 34 theo giai đoạn lịch sử
+    // Tự động đồng bộ lớp địa giới 34 tỉnh (CC BY 4.0) tại mốc vn-2025-nay
     this.state.selectedProvince = null;
-    if (era.adminLayerMode === 'pre63') {
-      this.state.adminLayerMode = 'pre63';
-      this.state.showProvincesOldGhost = false;
-    } else if (era.adminLayerMode === 'post34') {
-      this.state.adminLayerMode = 'post34';
-      this.state.showProvincesOldGhost = true;
-    } else {
-      this.state.adminLayerMode = 'off';
-    }
-    this._syncProvincesUI();
-    this._renderProvincesLayer();
+    this.state.adminLayerMode = era.adminLayerMode || 'off';
+    this.state.provincesOverlayEnabled = this.state.adminLayerMode === 'post34';
+    const provToggle = document.getElementById('toggle-provinces');
+    if (provToggle) provToggle.checked = this.state.provincesOverlayEnabled;
+    this._syncProvincesOverlay();
 
     this._renderTimelineProgress();
 
@@ -656,61 +644,39 @@ class DaiVietSuDoApp {
      ĐỊA GIỚI HÀNH CHÍNH 63 ↔ 34 TỈNH/THÀNH (NGHỊ QUYẾT 202/2025/QH15)
      ======================================================================== */
 
-  _syncProvincesUI() {
-    const toggleProv = document.getElementById('toggle-provinces');
-    const toggleGhost = document.getElementById('toggle-provinces-ghost');
-    if (toggleProv) toggleProv.checked = this.state.adminLayerMode !== 'off';
-    if (toggleGhost) toggleGhost.checked = this.state.showProvincesOldGhost;
+  _syncProvincesOverlay() {
+    if (!this.data.provincesGeo) {
+      this.renderer.renderProvinces({ mode: 'off' });
+      return;
+    }
+    if (this.state.provincesOverlayEnabled) {
+      this.renderer.renderProvinces({
+        mode: 'post34',
+        showOldGhost: false,
+        selectedId: this.state.selectedProvince?.mode === 'post34' ? this.state.selectedProvince.id : null
+      });
+    } else {
+      this.renderer.renderProvinces({ mode: 'off' });
+    }
   }
 
-  _renderProvincesLayer() {
-    if (!this.data.provincesGeo) return;
-    this.renderer.renderProvinces({
-      mode: this.state.adminLayerMode,
-      showOldGhost: this.state.showProvincesOldGhost,
-      selectedId: this.state.selectedProvince?.id || null
-    });
-  }
-
-  setAdminLayerMode(mode, syncEraIfModern = false) {
-    if (!this.data.provincesGeo) return;
-    this.state.adminLayerMode = mode;
-    this.state.selectedProvince = null;
-    if (mode === 'post34') {
-      this.state.showProvincesOldGhost = true;
-    }
-
-    if (syncEraIfModern && (mode === 'pre63' || mode === 'post34')) {
-      const targetEraId = mode === 'post34' ? 'vn-2025-nay' : 'vn-1975-2025';
-      const idx = this.data.eras.findIndex((e) => e.id === targetEraId);
-      if (idx >= 0 && idx !== this.state.eraIndex) {
-        this.stopTimelinePlay();
-        this.setEraIndex(idx, true, true);
-        return;
-      }
-    }
-
-    this._syncProvincesUI();
-    this._renderProvincesLayer();
-    if (this.state.mode === 'eras') {
-      this.renderCurrentMode();
-    }
-    this._syncUrl();
-  }
-
-  _zoomToProvince(provId, provMode, animate = true) {
-    if (!this.data.provincesGeo) return;
-    const list = provMode === 'post34'
-      ? (this.data.provincesGeo.post34 || [])
-      : (this.data.provincesGeo.pre63 || []);
-    const feat = list.find((f) => f.id === provId);
+  _zoomToProvince(provId, provMode) {
+    if (provMode !== 'post34' || !this.data.provincesGeo?.post34) return;
+    const feat = this.data.provincesGeo.post34.find((p) => p.id === provId);
     if (feat) {
       this._clearRegionHighlight();
-      this.renderer.fitProvinceGeometry(feat, animate);
+      this.renderer.fitProvinceGeometry(feat, true);
     }
   }
 
-  selectProvince(provId, provMode, zoomTo = true, animate = true) {
+  setAdminLayerMode(mode) {
+    const idx = this.data.eras.findIndex((era) => era.adminLayerMode === mode);
+    if (idx < 0) return;
+    this.stopTimelinePlay();
+    this.setEraIndex(idx, true);
+  }
+
+  selectProvince(provId, provMode, zoomTo = false) {
     if (!this.data.provinces) return;
     this.stopTimelinePlay();
     this.stopCampaignPlay();
@@ -720,6 +686,11 @@ class DaiVietSuDoApp {
     this.state.adminLayerMode = provMode === 'pre63' ? 'pre63' : 'post34';
     this.state.selectedProvince = { id: provId, mode: this.state.adminLayerMode };
 
+    this.state.provincesOverlayEnabled = this.state.adminLayerMode === 'post34';
+    const provToggle = document.getElementById('toggle-provinces');
+    if (provToggle) provToggle.checked = this.state.provincesOverlayEnabled;
+    this._syncProvincesOverlay();
+
     document.querySelectorAll('.mode-tab').forEach((tab) => {
       const active = tab.getAttribute('data-mode') === 'eras';
       tab.classList.toggle('is-active', active);
@@ -727,22 +698,21 @@ class DaiVietSuDoApp {
     });
 
     this.setPanelCollapsed(false);
-    this._syncProvincesUI();
-    this._renderProvincesLayer();
-    if (zoomTo) this._zoomToProvince(provId, this.state.adminLayerMode, animate);
+    if (zoomTo && this.state.adminLayerMode === 'post34') {
+      this._zoomToProvince(provId, 'post34');
+    }
 
     this.renderCurrentMode();
     this._syncUrl();
   }
 
-  jumpToMergedProvince(postId, zoomTo = true) {
+  jumpToMergedProvince(postId) {
     const idx2025 = this.data.eras.findIndex((e) => e.id === 'vn-2025-nay');
     if (idx2025 >= 0 && this.state.eraIndex !== idx2025) {
       this.stopTimelinePlay();
       this.setEraIndex(idx2025, false, true);
     }
-    this.state.showProvincesOldGhost = true;
-    this.selectProvince(postId, 'post34', zoomTo, true);
+    this.selectProvince(postId, 'post34', true);
   }
 
   /* ========================================================================
@@ -875,22 +845,8 @@ class DaiVietSuDoApp {
     });
 
     document.getElementById('toggle-provinces')?.addEventListener('change', (e) => {
-      if (!this.data.provincesGeo) return;
-      if (e.target.checked) {
-        const currentEra = this.data.eras[this.state.eraIndex];
-        const nextMode = currentEra?.adminLayerMode === 'pre63' ? 'pre63' : 'post34';
-        this.setAdminLayerMode(nextMode, false);
-      } else {
-        this.setAdminLayerMode('off', false);
-      }
-    });
-
-    document.getElementById('toggle-provinces-ghost')?.addEventListener('change', (e) => {
-      this.state.showProvincesOldGhost = e.target.checked;
-      this._renderProvincesLayer();
-      if (this.state.mode === 'eras' && !this.state.selectedProvince) {
-        this.renderCurrentMode();
-      }
+      this.state.provincesOverlayEnabled = Boolean(e.target.checked);
+      this._syncProvincesOverlay();
     });
 
     // Điều khiển thanh thời gian
@@ -1040,7 +996,7 @@ class DaiVietSuDoApp {
           } else if (type === 'campaign') {
             this.selectCampaign(id, true);
           } else if (type === 'pre-province' || type === 'post-province') {
-            this.jumpToMergedProvince(id, true);
+            this.jumpToMergedProvince(id);
           } else if (type === 'era') {
             const idx = this.data.eras.findIndex((e) => e.id === id);
             if (idx >= 0) {

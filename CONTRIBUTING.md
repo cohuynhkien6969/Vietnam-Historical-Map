@@ -18,7 +18,10 @@
    - Tọa độ theo hệ WGS84, đúng thứ tự `[lng, lat]` (kinh độ trước, vĩ độ sau).
    - Phạm vi lịch sử các triều đại luôn tách bạch minh bạch với đường biên giới quốc gia hiện đại.
 4. **Giấy phép đóng góp**:
-   - Mã nguồn đóng góp được phát hành theo giấy phép **MIT**; dữ liệu sử liệu và tài liệu được phát hành theo **CC BY-SA 4.0** (chi tiết trong `LICENSE`).
+   - Chỉ gửi nội dung Bạn có quyền công khai. Mã gốc đóng góp theo MIT. Phần biên soạn gốc đủ quyền theo CC BY-SA 4.0. Cả hai cho phép tái sử dụng thương mại theo điều kiện tương ứng.
+   - Với dữ liệu bên thứ ba, nêu chủ thể quyền, URL gốc, ấn bản, ngày tra cứu, giấy phép và phạm vi được phép sửa đổi, phân phối lại. Gửi liên kết thay cho bản sao khi chưa đủ căn cứ.
+   - Không gửi tệp GADM, bản chuyển đổi, bản chụp hoặc trích văn chưa rõ quyền. Việc ghi nguồn và mục đích giáo dục chưa đủ để xác lập quyền phân phối. Không đính kèm thông tin cá nhân hay giấy tờ riêng tư trong Issue.
+   - Góp ý là đề nghị xem xét. Người duyệt phải xác minh và lưu căn cứ cấp phép trước khi tích hợp. Xem [quy trình pháp lý](docs/LEGAL_AND_SOVEREIGNTY.md).
 
 ---
 
@@ -37,8 +40,8 @@
    - Giai đoạn lịch sử: `data/eras.json`
    - Địa danh cổ – kim & văn học: `data/places.json`
    - Chiến dịch & tuyến hành quân: `data/campaigns.json`
-   - Địa giới hành chính cấp tỉnh 63 ↔ 34 (Nghị quyết 202/2025/QH15): `data/provinces.json` và `scripts/build-provinces-geo.py` → `data/provinces-geo.json`
-   - Hình học bản đồ cục bộ: `scripts/build-geo.py` → chạy lại để xuất `data/vietnam-geo.json`
+   - Danh sách 63 ↔ 34 theo Nghị quyết 202/2025/QH15 trong `data/provinces.json`. Không gửi tệp hình học tỉnh.
+   - Hình học bản đồ cục bộ cần được duyệt nguồn, quyền và căn cứ biên giới trước khi đưa vào kho.
    - Giao diện & bản đồ SVG: `index.html`, `css/style.css`, `js/*.js`
 3. Tự kiểm tra trước khi mở Pull Request:
    - Tệp JSON hợp lệ UTF-8, không thiếu trường `sources`, không có `TODO`/`placeholder`.
@@ -51,8 +54,8 @@
 ## 3. Quy trình Xét duyệt
 
 1. **Kiểm tra pháp lý và chủ quyền**: Đối chiếu với `docs/LEGAL_AND_SOVEREIGNTY.md` và `CODE_OF_CONDUCT.md`.
-2. **Đối chiếu sử liệu**: Xác minh mốc thời gian, tên gọi, trích dẫn nguyên văn và tài liệu dẫn nguồn.
+2. **Đối chiếu sử liệu**: Xác minh mốc thời gian, tên gọi, thông tin thư mục và tài liệu dẫn nguồn.
 3. **Kiểm tra kỹ thuật**: Xác nhận dữ liệu hợp lệ và hiển thị rõ ràng trên bản đồ SVG cục bộ.
-4. **Gộp đóng góp**: Khi đạt đủ tiêu chuẩn, đóng góp được gộp vào nhánh `main` và tự động cập nhật lên trang web qua GitHub Actions.
+4. **Gộp đóng góp**: Chỉ gộp khi hồ sơ quyền đầy đủ. Workflow mới chỉ kiểm tra dữ liệu. Công bố website là quyết định riêng.
 
 Phản ánh liên quan đến **chủ quyền lãnh thổ Việt Nam** luôn được ưu tiên xử lý trước tiên.

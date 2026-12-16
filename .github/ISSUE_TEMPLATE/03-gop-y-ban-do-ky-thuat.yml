@@ -49,6 +49,7 @@ body:
     id: policy
     attributes:
       label: "Tuân thủ kiến trúc bản đồ cục bộ"
+      description: "Chỉ gửi nội dung được phép công khai. Với bản đồ bên thứ ba, chỉ dẫn nguồn khi chưa rõ quyền."
       options:
         - label: "Tôi hiểu dự án dùng 100% bản đồ SVG cục bộ (không sử dụng dịch vụ bản đồ nền bên thứ ba và tuân thủ chính sách Zero Nine-Dash Line)."
           required: true

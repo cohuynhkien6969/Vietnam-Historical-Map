@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.1.0",
-    "lastVerified": "2026-12-16",
+    "reviewStatus": "Đang đối chiếu nguồn và quyền sử dụng từng mục",
     "note": "Phạm vi lãnh thổ các thời kỳ cổ – trung đại mang tính minh họa khái quát theo sử liệu hành chính cổ, tách bạch với lớp tham chiếu đường biên giới quốc gia và chủ quyền biển đảo hiện đại của nước CHXHCN Việt Nam (gồm đất liền, Quần đảo Hoàng Sa và Quần đảo Trường Sa)."
   },
   "eras": [
@@ -700,18 +700,18 @@
         },
         {
           "title": "Bộ Ngoại giao nước CHXHCN Việt Nam — Chủ quyền biển đảo và Đối ngoại",
-          "detail": "Lập trường pháp lý nhất quán của Việt Nam đối với Hoàng Sa, Trường Sa và Biển Đông theo UNCLOS 1982.",
+          "detail": "Tư liệu về chủ quyền Việt Nam đối với Hoàng Sa, Trường Sa và quy định về các vùng biển theo UNCLOS 1982.",
           "url": "https://mofa.gov.vn/"
         }
       ]
     },
     {
       "id": "vn-2025-nay",
-      "name": "Sắp xếp 34 đơn vị hành chính cấp tỉnh (Từ 7/2025)",
-      "shortName": "7/2025 – Nay",
-      "periodLabel": "Từ 7/2025",
+      "name": "Sắp xếp 34 đơn vị hành chính cấp tỉnh (01/7/2025)",
+      "shortName": "Tháng 7/2025",
+      "periodLabel": "Ngày 01/7/2025",
       "startYear": 2025,
-      "endYear": 2026,
+      "endYear": 2025,
       "capital": "Thủ đô Hà Nội",
       "adminLayerMode": "post34",
       "polities": [
@@ -725,7 +725,7 @@
         }
       ],
       "ghostFromGeoId": null,
-      "namTienNote": "Đường nét đứt trên bản đồ thể hiện ranh giới 63 tỉnh, thành phố trước ngày 01/7/2025 để đối chiếu trực quan với 34 đơn vị hành chính cấp tỉnh mới. Từ ngày 01/7/2025, hai quần đảo chủ quyền của Việt Nam trên Biển Đông được tổ chức thành Đặc khu Hoàng Sa (trực thuộc Thành phố Đà Nẵng) và Đặc khu Trường Sa (trực thuộc tỉnh Khánh Hòa).",
+      "namTienNote": "Danh sách phản ánh đợt sắp xếp năm 2025. Các thay đổi về sau chưa được thể hiện. Từ ngày 01/7/2025, hai quần đảo chủ quyền của Việt Nam trên Biển Đông được tổ chức thành Đặc khu Hoàng Sa (trực thuộc Thành phố Đà Nẵng) và Đặc khu Trường Sa (trực thuộc tỉnh Khánh Hòa).",
       "keyEvents": [
         {
           "year": "12/04/2025",
@@ -750,12 +750,12 @@
         {
           "title": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội khóa XV",
           "detail": "Về việc sắp xếp đơn vị hành chính cấp tỉnh trên toàn quốc (63 → 34 tỉnh, thành phố).",
-          "url": "https://xaydungchinhsach.chinhphu.vn/"
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf"
         },
         {
           "title": "Cổng Thông tin điện tử Chính phủ — Sắp xếp đơn vị hành chính 2025",
           "detail": "Tài liệu chính thức về 34 đơn vị hành chính cấp tỉnh và Đặc khu Hoàng Sa, Đặc khu Trường Sa từ 01/7/2025.",
-          "url": "https://chinhphu.vn/"
+          "url": "https://xaydungchinhsach.chinhphu.vn/danh-sach-3321-don-vi-hanh-chinh-cap-xa-tai-34-tinh-thanh-sau-sap-xep-sap-nhap-119250710102358656.htm"
         }
       ]
     }

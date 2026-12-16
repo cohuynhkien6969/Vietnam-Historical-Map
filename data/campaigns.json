@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0.0",
-    "lastVerified": "2026-12-16",
+    "reviewStatus": "Đang đối chiếu nguồn và quyền sử dụng từng mục",
     "note": "7 chiến dịch giữ nước và thống nhất tiêu biểu theo đúng trình tự lịch sử (938 – 1975). Tọa độ từng chặng theo hệ WGS84 [lng, lat]; các mốc sự kiện trước thế kỷ XX ghi rõ đối chiếu âm lịch và dương lịch."
   },
   "campaigns": [

@@ -2848,7 +2848,19 @@ a:hover {
     top: 8px;
     left: 8px;
     right: 8px;
-    gap: 8px;
+    gap: 6px;
+  }
+  .brand-group {
+    flex-shrink: 0;
+  }
+  .mode-tabs {
+    margin-left: auto;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .mode-tabs::-webkit-scrollbar {
+    display: none;
   }
   .search-box {
     order: 3;
@@ -2859,12 +2871,29 @@ a:hover {
     display: none;
   }
   .map-controls-left {
-    top: 124px;
-    left: 10px;
+    top: 118px;
+    left: 8px;
+    right: 8px;
+    pointer-events: none;
+  }
+  .region-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-width: none;
+    pointer-events: auto;
+  }
+  .region-pills::-webkit-scrollbar {
+    display: none;
+  }
+  .region-pill {
+    white-space: nowrap;
+    flex-shrink: 0;
   }
   .zoom-and-layers {
-    top: 172px;
-    left: 10px;
+    top: 162px;
+    left: 8px;
+    pointer-events: auto;
   }
   .map-legend,
   .map-telemetry {
@@ -2872,8 +2901,9 @@ a:hover {
   }
   .inspector-panel {
     width: calc(100vw - 24px);
-    max-width: 400px;
-    top: 122px;
+    max-width: 390px;
+    top: 162px;
+    bottom: calc(var(--footer-h) + 104px);
   }
   .contribute-grid {
     grid-template-columns: 1fr;
@@ -2881,5 +2911,55 @@ a:hover {
   .footer-sovereignty,
   .footer-sep {
     display: none;
+  }
+}
+
+@media (max-width: 580px) {
+  .top-bar {
+    gap: 6px;
+  }
+  .mode-tabs {
+    order: 2;
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+  .mode-tab {
+    flex: 1 0 auto;
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+  .search-box {
+    order: 3;
+  }
+  .map-controls-left {
+    top: 162px;
+  }
+  .zoom-and-layers {
+    top: 204px;
+  }
+  .inspector-panel {
+    top: 204px;
+  }
+  .timeline-dock {
+    left: 8px;
+    right: 8px;
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .legal-footer {
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 10.5px;
+  }
+  .footer-badge {
+    display: none;
+  }
+  .footer-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .footer-link-btn {
+    font-size: 11px;
+    padding: 3px 8px;
   }
 }

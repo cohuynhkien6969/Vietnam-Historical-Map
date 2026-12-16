@@ -42,7 +42,7 @@ body:
   - type: textarea
     id: source
     attributes:
-      label: "Nguồn trích dẫn kiểm chứng (Bắt buộc)"
+      label: "Nguồn, ấn bản và căn cứ cho phép sử dụng (bắt buộc)"
       description: "Ghi rõ tên sách/chính sử, tác giả, quyển/trang, cơ quan xuất bản hoặc liên kết tài liệu chính thống."
       placeholder: "Ví dụ: Đại Việt Sử Ký Toàn Thư, Bản kỷ, Quyển III (Bản dịch Viện KHXH Việt Nam)..."
     validations:
@@ -53,5 +53,5 @@ body:
     attributes:
       label: "Cam kết cộng đồng"
       options:
-        - label: "Tôi xác nhận nội dung trích dẫn trung thực, tuân thủ chuẩn chủ quyền lãnh thổ Việt Nam (Hoàng Sa, Trường Sa, Biển Đông) và đồng ý chia sẻ theo giấy phép CC BY-SA 4.0."
+        - label: "Tôi có quyền đăng phần góp ý gốc và đồng ý chia sẻ phần tự biên soạn theo CC BY-SA 4.0. Tôi tuân thủ quy định chủ quyền và chỉ dẫn nguồn đối với tài liệu chưa rõ quyền."
           required: true

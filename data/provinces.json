@@ -1,27 +1,28 @@
 {
   "meta": {
-    "version": "1.0.0",
-    "lastVerified": "2026-12-16",
+    "version": "1.1.0",
+    "reviewStatus": "Đã đối chiếu nguồn văn bản và số liệu năm 2025 cho cả 34 đơn vị",
     "resolution": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội khóa XV về việc sắp xếp đơn vị hành chính cấp tỉnh",
-    "effectiveDate": "01/07/2025",
+    "effectiveDate": "12/06/2025",
+    "operationDate": "01/07/2025",
     "preMergerCount": 63,
     "postMergerCount": 34,
-    "note": "Đối chiếu đầy đủ 63 đơn vị hành chính cấp tỉnh trước ngày 01/7/2025 (gồm Thành phố Huế là thành phố trực thuộc Trung ương từ 01/01/2025 theo Nghị quyết 175/2024/QH15) và 34 đơn vị hành chính cấp tỉnh sau sắp xếp (6 thành phố trực thuộc Trung ương và 28 tỉnh; 11 địa phương giữ nguyên, 23 địa phương hợp nhất). Số liệu diện tích, quy mô dân số và trung tâm chính trị – hành chính căn cứ theo Nghị quyết 202/2025/QH15, Nghị quyết 60-NQ/TW và số liệu công bố chính thức trên Cổng Thông tin điện tử Chính phủ.",
+    "note": "Đối chiếu đầy đủ 63 đơn vị hành chính cấp tỉnh trước ngày 01/7/2025 (gồm Thành phố Huế là thành phố trực thuộc Trung ương từ 01/01/2025 theo Nghị quyết 175/2024/QH15) và 34 đơn vị hành chính cấp tỉnh sau sắp xếp (6 thành phố trực thuộc Trung ương và 28 tỉnh; 11 địa phương giữ nguyên, 23 địa phương hợp nhất). Mốc vận hành là ngày 01/7/2025. Số liệu diện tích và quy mô dân số (gồm dân số thường trú và tạm trú quy đổi) tổng hợp theo Nghị quyết 202/2025/QH15 và Hồ sơ Đề án sắp xếp đơn vị hành chính cấp tỉnh năm 2025.",
     "sources": [
       {
         "title": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội khóa XV",
         "detail": "Về việc sắp xếp đơn vị hành chính cấp tỉnh (63 → 34 tỉnh, thành phố), có hiệu lực từ ngày thông qua và vận hành mô hình chính quyền địa phương 2 cấp từ 01/7/2025.",
-        "url": "https://xaydungchinhsach.chinhphu.vn/"
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf"
       },
       {
         "title": "Nghị quyết số 60-NQ/TW ngày 12/4/2025 của Ban Chấp hành Trung ương Đảng khóa XIII",
         "detail": "Danh mục dự kiến tên gọi và nơi đặt trung tâm chính trị – hành chính của 34 đơn vị hành chính cấp tỉnh.",
-        "url": "https://chinhphu.vn/"
+        "url": "https://xaydungchinhsach.chinhphu.vn/du-kien-ten-goi-cac-don-vi-hanh-chinh-cap-tinh-moi-sau-sap-nhap-hop-nhat-119250414065709871.htm"
       },
       {
         "title": "Nghị quyết số 175/2024/QH15 ngày 30/11/2024 của Quốc hội khóa XV",
         "detail": "Thành lập thành phố Huế trực thuộc Trung ương từ ngày 01/01/2025.",
-        "url": "https://chinhphu.vn/"
+        "url": "https://chinhphu.vn/?docid=211916&pageid=27160"
       }
     ]
   },
@@ -40,7 +41,7 @@
       "region": "Đồng bằng sông Hồng",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu diện tích và dân số theo hồ sơ tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "hue",
@@ -56,7 +57,7 @@
       "region": "Bắc Trung Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15 (TP trực thuộc TW từ 01/01/2025 theo NQ 175/2024/QH15)",
-      "source": "Nghị quyết 202/2025/QH15 và Nghị quyết 175/2024/QH15; số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "hai-phong",
@@ -248,7 +249,7 @@
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "lai-chau",
@@ -264,7 +265,7 @@
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "dien-bien",
@@ -280,7 +281,7 @@
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "son-la",
@@ -296,7 +297,7 @@
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "lang-son",
@@ -312,7 +313,7 @@
       "region": "Trung du và miền núi phía Bắc",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "quang-ninh",
@@ -328,7 +329,7 @@
       "region": "Đồng bằng sông Hồng",
       "islandAdminNote": "Quản lý Đặc khu Vân Đồn và Đặc khu Cô Tô từ ngày 01/7/2025.",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "thanh-hoa",
@@ -344,7 +345,7 @@
       "region": "Bắc Trung Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "nghe-an",
@@ -360,7 +361,7 @@
       "region": "Bắc Trung Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "ha-tinh",
@@ -376,7 +377,7 @@
       "region": "Bắc Trung Bộ",
       "islandAdminNote": "",
       "resolutionArticle": "Khoản 24 Điều 1 Nghị quyết 202/2025/QH15",
-      "source": "Nghị quyết 202/2025/QH15 (không thực hiện sắp xếp); số liệu tổng hợp của Chính phủ năm 2025"
+      "source": "Nghị quyết 202/2025/QH15 (Khoản 24 Điều 1 giữ nguyên đơn vị); diện tích tự nhiên và quy mô dân số tổng hợp từ Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025 (Bộ Nội vụ / Cổng TTĐT Chính phủ)."
     },
     {
       "id": "quang-tri",

@@ -116,7 +116,7 @@ export function renderLegend(era, showGhost) {
 
 function renderAdminSwitcherSection(adminCtx) {
   if (!adminCtx || !adminCtx.provincesData) return '';
-  const { mode, showOldGhost, filter, provincesData } = adminCtx;
+  const { mode, filter, provincesData } = adminCtx;
   if (mode !== 'pre63' && mode !== 'post34') return '';
 
   const post34 = provincesData.postMerger34 || [];
@@ -176,20 +176,14 @@ function renderAdminSwitcherSection(adminCtx) {
 
   return `
     <div class="admin-switcher-box">
-      <div class="admin-switcher-title">Đối chiếu Địa giới Cấp tỉnh · Nghị quyết 202/2025/QH15</div>
-      <div class="segmented-control" role="group" aria-label="Chuyển đổi lớp 63 và 34 tỉnh thành">
+      <div class="admin-switcher-title">Tra cứu tỉnh, thành · Nghị quyết 202/2025/QH15</div>
+      <div class="segmented-control" role="group" aria-label="Chuyển đổi danh sách 63 và 34 tỉnh thành">
         <button type="button" class="seg-btn${mode === 'pre63' ? ' is-active' : ''}" data-admin-mode="pre63">Trước sáp nhập (63)</button>
         <button type="button" class="seg-btn${mode === 'post34' ? ' is-active' : ''}" data-admin-mode="post34">Sau sáp nhập (34)</button>
       </div>
-      ${mode === 'post34' ? `
-        <div class="admin-ghost-row">
-          <label class="admin-ghost-check">
-            <input type="checkbox" id="panel-toggle-old-ghost" ${showOldGhost ? 'checked' : ''} />
-            <span>Ranh giới 63 tỉnh cũ so sánh</span>
-          </label>
-          <span class="swatch-dashed" aria-hidden="true"></span>
-        </div>
-      ` : ''}
+      <p class="event-desc">${mode === 'post34'
+        ? 'Hiển thị 34 đơn vị hành chính cấp tỉnh từ 01/7/2025 (nguồn bản đồ: Cục Đo đạc, Bản đồ &amp; TTĐL VN, CC BY 4.0). Bấm trực tiếp trên bản đồ hoặc chọn trong danh sách.'
+        : 'Tra cứu danh sách 63 tỉnh, thành phố trước ngày 01/7/2025. Lớp đa giác 63 tỉnh đang chờ VNSDI cấp quyền dữ liệu vector.'}</p>
       ${listHtml}
     </div>
   `;
@@ -266,9 +260,6 @@ export function renderEraPanel(container, era, handlers, adminCtx = null) {
   container.querySelectorAll('[data-admin-mode]').forEach((btn) => {
     btn.addEventListener('click', () => handlers.onAdminModeChange?.(btn.getAttribute('data-admin-mode')));
   });
-  container.querySelector('#panel-toggle-old-ghost')?.addEventListener('change', (e) => {
-    handlers.onToggleOldProvinceGhost?.(e.target.checked);
-  });
   container.querySelectorAll('[data-prov-filter]').forEach((btn) => {
     btn.addEventListener('click', () => handlers.onProvinceFilterChange?.(btn.getAttribute('data-prov-filter')));
   });
@@ -330,7 +321,7 @@ export function renderProvinceDetailPanel(container, selection, provincesData, h
 
     container.innerHTML = `
       <button type="button" class="back-btn" id="btn-province-back">${ICON_BACK} Quay lại danh sách 34 tỉnh/thành</button>
-      <span class="panel-eyebrow">Địa giới Hành chính từ 01/7/2025</span>
+      <span class="panel-eyebrow">Đơn vị hành chính tại ngày 01/7/2025</span>
       <h1 class="panel-title">${escapeHtml(postItem.name)}</h1>
 
       <div class="panel-meta-row">
@@ -370,7 +361,6 @@ export function renderProvinceDetailPanel(container, selection, provincesData, h
         <div class="former-chips">
           ${formerNames.map((fn) => `<span class="former-chip">${escapeHtml(fn)}</span>`).join('')}
         </div>
-        ${isMerged ? `<p class="event-desc" style="margin-top:8px">Ranh giới nét đứt màu son trên bản đồ thể hiện đường địa giới các tỉnh, thành phố cũ trước ngày 01/7/2025.</p>` : ''}
       </div>
 
       ${postItem.islandAdminNote ? `
@@ -412,7 +402,6 @@ export function renderProvinceDetailPanel(container, selection, provincesData, h
     </div>
 
     <div class="panel-actions-row">
-      <button type="button" class="btn-chip" id="btn-province-zoom">Phóng tới trên bản đồ</button>
       <button type="button" class="btn-chip" id="btn-share-province">Sao chép liên kết</button>
     </div>
 
@@ -441,7 +430,6 @@ export function renderProvinceDetailPanel(container, selection, provincesData, h
   `;
 
   container.querySelector('#btn-province-back')?.addEventListener('click', () => handlers.onBackFromProvince?.());
-  container.querySelector('#btn-province-zoom')?.addEventListener('click', () => handlers.onZoomProvince?.(preItem.id, 'pre63'));
   container.querySelector('#btn-share-province')?.addEventListener('click', () => handlers.onShare?.());
   container.querySelector('#btn-jump-merged-unit')?.addEventListener('click', () => {
     if (linkedPost) handlers.onJumpToPost34?.(linkedPost.id);
@@ -602,7 +590,7 @@ export function renderPlaceDirectoryPanel(container, places, activeFilter, handl
     <span class="panel-eyebrow">Khảo cứu Địa danh</span>
     <h1 class="panel-title">Danh mục Địa danh (${filtered.length})</h1>
     <p class="event-desc" style="margin-bottom:12px">
-      Chọn một địa danh trên danh sách hoặc trên bản đồ để tra cứu lịch sử đổi tên, biên niên sự kiện và tư liệu văn học.
+      Chọn một địa danh trên danh sách hoặc trên bản đồ để tra cứu lịch sử đổi tên, biên niên sự kiện và danh mục đọc thêm.
     </p>
     <div class="place-filter-bar">${filterHtml}</div>
     <div class="place-directory">${listHtml}</div>
@@ -642,11 +630,7 @@ export function renderPlaceDetailPanel(container, place, handlers) {
   const literatureHtml = (place.literature || []).map((lit) => `
     <article class="poetry-scroll">
       <h3 class="poetry-title">${escapeHtml(lit.title)}</h3>
-      <div class="poetry-meta">
-        ${escapeHtml(lit.author || 'Khuyết danh')}${lit.year ? ` · ${escapeHtml(lit.year)}` : ''}
-      </div>
-      <blockquote class="poetry-excerpt">${escapeHtml(lit.excerpt)}</blockquote>
-      ${lit.note ? `<p class="poetry-note">${escapeHtml(lit.note)}</p>` : ''}
+      <div class="poetry-meta">${escapeHtml(lit.author || 'Khuyết danh')}</div>
       ${lit.source ? `<span class="inline-source">Nguồn: ${escapeHtml(lit.source)}</span>` : ''}
     </article>
   `).join('');
@@ -679,7 +663,7 @@ export function renderPlaceDetailPanel(container, place, handlers) {
 
     ${literatureHtml ? `
       <div class="panel-section">
-        <h2 class="panel-section-title">Thơ văn &amp; Sử liệu nguyên văn</h2>
+        <h2 class="panel-section-title">Tác phẩm và tư liệu tra cứu</h2>
         ${literatureHtml}
       </div>
     ` : ''}

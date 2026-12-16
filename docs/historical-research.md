@@ -1,7 +1,7 @@
 # HỒ SƠ NGHIÊN CỨU SỬ HỌC VÀ KIỂM CHỨNG NGUỒN TƯ LIỆU
 **Dự án:** Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam (Dự án mã nguồn mở, phi lợi nhuận)  
 **Phiên bản dữ liệu:** 2.1.0 (Cập nhật đối chiếu 63 ↔ 34 theo Nghị quyết 202/2025/QH15: 2026-12-16)  
-**Phạm vi kiểm chứng:** `data/eras.json` (13 giai đoạn), `data/campaigns.json` (7 chiến dịch: 938–1975), `data/places.json` (33 địa danh cổ – kim), `data/provinces.json` (63 tỉnh, thành trước 01/7/2025 và 34 tỉnh, thành từ 01/7/2025).
+**Phạm vi nghiên cứu:** `data/eras.json` (13 giai đoạn), `data/campaigns.json` (7 chiến dịch: 938–1975), `data/places.json` (33 địa danh cổ – kim), `data/provinces.json` (63 tỉnh, thành trước 01/7/2025 và 34 tỉnh, thành từ 01/7/2025).
 
 ---
 
@@ -14,7 +14,7 @@
    - **Giai đoạn 1954–1975**: Ghi chính xác **Vĩ tuyến 17 (Sông Bến Hải)** là *giới tuyến quân sự tạm thời* theo Điều 6 Tuyên bố cuối cùng Hội nghị Genève (20/7/1954), không phải biên giới quốc gia hay lãnh thổ.
 3. **Đối chiếu âm lịch – dương lịch và dịch thuật**:
    - Các chiến dịch trước thế kỷ XX ghi rõ cả ngày dương lịch và ngày âm lịch tương ứng (đặc biệt là Bạch Đằng 1288, Chi Lăng – Xương Giang 1427, Rạch Gầm – Xoài Mút 1785, Ngọc Hồi – Đống Đa Tết Kỷ Dậu 1789).
-   - Mọi trích dẫn tác phẩm gốc chữ Hán đều ghi rõ tên dịch giả hoặc ấn bản nguồn (*Viện Khoa học Xã hội Việt Nam*, *Viện Văn học / SGK Ngữ văn*, *Ngô Tất Tố*, *Trần Trọng Kim*, *Đông Châu Nguyễn Hữu Tiến*).
+   - Khi đối chiếu tác phẩm chữ Hán, cần xác định riêng dịch giả và ấn bản. Danh sách sau là chỉ dẫn nghiên cứu, chưa phải hồ sơ cấp phép.
 
 ---
 
@@ -34,13 +34,13 @@
 | 10 | `phap-thuoc` | Thời kỳ Pháp thuộc (1884 – 1945) | `phap_thuoc` | Ba kỳ Bắc – Trung – Nam; Nghị định 21/12/1933 (Trường Sa) và Dụ số 10 / Nghị định 15/6/1938 (Hoàng Sa) | Viện Sử học (T.6–9); Bộ Ngoại giao Việt Nam |
 | 11 | `viet-nam-1945-1975` | 1945 – 1975 (Vĩ tuyến 17 và Thống nhất) | `vn_bac_1954`, `vn_nam_1954` | Giới tuyến quân sự tạm thời Vĩ tuyến 17 – Sông Bến Hải (~17.00°N) đến 30/4/1975 | Cổng TTĐT Chính phủ; Viện Sử học (T.10–14) |
 | 12 | `vn-1975-2025` | CHXHCN Việt Nam (1975 – 6/2025, 63 tỉnh, thành) | `vn_hien_dai` (`pre63`) | Toàn vẹn đất liền cùng Quần đảo Hoàng Sa (TP. Đà Nẵng) và Quần đảo Trường Sa (tỉnh Khánh Hòa); Huế trở thành TP trực thuộc TW từ 01/01/2025 | Cổng TTĐT Chính phủ; Luật Biển Việt Nam 2012; NQ 175/2024/QH15 |
-| 13 | `vn-2025-nay` | Sắp xếp 34 đơn vị hành chính cấp tỉnh (Từ 7/2025) | `vn_hien_dai` (`post34`) | 34 tỉnh, thành phố (6 TP trực thuộc TW + 28 tỉnh; 11 giữ nguyên, 23 hợp nhất) cùng Đặc khu Hoàng Sa (TP. Đà Nẵng) và Đặc khu Trường Sa (tỉnh Khánh Hòa) | Nghị quyết 202/2025/QH15 (12/6/2025); Nghị quyết 60-NQ/TW; Cổng TTĐT Chính phủ |
+| 13 | `vn-2025-nay` | Sắp xếp 34 đơn vị hành chính cấp tỉnh (01/7/2025) | `vn_hien_dai` (`post34`) | 34 tỉnh, thành phố (6 TP trực thuộc TW + 28 tỉnh; 11 giữ nguyên, 23 hợp nhất) cùng Đặc khu Hoàng Sa (TP. Đà Nẵng) và Đặc khu Trường Sa (tỉnh Khánh Hòa) | Nghị quyết 202/2025/QH15 (12/6/2025); Nghị quyết 60-NQ/TW; Cổng TTĐT Chính phủ |
 
 ---
 
 ## 3. Bảng Đối chiếu 7 Chiến dịch Giữ nước và Thống nhất (`data/campaigns.json`)
 
-| STT | `id` | Chiến dịch | Mốc thời gian đã kiểm chứng (âm – dương lịch) | Chặng địa lý chính | Nguồn chính |
+| STT | `id` | Chiến dịch | Mốc thời gian cần đối chiếu (âm – dương lịch) | Chặng địa lý chính | Nguồn chính |
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | 1 | `bach-dang-938` | Chiến thắng Bạch Đằng (938) | 937 – 939 (quyết chiến cuối năm 938) | Ái Châu → Thành Đại La → Cửa sông Bạch Đằng → Cổ Loa | *Đại Việt Sử Ký Toàn Thư* (Ngoại kỷ Q.V) |
 | 2 | `nhu-nguyet-1077` | Kháng chiến chống Tống và Phòng tuyến Như Nguyệt | 1075 – 03/1077 (8/1 và 18/1/1077, phản công tháng 3/1077) | Thăng Long → Lạng Sơn → Phòng tuyến Như Nguyệt → Bờ Bắc (Mai Đình) → Cửa ải Bắc | *Đại Việt Sử Ký Toàn Thư* (Bản kỷ Q.III) |
@@ -55,7 +55,7 @@
 ## 4. Kiểm chứng 33 Địa danh Cổ – Kim và Trích dẫn Văn học / Sử liệu (`data/places.json`)
 
 - **Phân bố địa lý và hệ quy chiếu**: Toàn bộ 33 địa danh phủ đều từ cực Bắc (Ải Nam Quan – Hữu Nghị `21.972°B`, Tân Trào `21.777°B`, Phong Châu – Đền Hùng `21.368°B`) qua Bắc Bộ, Trung Bộ (bổ sung Thành Điện Hải `16.076°B`), Tây Nguyên, Nam Bộ tới cực Nam đất liền (Đất Mũi – Cà Mau `8.625°B`) và biển đảo (**Quần đảo Hoàng Sa**, **Quần đảo Trường Sa**, Côn Đảo, Phú Quốc). Tất cả tuân thủ chuẩn WGS84 `[lng, lat]` trong phạm vi `103.016°Đ – 113.800°Đ`, `8.625°B – 21.972°B`.
-- **Đối chiếu văn bản trích dẫn**:
+- **Danh mục đọc thêm, không kèm bản sao**:
   - *Chiếu dời đô* (Lý Thái Tổ, 1010): bản dịch Hán–Việt Viện Khoa học Xã hội Việt Nam (*Đại Việt Sử Ký Toàn Thư*, Bản kỷ Q.II).
   - *Quốc tộ* (Thiền sư Pháp Thuận): nguyên tác phiên âm Hán–Việt và bản dịch thơ Đoàn Thăng (*Thiền Uyển Tập Anh*).
   - *Nam quốc sơn hà* (1077): phiên âm Hán–Việt theo *Đại Việt Sử Ký Toàn Thư* và bản dịch thơ Trần Trọng Kim (*Việt Nam Sử Lược*).
@@ -65,7 +65,8 @@
   - *Phủ Biên Tạp Lục* (Lê Quý Đôn, 1776): bản dịch Hán–Việt Viện Sử học Việt Nam (Quyển II và IV).
   - *Hiệu dụ tướng sĩ* (Quang Trung, 1788): trích theo Hoa Bằng (*Quang Trung Anh hùng dân tộc*) và Bảo tàng Lịch sử Quốc gia.
   - *Tuyên ngôn Độc lập* (2/9/1945) và lời căn dặn tại Đền Hùng (19/9/1954), Lán Nà Nưa (8/1945): nguyên văn theo *Hồ Chí Minh Toàn tập* và Cổng TTĐT Chính phủ.
-  - Trích đoạn ngắn tác giả cận – hiện đại (*Chạy giặc* – Nguyễn Đình Chiểu; *Đập đá ở Côn Lôn* – Phan Châu Trinh; *Hoan hô chiến sĩ Điện Biên* – Tố Hữu; *Mũi Cà Mau* – Xuân Diệu; *Lời nhắn trên dòng Thạch Hãn* – Lê Bá Dương): trích ngắn phục vụ giáo dục phi thương mại, ghi rõ tác giả, năm sáng tác và ấn bản nguồn theo Điều 25 Luật Sở hữu trí tuệ Việt Nam.
+  - Tác phẩm cận – hiện đại gồm *Chạy giặc*, *Đập đá ở Côn Lôn*, *Hoan hô chiến sĩ Điện Biên*, *Mũi Cà Mau* và *Lời gọi bên sông*. Về tên bài và các phiên bản của Lê Bá Dương, xem [phỏng vấn tác giả](https://www.qdnd.vn/phong-su-dieu-tra/phong-su/ky-uc-quang-tri-lua-va-hoa-tiep-theo-va-het-449643).
+  - Chỉ giữ thông tin thư mục cho 34 mục đọc thêm. Việc trích dẫn hoặc cấp phép lại cần được xét riêng theo [quy định của dự án](LEGAL_AND_SOVEREIGNTY.md).
 
 ---
 
@@ -78,7 +79,7 @@
    - **Châu bản triều Nguyễn** (UNESCO công nhận Di sản Tư liệu Thế giới ngày 30/10/2017) lưu giữ nhiều văn bản hành chính gốc có ngự phê mực son về quản lý Hoàng Sa – Trường Sa.
 3. **Thế kỷ XX – Nay**:
    - Nghị định số 4762-CP ngày 21/12/1933 của Thống đốc Nam Kỳ nhập quần đảo Trường Sa vào tỉnh Bà Rịa; Dụ số 10 ngày 30/3/1938 của vua Bảo Đại và Nghị định ngày 15/6/1938 lập đơn vị hành chính Hoàng Sa thuộc tỉnh Thừa Thiên.
-   - Công ước Liên Hợp Quốc về Luật Biển năm 1982 (UNCLOS 1982, Việt Nam phê chuẩn năm 1994) và **Luật Biển Việt Nam số 18/2012/QH13** khẳng định đầy đủ cơ sở pháp lý về chủ quyền Việt Nam đối với Quần đảo Hoàng Sa (TP. Đà Nẵng) và Quần đảo Trường Sa (tỉnh Khánh Hòa). Từ ngày 01/7/2025, hai huyện đảo chuyển đổi mô hình tổ chức thành **Đặc khu Hoàng Sa** (trực thuộc TP. Đà Nẵng) và **Đặc khu Trường Sa** (trực thuộc tỉnh Khánh Hòa).
+   - Cần phân biệt hồ sơ xác lập, thực thi chủ quyền lãnh thổ với các quy định về vùng biển theo UNCLOS 1982. Xem [phạm vi của Công ước](https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Award.pdf#page=23). Từ ngày 01/7/2025, hai huyện đảo chuyển đổi mô hình tổ chức thành **Đặc khu Hoàng Sa** (trực thuộc TP. Đà Nẵng) và **Đặc khu Trường Sa** (trực thuộc tỉnh Khánh Hòa).
 
 ---
 
@@ -87,8 +88,8 @@
 - **Căn cứ pháp lý**: **Nghị quyết số 202/2025/QH15** ngày 12/6/2025 của Quốc hội khóa XV về việc sắp xếp đơn vị hành chính cấp tỉnh (vận hành từ 01/7/2025), **Nghị quyết số 60-NQ/TW** ngày 12/4/2025 của Ban Chấp hành Trung ương Đảng khóa XIII (xác định nơi đặt trung tâm chính trị – hành chính), và **Nghị quyết số 175/2024/QH15** (Thành phố Huế trực thuộc Trung ương từ 01/01/2025).
 - **Tổng quan cấu trúc**:
   - **Trước 01/7/2025 (`preMerger63`)**: 63 đơn vị (6 TP trực thuộc Trung ương gồm Hà Nội, Huế, Hải Phòng, Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ và 57 tỉnh).
-  - **Từ 01/7/2025 (`postMerger34`)**: 34 đơn vị (6 TP trực thuộc Trung ương và 28 tỉnh), bao gồm **11 địa phương không thực hiện sắp xếp** (Khoản 24 Điều 1: Hà Nội, Huế, Cao Bằng, Điện Biên, Hà Tĩnh, Lai Châu, Lạng Sơn, Nghệ An, Quảng Ninh, Thanh Hóa, Sơn La) và **23 tỉnh, thành phố mới hợp nhất từ 52 tỉnh, thành phố cũ** (Khoản 1 đến Khoản 23 Điều 1).
-- **Kiểm chứng số liệu**: 100% diện tích tự nhiên (`areaKm2`) và quy mô dân số (`population`) của 23 địa phương hợp nhất lấy trực tiếp theo Điều 1 Nghị quyết 202/2025/QH15; 11 địa phương không sắp xếp lấy theo bảng tổng hợp số liệu hành chính công bố năm 2025 của Chính phủ (tổng cộng 34 đơn vị: `331.326,53 km²` và quy mô dân số tính gồm thường trú, tạm trú quy đổi theo hồ sơ sắp xếp ĐVHC năm 2025 là `113.571.926 người`). Lưu ý rõ 7 địa phương mới có trung tâm chính trị – hành chính đặt tại tỉnh lỵ không trùng tên tỉnh mới: Lào Cai (tại Yên Bái cũ), Bắc Ninh (tại Bắc Giang cũ), Quảng Trị (tại Đồng Hới – Quảng Bình cũ), Gia Lai (tại Quy Nhơn – Bình Định cũ), Tây Ninh (tại Tân An – Long An cũ), Đồng Tháp (tại Mỹ Tho – Tiền Giang cũ), An Giang (tại Rạch Giá – Kiên Giang cũ).
+  - **Tại ngày 01/7/2025 (`postMerger34`)**: 34 đơn vị (6 TP trực thuộc Trung ương và 28 tỉnh), bao gồm **11 địa phương không thực hiện sắp xếp** (Khoản 24 Điều 1: Hà Nội, Huế, Cao Bằng, Điện Biên, Hà Tĩnh, Lai Châu, Lạng Sơn, Nghệ An, Quảng Ninh, Thanh Hóa, Sơn La) và **23 tỉnh, thành phố mới hợp nhất từ 52 tỉnh, thành phố cũ** (Khoản 1 đến Khoản 23 Điều 1).
+- **Kiểm chứng số liệu** — Diện tích và dân số 23 đơn vị hợp nhất khớp [Điều 1 Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf). Cần bổ sung nguồn trực tiếp cho 11 đơn vị giữ nguyên. Danh sách chỉ thể hiện đợt năm 2025. Lưu ý rõ 7 địa phương mới có trung tâm chính trị – hành chính đặt tại tỉnh lỵ không trùng tên tỉnh mới: Lào Cai (tại Yên Bái cũ), Bắc Ninh (tại Bắc Giang cũ), Quảng Trị (tại Đồng Hới – Quảng Bình cũ), Gia Lai (tại Quy Nhơn – Bình Định cũ), Tây Ninh (tại Tân An – Long An cũ), Đồng Tháp (tại Mỹ Tho – Tiền Giang cũ), An Giang (tại Rạch Giá – Kiên Giang cũ).
 
 ---
 

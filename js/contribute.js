@@ -31,11 +31,8 @@ export class LegalAndCommunityController {
     this.legal = legal;
     if (!legal) return;
 
-    // Cập nhật footer banner (loại bỏ phần đầu trùng với nhãn badge)
     const footerSov = document.getElementById('footer-sovereignty-note');
-    if (footerSov && legal.shortBanner) {
-      footerSov.textContent = legal.shortBanner.replace(/^Dự án 100% Miễn phí\s*&\s*Cộng đồng\s*[•·-]\s*/i, '');
-    }
+    if (footerSov && legal.shortBanner) footerSov.textContent = legal.shortBanner;
 
     // Render nội dung Modal Miễn trừ trách nhiệm & Chủ quyền
     const body = document.getElementById('disclaimer-body');
@@ -134,8 +131,7 @@ export class LegalAndCommunityController {
       target: this.targetEl.value.trim() || '(Chưa ghi cụ thể)',
       detail: this.detailEl.value.trim(),
       verifiedSource: this.sourceEl.value.trim(),
-      contributor: this.authorEl.value.trim() || 'Độc giả cộng đồng',
-      licenseConsent: 'CC BY-SA 4.0 (Miễn phí cộng đồng)'
+      contributor: this.authorEl.value.trim() || 'Độc giả cộng đồng'
     };
   }
 
@@ -154,7 +150,7 @@ export class LegalAndCommunityController {
       p.verifiedSource || '_(Bắt buộc bổ sung tên sách chính sử, cơ quan uy tín hoặc đường dẫn kiểm chứng)_',
       '',
       '---',
-      '_Đóng góp cho dự án 100% miễn phí **Đại Việt Sử Đồ** (CC BY-SA 4.0 · Tuân thủ chủ quyền Việt Nam)._'
+      '_Góp ý cho Đại Việt Sử Đồ. Cần xác minh nguồn và quyền sử dụng trước khi đưa vào dự án._'
     ].join('\n');
   }
 
@@ -215,11 +211,7 @@ export class LegalAndCommunityController {
 
     if (repoUrl) {
       const title = `[${payload.categoryLabel}] ${payload.target}`;
-      const labelsList = this.legal?.issueLabels?.[payload.categoryId] || [];
       const params = new URLSearchParams({ title, body: markdown });
-      if (Array.isArray(labelsList) && labelsList.length > 0) {
-        params.set('labels', labelsList.join(','));
-      }
       const issueUrl = `${repoUrl}/issues/new?${params.toString()}`;
       window.open(issueUrl, '_blank', 'noopener,noreferrer');
       this.feedbackMsgEl.textContent = 'Đã mở trang tạo GitHub Issue kèm nội dung và nguồn trích dẫn điền sẵn.';

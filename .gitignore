@@ -17,3 +17,7 @@ node_modules/
 *.temp
 *.log
 .env
+
+# Không đưa lại hình học GADM hoặc tệp nguồn vào kho.
+/data/provinces-geo.json
+gadm41_VNM_1.json

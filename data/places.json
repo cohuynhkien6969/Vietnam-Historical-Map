@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "2.0.0",
-    "lastVerified": "2026-12-16",
-    "note": "33 địa danh lịch sử cổ – kim từ địa đầu phía Bắc, Bắc Bộ, Trung Bộ, Tây Nguyên, Nam Bộ tới hai quần đảo Hoàng Sa, Trường Sa và các đảo ven bờ. Tọa độ theo hệ WGS84 [lng, lat]; mọi trích dẫn văn học và thư tịch cổ đều đối chiếu nguyên văn và ghi rõ dịch giả hoặc ấn bản nguồn."
+    "reviewStatus": "Đang đối chiếu nguồn và quyền sử dụng từng mục",
+    "note": "33 địa danh lịch sử cổ – kim từ địa đầu phía Bắc, Bắc Bộ, Trung Bộ, Tây Nguyên, Nam Bộ tới hai quần đảo Hoàng Sa, Trường Sa và các đảo ven bờ. Tọa độ theo hệ WGS84 [lng, lat]; mục literature chỉ lưu thông tin thư mục để tra cứu. Địa chỉ trong các hồ sơ có thể là tên cũ."
   },
   "places": [
     {
@@ -34,9 +34,6 @@
         {
           "title": "Lời căn dặn tại Đền Giếng, Khu di tích Đền Hùng",
           "author": "Chủ tịch Hồ Chí Minh",
-          "year": "19/09/1954",
-          "excerpt": "Các Vua Hùng đã có công dựng nước, Bác cháu ta phải cùng nhau giữ lấy nước.",
-          "note": "Nguyên văn câu nói của Chủ tịch Hồ Chí Minh khi nói chuyện với cán bộ, chiến sĩ Đại đoàn 308 ngày 19/9/1954.",
           "source": "Hồ Chí Minh Toàn tập (Tập 9); Cổng TTĐT Chính phủ Việt Nam"
         }
       ],
@@ -83,9 +80,6 @@
         {
           "title": "Ghi chép về Loa Thành trong Đại Việt Sử Ký Toàn Thư",
           "author": "Ngô Sĩ Liên và các sử thần triều Lê",
-          "year": "Thế kỷ XV",
-          "excerpt": "Vua đắp thành ở đất Việt Thường, rộng nghìn trượng, xoắn như hình trôn ốc, gọi là Loa Thành.",
-          "note": "Bản dịch Hán–Việt của Viện Khoa học Xã hội Việt Nam từ nguyên văn chữ Hán trong Ngoại kỷ, Quyển I.",
           "source": "Đại Việt Sử Ký Toàn Thư (NXB Khoa học Xã hội)"
         }
       ],
@@ -123,11 +117,8 @@
       ],
       "literature": [
         {
-          "title": "Đại Nam Quốc Sử Diễn Ca (đoạn về lời thề Hai Bà Trưng)",
+          "title": "Đại Nam Quốc Sử Diễn Ca",
           "author": "Lê Ngô Cát và Phạm Đình Toái",
-          "year": "Thế kỷ XIX",
-          "excerpt": "Một xin rửa sạch nước thù,\nHai xin đem lại nghiệp xưa họ Hùng.\nBa kẻo oan ức lòng chồng,\nBốn xin vẻn vẹn sở công lênh này.",
-          "note": "Nguyên văn lục bát chữ Nôm (phiên âm quốc ngữ) trong sử thi diễn ca thế kỷ XIX về bốn lời thề khởi nghĩa của Hai Bà Trưng.",
           "source": "Đại Nam Quốc Sử Diễn Ca (NXB Văn học); Bảo tàng Lịch sử Quốc gia"
         }
       ],
@@ -168,9 +159,6 @@
         {
           "title": "Lời dặn của Nguyễn Phi Khanh tại Ải Nam Quan (1407)",
           "author": "Ghi chép trong truyền thống sử liệu về Nguyễn Trãi",
-          "year": "1407",
-          "excerpt": "Con hãy trở về, tìm đường trả thù cho cha, rửa nhục cho nước, đó mới là đại hiếu; đi theo cha chịu cảnh tù đày xứ người thì làm được gì?",
-          "note": "Bản diễn đạt tiếng Việt phổ biến trong các công trình biên khảo về thân thế Nguyễn Trãi (Viện Sử học Việt Nam).",
           "source": "Nguyễn Trãi — Thân thế và sự nghiệp (Viện Sử học Việt Nam)"
         }
       ],
@@ -215,9 +203,6 @@
         {
           "title": "Lời chỉ thị của Hồ Chí Minh tại Lán Nà Nưa",
           "author": "Chủ tịch Hồ Chí Minh",
-          "year": "Tháng 8/1945",
-          "excerpt": "Lúc này thời cơ thuận lợi đã tới, dù hy sinh tới đâu, dù phải đốt cháy cả dãy Trường Sơn cũng phải kiên quyết giành cho được độc lập.",
-          "note": "Ghi lại theo hồi ký Đại tướng Võ Nguyên Giáp (Từ nhân dân mà ra) và tài liệu lưu trữ Khu di tích Quốc gia đặc biệt Tân Trào.",
           "source": "Hồi ký Võ Nguyên Giáp; Cục Di sản văn hóa"
         }
       ],
@@ -263,9 +248,6 @@
         {
           "title": "Quốc tộ (Vận nước)",
           "author": "Thiền sư Pháp Thuận",
-          "year": "Khoảng 981 – 987",
-          "excerpt": "Quốc tộ như đằng lạc,\nNam thiên lý thái bình.\nVô vi cư điện các,\nXứ xứ tức đao binh.\n\n(Dịch thơ: Vận nước như mây quấn / Trời Nam mở thái bình / Vô vi trên điện các / Chốn chốn dứt đao binh.)",
-          "note": "Nguyên tác chữ Hán (phiên âm Hán–Việt) và bản dịch thơ của Đoàn Thăng trong Hợp tuyển thơ văn Việt Nam (Viện Văn học).",
           "source": "Thiền Uyển Tập Anh; Hợp tuyển thơ văn Việt Nam (Tập II)"
         }
       ],
@@ -324,19 +306,13 @@
       ],
       "literature": [
         {
-          "title": "Chiếu dời đô (Thiên đô chiếu — trích đoạn)",
+          "title": "Chiếu dời đô (Thiên đô chiếu)",
           "author": "Vua Lý Thái Tổ (Lý Công Uẩn)",
-          "year": "1010",
-          "excerpt": "Huống chi thành Đại La, kinh đô cũ của Cao Vương, ở vào nơi trung tâm trời đất, được thế rồng cuộn hổ ngồi, chính giữa nam bắc đông tây, tiện nghi núi sông sau trước. Vùng này mặt đất rộng mà bằng phẳng, thế đất cao mà sáng sủa, dân cư không khổ thấp trũng tối tăm, muôn vật hết sức tươi tốt phồn thịnh. Xem khắp nước Việt đó là nơi thắng địa, thực là chỗ tụ hội quan yếu của bốn phương, đúng là nơi thượng đô kinh sư mãi muôn đời.",
-          "note": "Nguyên tác chữ Hán; bản dịch Hán–Việt của Viện Khoa học Xã hội Việt Nam (phổ biến trong SGK Ngữ văn – Viện Văn học).",
           "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển II)"
         },
         {
-          "title": "Tuyên ngôn Độc lập (đoạn kết)",
+          "title": "Tuyên ngôn Độc lập",
           "author": "Chủ tịch Hồ Chí Minh",
-          "year": "02/09/1945",
-          "excerpt": "Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã thành một nước tự do, độc lập. Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy.",
-          "note": "Nguyên văn đoạn kết bản Tuyên ngôn Độc lập đọc tại Quảng trường Ba Đình, Hà Nội ngày 2/9/1945.",
           "source": "Hồ Chí Minh Toàn tập (Tập 4); Cổng TTĐT Chính phủ Việt Nam"
         }
       ],
@@ -386,11 +362,8 @@
       ],
       "literature": [
         {
-          "title": "Bạch Đằng giang phú (Phú sông Bạch Đằng — đoạn kết)",
+          "title": "Bạch Đằng giang phú (Phú sông Bạch Đằng)",
           "author": "Trương Hán Siêu",
-          "year": "Thế kỷ XIV",
-          "excerpt": "Sông Đằng một dải dài ghê,\nSóng hồng cuồn cuộn tuôn về bể Đông.\nNhững người bất nghĩa tiêu vong,\nNghìn thu chỉ có anh hùng lưu danh!\n...\nGiặc tan muôn thuở thanh bình,\nBởi đâu đất hiểm, cốt mình đức cao.",
-          "note": "Nguyên tác chữ Hán; bản dịch thơ của Đông Châu Nguyễn Hữu Tiến (Bùi Văn Nguyên chỉnh lý, in trong SGK Ngữ văn và Hợp tuyển thơ văn Việt Nam).",
           "source": "Hoàng Việt văn tuyển; Hợp tuyển thơ văn Việt Nam (Viện Văn học)"
         }
       ],
@@ -429,9 +402,6 @@
         {
           "title": "Nam quốc sơn hà",
           "author": "Tương truyền Lý Thường Kiệt (1077)",
-          "year": "1077",
-          "excerpt": "Nam quốc sơn hà Nam đế cư,\nTiệt nhiên định phận tại thiên thư.\nNhư hà nghịch lỗ lai xâm phạm,\nNhữ đẳng hành khan thủ bại hư.\n\n(Dịch thơ: Sông núi nước Nam vua Nam ở / Rành rành định phận ở sách trời / Cớ sao lũ giặc sang xâm phạm / Chúng bay sẽ bị đánh tơi bời.)",
-          "note": "Nguyên tác chữ Hán (phiên âm Hán–Việt theo Đại Việt Sử Ký Toàn Thư) và bản dịch thơ của Trần Trọng Kim trong Việt Nam Sử Lược.",
           "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển III); Trần Trọng Kim – Việt Nam Sử Lược"
         }
       ],
@@ -464,11 +434,8 @@
       ],
       "literature": [
         {
-          "title": "Hịch tướng sĩ (Dụ chư tì tướng hịch văn — trích đoạn)",
+          "title": "Hịch tướng sĩ (Dụ chư tì tướng hịch văn)",
           "author": "Hưng Đạo Đại vương Trần Quốc Tuấn",
-          "year": "Khoảng 1284 – 1285",
-          "excerpt": "Ta thường tới bữa quên ăn, nửa đêm vỗ gối; ruột đau như cắt, nước mắt đầm đìa; chỉ căm tức chưa xả thịt, lột da, nuốt gan, uống máu quân thù. Dẫu cho trăm thân này phơi ngoài nội cỏ, nghìn xác này gói trong da ngựa, ta cũng vui lòng.",
-          "note": "Nguyên tác chữ Hán; bản dịch Hán–Việt phổ biến trong SGK Ngữ văn – Viện Văn học.",
           "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển V); Hợp tuyển thơ văn Việt Nam"
         }
       ],
@@ -507,9 +474,6 @@
         {
           "title": "Ghi chép về việc dựng thành Tây Đô",
           "author": "Ngô Sĩ Liên (Đại Việt Sử Ký Toàn Thư)",
-          "year": "Thế kỷ XV",
-          "excerpt": "Đinh Sửu năm thứ 10 (1397), mùa xuân, tháng giêng, sai Lại bộ Thượng thư kiêm Thái sử lệnh Đỗ Tỉnh đi xem xét địa thế động An Tôn phủ Thanh Hóa, đắp thành đào hào, lập tôn miếu, dựng đàn xã tắc, mở đường phố, có ý muốn dời đô đến đó.",
-          "note": "Bản dịch Hán–Việt của Viện Khoa học Xã hội Việt Nam từ Bản kỷ, Quyển VIII.",
           "source": "Đại Việt Sử Ký Toàn Thư (NXB Khoa học Xã hội)"
         }
       ],
@@ -547,11 +511,8 @@
       ],
       "literature": [
         {
-          "title": "Bình Ngô đại cáo (đoạn mở đầu)",
+          "title": "Bình Ngô đại cáo",
           "author": "Nguyễn Trãi (thay lời Bình Định Vương Lê Lợi)",
-          "year": "1428",
-          "excerpt": "Từng nghe:\nViệc nhân nghĩa cốt ở yên dân,\nQuân điếu phạt trước lo trừ bạo;\nNhư nước Đại Việt ta từ trước,\nVốn xưng nền văn hiến đã lâu,\nNúi sông bờ cõi đã chia,\nPhong tục Bắc Nam cũng khác;\nTừ Triệu, Đinh, Lý, Trần bao đời xây nền độc lập,\nCùng Hán, Đường, Tống, Nguyên mỗi bên hùng cứ một phương.",
-          "note": "Nguyên tác chữ Hán; bản dịch Hán–Việt của Ngô Tất Tố (phổ biến trong SGK Ngữ văn – Viện Văn học).",
           "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X); Ức Trai di tập"
         }
       ],
@@ -595,11 +556,8 @@
       ],
       "literature": [
         {
-          "title": "Bình Ngô đại cáo (đoạn về trận Chi Lăng – Mã Yên)",
+          "title": "Bình Ngô đại cáo",
           "author": "Nguyễn Trãi",
-          "year": "1428",
-          "excerpt": "Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế,\nNgày hai mươi, trận Mã Yên, Liễu Thăng cụt đầu.\nNgày hăm lăm, bá tước Lương Minh đại bại tử vong,\nNgày hăm tám, thượng thư Lý Khánh cùng kế tự vẫn.",
-          "note": "Bản dịch Hán–Việt của Ngô Tất Tố (tính theo ngày âm lịch tháng 9 năm Đinh Mùi 1427: ngày 20/9 âm lịch tức 10/10/1427 dương lịch).",
           "source": "Đại Việt Sử Ký Toàn Thư (Bản kỷ, Quyển X)"
         }
       ],
@@ -633,9 +591,6 @@
         {
           "title": "Câu tục ngữ Đàng Ngoài về Phố Hiến",
           "author": "Dân gian Việt Nam",
-          "year": "Thế kỷ XVII",
-          "excerpt": "Thứ nhất Kinh Kỳ, thứ nhì Phố Hiến.",
-          "note": "Câu tục ngữ ghi nhận quy mô thương mại chỉ đứng sau Kinh đô Thăng Long của đô thị cổ Phố Hiến.",
           "source": "Hồ sơ Di tích Quốc gia đặc biệt Phố Hiến (Cục Di sản văn hóa)"
         }
       ],
@@ -674,11 +629,8 @@
       ],
       "literature": [
         {
-          "title": "Chiếu lập học (trích ý chính)",
+          "title": "Chiếu lập học",
           "author": "Hoàng đế Quang Trung",
-          "year": "1789",
-          "excerpt": "Dựng nước lấy việc học làm đầu, trị nước chọn nhân tài làm gốc.",
-          "note": "Bản dịch Hán–Việt trích trong văn kiện cải cách giáo dục thời Quang Trung (Viện Sử học Việt Nam).",
           "source": "Lịch sử Việt Nam tập 4 (Viện Sử học); Cổng TTĐT tỉnh Nghệ An"
         }
       ],
@@ -718,9 +670,6 @@
         {
           "title": "Ca dao cổ Quảng Bình thời Trịnh – Nguyễn",
           "author": "Dân gian Việt Nam",
-          "year": "Thế kỷ XVII – XVIII",
-          "excerpt": "Khôn ngoan qua được Thanh Hà,\nDẫu rằng có cánh khó qua Lũy Thầy.",
-          "note": "Ca dao ghi nhận hệ thống phòng thủ Lũy Thầy do Đào Duy Từ xây dựng phía Nam Sông Gianh.",
           "source": "Đại Nam Nhất Thống Chí (Tỉnh Quảng Bình); Viện Sử học"
         }
       ],
@@ -760,9 +709,6 @@
         {
           "title": "Lời khẳng định về sự thống nhất của nước Việt Nam",
           "author": "Chủ tịch Hồ Chí Minh",
-          "year": "1958",
-          "excerpt": "Nước Việt Nam là một, dân tộc Việt Nam là một. Sông có thể cạn, núi có thể mòn, song chân lý ấy không bao giờ thay đổi.",
-          "note": "Nguyên văn trích trong Hồ Chí Minh Toàn tập về ý chí thống nhất đất nước.",
           "source": "Hồ Chí Minh Toàn tập; Cổng TTĐT Chính phủ Việt Nam"
         }
       ],
@@ -795,12 +741,9 @@
       ],
       "literature": [
         {
-          "title": "Lời nhắn trên dòng Thạch Hãn (trích đoạn)",
+          "title": "Lời gọi bên sông",
           "author": "Lê Bá Dương (cựu chiến binh Thành cổ Quảng Trị)",
-          "year": "1987",
-          "excerpt": "Đò lên Thạch Hãn ơi... chèo nhẹ,\nĐáy sông còn đó bạn tôi nằm.\nCó tuổi hai mươi thành sóng nước,\nVỗ yên bờ, mãi mãi ngàn năm.",
-          "note": "Trích đoạn ngắn tiêu biểu (ghi rõ tác giả Lê Bá Dương) tưởng niệm các chiến sĩ hy sinh tại Thành cổ Quảng Trị và sông Thạch Hãn năm 1972.",
-          "source": "Khu di tích Quốc gia đặc biệt Thành cổ Quảng Trị (Cục Di sản văn hóa)"
+          "source": "Báo Quân đội nhân dân, Ký ức Quảng Trị – Lửa và hoa (10/8/2009)"
         }
       ],
       "sources": [
@@ -848,9 +791,6 @@
         {
           "title": "Hiệu dụ tướng sĩ (Lời hịch xuất quân Bắc tiến)",
           "author": "Hoàng đế Quang Trung (Nguyễn Huệ)",
-          "year": "1788",
-          "excerpt": "Đánh cho để dài tóc,\nĐánh cho để đen răng,\nĐánh cho nó chích luân bất phản,\nĐánh cho nó phiến giáp bất hoàn,\nĐánh cho sử tri Nam quốc anh hùng chi hữu chủ.",
-          "note": "Nguyên văn lời hiệu dụ lưu truyền trong sử biên khảo về Quang Trung (Hoa Bằng – Quang Trung Anh hùng dân tộc; Bảo tàng Lịch sử Quốc gia).",
           "source": "Bảo tàng Lịch sử Quốc gia; Viện Sử học Việt Nam"
         }
       ],
@@ -896,9 +836,6 @@
         {
           "title": "Đại Nam Thực Lục (ghi chép về phòng tuyến Đà Nẵng 1858)",
           "author": "Quốc sử quán triều Nguyễn",
-          "year": "Thế kỷ XIX",
-          "excerpt": "Lập đồn lũy liên hoàn từ Hải Châu đến Phúc Ninh, giữ chặt cửa biển Đà Nẵng, không cho thuyền giặc tiến sâu vào nội địa.",
-          "note": "Trích yếu bản dịch Hán–Việt của Viện Sử học Việt Nam về bố phòng của Nguyễn Tri Phương tại mặt trận Đà Nẵng (1858–1860).",
           "source": "Đại Nam Thực Lục Chính Biên (Đệ tứ kỷ); Cục Di sản văn hóa"
         }
       ],
@@ -936,11 +873,8 @@
       ],
       "literature": [
         {
-          "title": "Phủ Biên Tạp Lục (trích ghi chép về phố Hội An)",
+          "title": "Phủ Biên Tạp Lục",
           "author": "Lê Quý Đôn",
-          "year": "1776",
-          "excerpt": "Thuyền buôn các nước phương Bắc và phương Tây đều tụ hội ở phố Hội An, hàng hóa không thứ gì không có.",
-          "note": "Trích lược bản dịch Hán–Việt của Viện Sử học Việt Nam từ Phủ Biên Tạp Lục, Quyển IV.",
           "source": "Lê Quý Đôn – Phủ Biên Tạp Lục (NXB Khoa học Xã hội)"
         }
       ],
@@ -988,9 +922,6 @@
         {
           "title": "Ca dao đất Bình Định",
           "author": "Dân gian Việt Nam",
-          "year": "Thế kỷ XVIII – XIX",
-          "excerpt": "Ai về Bình Định mà coi,\nCon gái Bình Định bỏ roi đi quyền.",
-          "note": "Ca dao phản ánh truyền thống võ thuật dân gian gắn với quê hương khởi nghĩa Tây Sơn.",
           "source": "Kho tàng ca dao người Việt; Bảo tàng Quang Trung (Bình Định)"
         }
       ],
@@ -1036,9 +967,6 @@
         {
           "title": "Đại Nam Nhất Thống Chí (mục núi Thạch Bi)",
           "author": "Quốc sử quán triều Nguyễn",
-          "year": "Thế kỷ XIX",
-          "excerpt": "Núi Thạch Bi ở phía nam huyện Tuy Hòa, trên đỉnh có khối đá lớn đứng sừng sững như tấm bia; năm Hồng Đức thứ 2 (1471) vua Lê Thánh Tông từng sai khắc chữ làm mốc cương giới.",
-          "note": "Trích yếu bản dịch Hán–Việt của Viện Sử học Việt Nam từ Đại Nam Nhất Thống Chí, Tỉnh Phú Yên.",
           "source": "Đại Nam Nhất Thống Chí (NXB Thuận Hóa)"
         }
       ],
@@ -1073,9 +1001,6 @@
         {
           "title": "Hồ sơ Không gian Văn hóa Cồng chiêng Tây Nguyên",
           "author": "UNESCO Intangible Cultural Heritage",
-          "year": "2005",
-          "excerpt": "Không gian văn hóa cồng chiêng Tây Nguyên phản ánh mối gắn kết giữa con người, cộng đồng các dân tộc bản địa và thiên nhiên cao nguyên qua nhiều thế hệ.",
-          "note": "Tóm lược nội dung hồ sơ Di sản Văn hóa phi vật thể đại diện của nhân loại (UNESCO công nhận năm 2005).",
           "source": "UNESCO; Cục Di sản văn hóa"
         }
       ],
@@ -1122,11 +1047,8 @@
       ],
       "literature": [
         {
-          "title": "Chạy giặc (trích 6 câu đầu)",
+          "title": "Chạy giặc",
           "author": "Nguyễn Đình Chiểu",
-          "year": "1859",
-          "excerpt": "Tan chợ vừa nghe tiếng súng Tây,\nMột bàn cờ thế phút sa tay.\nBỏ nhà lũ trẻ lơ xơ chạy,\nMất ổ bầy chim dáo dác bay.\nBến Nghé của tiền tan bọt nước,\nĐồng Nai tranh ngói nhuốm màu mây.",
-          "note": "Nguyên văn chữ Nôm (phiên âm quốc ngữ trong SGK Ngữ văn – Viện Văn học), sáng tác ngay sau khi thành Gia Định thất thủ ngày 17/2/1859.",
           "source": "Thơ văn Nguyễn Đình Chiểu (NXB Văn học); UNESCO (Danh nhân Văn hóa 2021)"
         }
       ],
@@ -1165,9 +1087,6 @@
         {
           "title": "Ca dao Nam Bộ về chiến thắng Rạch Gầm – Xoài Mút",
           "author": "Dân gian Nam Bộ",
-          "year": "Cuối thế kỷ XVIII",
-          "excerpt": "Bần Gie đóm đậu sáng ngời,\nRạch Gầm – Xoài Mút muôn đời còn ghi.",
-          "note": "Ca dao dân gian lưu truyền tại vùng Mỹ Tho – Tiền Giang ghi nhớ trận đánh năm 1785.",
           "source": "Khu di tích Quốc gia đặc biệt Rạch Gầm – Xoài Mút (Cục Di sản văn hóa)"
         }
       ],
@@ -1208,9 +1127,6 @@
         {
           "title": "Hà Tiên thập vịnh (giới thiệu 10 bài vịnh cảnh)",
           "author": "Mạc Thiên Tích",
-          "year": "1737",
-          "excerpt": "Kim Dự lan đào, Bình San điệp thúy, Tiêu Tự thần chung, Giang Thành dạ cổ, Thạch Động thôn vân, Châu Nham lạc lộ, Đông Hồ ấn nguyệt, Nam Phố trừng ba, Lộc Trĩ thôn cư, Lư Khê ngư bạc.",
-          "note": "Mười đầu đề chữ Hán (phiên âm Hán–Việt) của tập thơ xướng họa Tao đàn Chiêu Anh Các mô tả cảnh quan vùng đất Hà Tiên thế kỷ XVIII.",
           "source": "Gia Định Thành Thông Chí (Trịnh Hoài Đức); Viện Văn học Việt Nam"
         }
       ],
@@ -1250,11 +1166,8 @@
       ],
       "literature": [
         {
-          "title": "Mũi Cà Mau (trích 2 câu thơ)",
+          "title": "Mũi Cà Mau",
           "author": "Xuân Diệu",
-          "year": "1960",
-          "excerpt": "Tổ quốc tôi như một con tàu,\nMũi thuyền ta đó — mũi Cà Mau.",
-          "note": "Trích đoạn ngắn tiêu biểu (ghi rõ tác giả Xuân Diệu, bài thơ Mũi Cà Mau sáng tác năm 1960) về vị trí địa đầu phương Nam của đất nước.",
           "source": "Xuân Diệu — Tập thơ Riêng chung (1960)"
         }
       ],
@@ -1298,11 +1211,8 @@
       ],
       "literature": [
         {
-          "title": "Hoan hô chiến sĩ Điện Biên (trích 2 câu thơ)",
+          "title": "Hoan hô chiến sĩ Điện Biên",
           "author": "Tố Hữu",
-          "year": "05/1954",
-          "excerpt": "Chín năm làm một Điện Biên,\nNên vành hoa đỏ, nên thiên sử vàng!",
-          "note": "Trích đoạn ngắn tiêu biểu (ghi rõ tác giả Tố Hữu) trong tập thơ Việt Bắc (1954) kỷ niệm chiến thắng Điện Biên Phủ.",
           "source": "Tố Hữu – Tập thơ Việt Bắc (1954)"
         }
       ],
@@ -1349,17 +1259,14 @@
         {
           "year": "1938 – nay",
           "title": "Quản lý hành chính liên tục thời hiện đại",
-          "detail": "Dụ số 10 ngày 30/3/1938 của vua Bảo Đại và Nghị định ngày 15/6/1938 nhập Hoàng Sa vào tỉnh Thừa Thiên; hiện là huyện Hoàng Sa thuộc TP. Đà Nẵng, được khẳng định trong Luật Biển Việt Nam 2012.",
+          "detail": "Dụ số 10 ngày 30/3/1938 của vua Bảo Đại và Nghị định ngày 15/6/1938 nhập Hoàng Sa vào tỉnh Thừa Thiên; từ ngày 01/7/2025 là Đặc khu Hoàng Sa thuộc TP. Đà Nẵng.",
           "source": "Bộ Ngoại giao Việt Nam; Luật Biển Việt Nam (2012)"
         }
       ],
       "literature": [
         {
-          "title": "Phủ Biên Tạp Lục (trích ghi chép về Đội Hoàng Sa)",
+          "title": "Phủ Biên Tạp Lục",
           "author": "Lê Quý Đôn",
-          "year": "1776",
-          "excerpt": "Họ Nguyễn trước đặt đội Hoàng Sa 70 suất, lấy người xã An Vĩnh sung vào, cắt phiên mỗi năm cứ tháng 2 nhận giấy sai đi, mang lương đủ ăn 6 tháng, đi bằng 5 chiếc thuyền câu nhỏ, ra biển 3 ngày 3 đêm thì đến đảo ấy.",
-          "note": "Nguyên tác chữ Hán; bản dịch Hán–Việt của Viện Sử học Việt Nam (Quyển II, NXB Khoa học Xã hội).",
           "source": "Lê Quý Đôn – Phủ Biên Tạp Lục (1776); Bộ Ngoại giao Việt Nam"
         }
       ],
@@ -1417,18 +1324,15 @@
       ],
       "literature": [
         {
-          "title": "Phủ Biên Tạp Lục (trích ghi chép về Đội Bắc Hải)",
+          "title": "Phủ Biên Tạp Lục",
           "author": "Lê Quý Đôn",
-          "year": "1776",
-          "excerpt": "Họ Nguyễn lại đặt đội Bắc Hải, không định bao nhiêu suất... sai đi thuyền câu nhỏ ra các xứ Bắc Hải, cù lao Côn Lôn và các đảo ở Hà Tiên... cũng do cai đội Hoàng Sa kiêm quản.",
-          "note": "Nguyên tác chữ Hán; bản dịch Hán–Việt của Viện Sử học Việt Nam (Quyển II, NXB Khoa học Xã hội).",
           "source": "Lê Quý Đôn – Phủ Biên Tạp Lục (1776); Bộ Ngoại giao Việt Nam"
         }
       ],
       "sources": [
         {
           "title": "Bộ Ngoại giao nước CHXHCN Việt Nam — Chủ quyền đối với Trường Sa",
-          "detail": "Bằng chứng lịch sử và cơ sở pháp lý quốc tế theo UNCLOS 1982.",
+          "detail": "Tư liệu lịch sử về quần đảo và quy định về các vùng biển theo UNCLOS 1982.",
           "url": "https://mofa.gov.vn/"
         },
         {
@@ -1445,7 +1349,7 @@
         { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVII – XVIII", "name": "Côn Lôn / Côn Nôn", "note": "Hải đảo tiền tiêu trên tuyến hàng hải Biển Đông do Đội Bắc Hải tuần tra." },
         { "eraId": "phap-thuoc", "eraLabel": "1862 – 1975", "name": "Poulo Condore / Nhà tù Côn Đảo", "note": "Nơi giam cầm nhiều thế hệ chiến sĩ yêu nước và cách mạng Việt Nam." }
       ],
-      "province": "Huyện Côn Đảo, tỉnh Bà Rịa – Vũng Tàu",
+      "province": "Đặc khu Côn Đảo, TP. Hồ Chí Minh (01/7/2025)",
       "coords": [106.605, 8.685],
       "type": "island",
       "summary": "Quần đảo gồm 16 hòn đảo ngoài khơi Đông Nam Bộ, ghi dấu lịch sử hàng hải cổ và tinh thần đấu tranh kiên trì tại Di tích Quốc gia đặc biệt Nhà tù Côn Đảo (1862–1975).",
@@ -1465,11 +1369,8 @@
       ],
       "literature": [
         {
-          "title": "Đập đá ở Côn Lôn (4 câu đầu)",
+          "title": "Đập đá ở Côn Lôn",
           "author": "Phan Châu Trinh",
-          "year": "1908",
-          "excerpt": "Làm trai đứng giữa đất Côn Lôn,\nLừng lẫy làm cho lở núi non.\nXách búa đánh tan năm bảy đống,\nRa tay đập bể mấy trăm hòn.",
-          "note": "Nguyên văn bài thơ thất ngôn bát cú tiếng Việt sáng tác trong thời gian Phan Châu Trinh bị đày ra Côn Đảo (1908–1910).",
           "source": "Phan Châu Trinh Toàn tập; Hợp tuyển thơ văn yêu nước đầu thế kỷ XX"
         }
       ],
@@ -1488,7 +1389,7 @@
         { "eraId": "trinh-nguyen", "eraLabel": "Thế kỷ XVIII", "name": "Đảo Phú Quốc (thuộc Trấn Hà Tiên)", "note": "Hòn đảo lớn nhất Việt Nam, thuộc phạm vi khai phá của trấn Hà Tiên từ đầu thế kỷ XVIII." },
         { "eraId": "nguyen", "eraLabel": "Thế kỷ XIX", "name": "Tổng Phú Quốc (Tỉnh Hà Tiên)", "note": "Đơn vị hành chính trực thuộc tỉnh Hà Tiên thời Nguyễn." }
       ],
-      "province": "TP. Phú Quốc, tỉnh Kiên Giang",
+      "province": "Đặc khu Phú Quốc, tỉnh An Giang (01/7/2025)",
       "coords": [103.984, 10.227],
       "type": "island",
       "summary": "Hòn đảo lớn nhất Việt Nam nằm trong Vịnh Thái Lan, giữ vị trí trọng yếu về chủ quyền vùng biển Tây Nam và là căn cứ kháng chiến cuối cùng của nghĩa quân Nguyễn Trung Trực năm 1868.",
@@ -1510,9 +1411,6 @@
         {
           "title": "Lời tuyên bố của Anh hùng dân tộc Nguyễn Trung Trực",
           "author": "Nguyễn Trung Trực",
-          "year": "1868",
-          "excerpt": "Bao giờ người Tây nhổ hết cỏ nước Nam thì mới hết người Nam đánh Tây.",
-          "note": "Câu nói được ghi nhận trong nhiều công trình sử học về phong trào kháng Pháp ở Nam Bộ thế kỷ XIX.",
           "source": "Viện Sử học Việt Nam; Bảo tàng Lịch sử Quốc gia"
         }
       ],
