@@ -32,7 +32,7 @@ jobs:
       - name: Đóng gói riêng các tệp web đã kiểm duyệt (không kèm scripts/docs)
         run: |
           mkdir -p _site
-          cp index.html og-map.png .nojekyll _site/
+          cp index.html .nojekyll _site/
           cp -r css js data _site/
 
       - name: Cấu hình GitHub Pages

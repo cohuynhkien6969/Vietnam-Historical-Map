@@ -101,15 +101,12 @@ class ResearchData(unittest.TestCase):
 
     def test_sharing(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        for key in ("title", "description", "type", "url", "image", "image:alt"):
+        for key in ("title", "description", "type", "url"):
             self.assertIn(f'property="og:{key}"', html)
         self.assertIn('id="btn-copy-map"', html)
-        self.assertIn('https://kico9669.github.io/Vietnam-Historical-Map/og-map.png', html)
-        png = (ROOT / "og-map.png").read_bytes()
-        self.assertEqual(png[:8], b"\x89PNG\r\n\x1a\n")
-        self.assertEqual(int.from_bytes(png[16:20], 'big'), 1200)
-        self.assertEqual(int.from_bytes(png[20:24], 'big'), 630)
-        self.assertIn("og-map.png", (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8"))
+        self.assertFalse((ROOT / "og-map.png").exists())
+        self.assertNotIn("og-map.png", html)
+        self.assertNotIn("og-map.png", (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8"))
 
     def test_event_sources(self):
         events = [ev for era in read_data("eras.json")["eras"] for ev in era["keyEvents"]]

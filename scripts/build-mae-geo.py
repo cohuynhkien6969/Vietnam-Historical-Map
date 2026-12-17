@@ -19,6 +19,7 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import os
 import re
 import sys
 import zlib
@@ -38,9 +39,6 @@ VIETNAM_GEO_PATH = ROOT_DIR / "data" / "vietnam-geo.json"
 OUT_PROVINCES_34_PATH = ROOT_DIR / "data" / "provinces-34-mae.json"
 
 EXPECTED_SHA256 = "8caa80f799a05960f6343f1e93a77e55997d0e3933bbf2e2f66f5a51289d2cf9"
-DEFAULT_PDF_PATH = Path(
-    r"C:\Users\dds0201\.codex\visualizations\2026\12\16\01a27db3-a2f6-71c0-a6f3-5f03dab8d42e\HCVN_9tr_2025-mae.pdf"
-)
 
 # Thứ tự 34 vùng tô f* trong /Layer_18 của HCVN_9tr_2025-mae.pdf (đối chiếu với Layer_47)
 LAYER18_IDS: list[str] = """
@@ -413,7 +411,13 @@ def sync_islands_with_mae(existing_islands: list[dict[str, Any]], geoms34: dict[
 
 
 def main() -> None:
-    pdf_path = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else DEFAULT_PDF_PATH
+    raw_path = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("MAE_PDF_PATH", "").strip()
+    if not raw_path:
+        raise SystemExit(
+            'Thiếu đường dẫn PDF nguồn. Truyền qua tham số CLI hoặc biến môi trường MAE_PDF_PATH:\n'
+            '  python -B scripts/build-mae-geo.py "<duong-dan/HCVN_9tr_2025-mae.pdf>"'
+        )
+    pdf_path = Path(raw_path).resolve()
     if not pdf_path.exists():
         raise SystemExit(f"Không tìm thấy PDF nguồn: {pdf_path}")
     if pdf_path.is_relative_to(ROOT_DIR):
