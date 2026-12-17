@@ -4,7 +4,7 @@
   "isFreeCommunity": true,
   "repositoryUrl": "https://github.com/kico9669/Vietnam-Historical-Map",
   "licenseSummary": "Mã nguồn MIT · Nội dung tự biên soạn CC BY-SA 4.0 · Bản đồ nền & 34 tỉnh/TP từ Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (CC BY 4.0).",
-  "shortBanner": "Nguồn nền & 34 tỉnh: Cục Đo đạc, Bản đồ & TTĐL VN (CC BY 4.0) · 63 tỉnh cũ tra cứu danh sách theo NQ 202/2025/QH15",
+  "shortBanner": "Nền 2025 · Cục Đo đạc, Bản đồ & TTĐL VN (CC BY 4.0) · Ranh cũ minh họa từ geoBoundaries 2020",
   "sovereigntyStatement": "Dự án khẳng định chủ quyền Việt Nam đối với Quần đảo Hoàng Sa (Đặc khu Hoàng Sa, TP. Đà Nẵng) và Quần đảo Trường Sa (Đặc khu Trường Sa, tỉnh Khánh Hòa), thể hiện đầy đủ đất liền Việt Nam và Biển Đông từ Bản đồ hành chính Việt Nam 2025 tỷ lệ 1:9.000.000 (CC BY 4.0) của Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam.",
   "mapAttribution": {
     "sourceTitle": "Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (HCVN_9tr_2025)",
@@ -16,6 +16,9 @@
     "noEndorsement": "Việc ghi công nguồn CC BY 4.0 không hàm ý Bộ Nông nghiệp và Môi trường hay Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam chứng thực, tài trợ hoặc xác nhận dự án này."
   },
   "legalReferences": [
+    {"id": "gb63", "title": "geoBoundaries · Government of Viet Nam, HDX · VNM-ADM1-80891907 (2020)", "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09592ced973a3448cf66b6100b741b64c0d/releaseData/gbHumanitarian/VNM/ADM1/geoBoundaries-VNM-ADM1-metaData.json"},
+    {"id": "gb63-cite", "title": "Ghi công geoBoundaries (CC BY 4.0)", "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09592ced973a3448cf66b6100b741b64c0d/releaseData/gbHumanitarian/VNM/ADM1/CITATION-AND-USE-geoBoundaries.txt"},
+    {"id": "cc-by-igo", "title": "Điều khoản CC BY 3.0 IGO", "url": "https://creativecommons.org/licenses/by/3.0/igo/"},
     {
       "id": "mae-hcvn-2025",
       "title": "Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (HCVN_9tr_2025 — CC BY 4.0)",
@@ -93,8 +96,8 @@
     },
     {
       "id": "historical-vs-modern",
-      "heading": "2. Ghi công nguồn bản đồ CC BY 4.0, 34 tỉnh mới & danh sách 63 tỉnh cũ",
-      "body": "Lớp đất liền Việt Nam, vùng lân cận nền và ranh giới 34 đơn vị hành chính cấp tỉnh từ 01/7/2025 được trích xuất, chuyển đổi từ hệ tọa độ trang in PDF VN-2000 Lambert Conformal Conic sang WGS84 dựa trên tác phẩm 'Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (HCVN_9tr_2025)' do Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (Bộ Nông nghiệp và Môi trường) phát hành theo giấy phép CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Việc ghi công này không hàm ý cơ quan phát hành chứng thực, tài trợ hay xác nhận dự án. Các vùng màu 13 thời kỳ lịch sử và giới tuyến quân sự tạm thời 1954 mang tính minh họa ước lệ học thuật. Danh sách đối chiếu 63 tỉnh trước sắp xếp căn cứ theo Nghị quyết 202/2025/QH15 (Điều 15 Luật Sở hữu trí tuệ) và được giữ ở dạng bảng tra cứu trong khi chờ VNSDI cấp quyền dữ liệu đa giác."
+      "heading": "2. Nguồn bản đồ 34 tỉnh và ranh giới tham khảo 63 tỉnh",
+      "body": "Lớp đất liền Việt Nam, vùng lân cận nền và ranh giới 34 đơn vị hành chính cấp tỉnh từ 01/7/2025 được trích xuất, chuyển đổi từ hệ tọa độ trang in PDF VN-2000 Lambert Conformal Conic sang WGS84 dựa trên tác phẩm 'Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (HCVN_9tr_2025)' do Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (Bộ Nông nghiệp và Môi trường) phát hành theo giấy phép CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Việc ghi công này không hàm ý cơ quan phát hành chứng thực, tài trợ hay xác nhận dự án. Các vùng màu 13 thời kỳ lịch sử và giới tuyến quân sự tạm thời 1954 mang tính minh họa ước lệ học thuật. Danh sách theo Nghị quyết 202/2025/QH15. Ranh nội bộ của lớp 63 tỉnh được giản lược từ geoBoundaries VNM-ADM1-80891907 (Government of Viet Nam, HDX, CC BY 3.0 IGO và bản xử lý geoBoundaries CC BY 4.0). Dự án nối đường ranh tham khảo năm 2020 vào nền năm 2025, giữ riêng các mảnh rời của nhóm hợp nhất. Không dùng để xác định địa giới pháp lý hoặc suy ra ranh giới trong toàn giai đoạn 1975–2025. Các nguồn không bảo trợ dự án."
     },
     {
       "id": "sources-and-academic",

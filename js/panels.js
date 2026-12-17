@@ -114,6 +114,8 @@ export function renderLegend(era, showGhost) {
    THÔNG TIN GIAI ĐOẠN LỊCH SỬ & NAM TIẾN
    ========================================================================== */
 
+const pre63Note = 'Ranh cũ minh họa từ <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener noreferrer">geoBoundaries</a> năm 2020 trên nền 2025. Tên tỉnh theo thời điểm trước sắp xếp. Không dùng để xác định địa giới pháp lý.';
+
 function renderAdminSwitcherSection(adminCtx) {
   if (!adminCtx || !adminCtx.provincesData) return '';
   const { mode, filter, provincesData, mapAttribution } = adminCtx;
@@ -188,7 +190,7 @@ function renderAdminSwitcherSection(adminCtx) {
       </div>
       <p class="event-desc">${mode === 'post34'
         ? post34Note
-        : 'Tra cứu danh sách 63 tỉnh, thành phố trước ngày 01/7/2025. Lớp đa giác 63 tỉnh đang chờ VNSDI cấp quyền dữ liệu vector.'}</p>
+        : adminCtx.hasReference ? pre63Note : 'Đang tra cứu theo danh sách. Chưa tải được lớp ranh giới tham khảo.'}</p>
       ${listHtml}
     </div>
   `;
@@ -404,8 +406,9 @@ export function renderProvinceDetailPanel(container, selection, provincesData, h
   const linkedPost = post34List.find((p) => p.id === preItem.mergedIntoId);
   container.innerHTML = `
     <button type="button" class="back-btn" id="btn-province-back">${ICON_BACK} Quay lại danh sách 63 tỉnh/thành</button>
-    <span class="panel-eyebrow">Địa giới trước ngày 01/7/2025 (63 đơn vị)</span>
+    <span class="panel-eyebrow">Trước sắp xếp năm 2025 · 63 đơn vị</span>
     <h1 class="panel-title">${escapeHtml(preItem.name)}</h1>
+    ${handlers.hasReference ? `<p class="event-desc">${pre63Note}</p>` : ''}
 
     <div class="panel-meta-row">
       <span class="meta-chip meta-chip-accent">${escapeHtml(formatProvinceType(preItem.type))}</span>
@@ -416,6 +419,7 @@ export function renderProvinceDetailPanel(container, selection, provincesData, h
     </div>
 
     <div class="panel-actions-row">
+      ${handlers.hasReference ? '<button type="button" class="btn-chip" id="btn-province-zoom">Phóng tới trên bản đồ</button>' : ''}
       <button type="button" class="btn-chip" id="btn-share-province">Sao chép liên kết</button>
     </div>
 
@@ -445,6 +449,7 @@ export function renderProvinceDetailPanel(container, selection, provincesData, h
 
   container.querySelector('#btn-province-back')?.addEventListener('click', () => handlers.onBackFromProvince?.());
   container.querySelector('#btn-share-province')?.addEventListener('click', () => handlers.onShare?.());
+  container.querySelector('#btn-province-zoom')?.addEventListener('click', () => handlers.onZoomProvince?.(preItem.id, 'pre63'));
   container.querySelector('#btn-jump-merged-unit')?.addEventListener('click', () => {
     if (linkedPost) handlers.onJumpToPost34?.(linkedPost.id);
   });

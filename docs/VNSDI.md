@@ -2,7 +2,7 @@
 
 Bản nháp ngày 16/12/2026, chưa gửi. Trên [Cổng thông tin không gian địa lý Việt Nam (VNSDI)](https://vnsdi.mae.gov.vn/home) (cổng đăng ký chính thức), chọn **Bản đồ hành chính Việt Nam → Đăng ký sử dụng dữ liệu**. Nếu biểu mẫu sau đăng nhập không đủ chỗ, dùng [trang liên hệ VNSDI](https://vnsdi.mae.gov.vn/contact) hoặc email `vnsdi@mae.gov.vn`. Chỉ điền thông tin liên hệ thật trong kênh gửi riêng.
 
-> **Ghi chú hiện trạng:** Bản xem trước trực tuyến hiện sử dụng lớp nền đất liền và 34 tỉnh/thành sau sắp xếp chuyển đổi từ [Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (`HCVN_9tr_2025`, CC BY 4.0)](https://dulieu.mae.gov.vn/downloads/01a17658-5a97-763b-a0d0-a94a6c720c35) trên Cổng dữ liệu mở Bộ Nông nghiệp và Môi trường; phần 63 tỉnh trước sắp xếp giữ ở dạng tra cứu danh sách theo [Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) trong khi chờ VNSDI cấp quyền dữ liệu vector chính thức.
+> **Ghi chú hiện trạng:** Bản xem trước trực tuyến hiện sử dụng lớp nền đất liền và 34 tỉnh/thành sau sắp xếp chuyển đổi từ [Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (`HCVN_9tr_2025`, CC BY 4.0)](https://dulieu.mae.gov.vn/downloads/01a17658-5a97-763b-a0d0-a94a6c720c35) trên Cổng dữ liệu mở Bộ Nông nghiệp và Môi trường; phần 63 tỉnh trước sắp xếp dùng danh sách theo [Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf) kèm lớp ranh nội bộ tham khảo năm 2020 từ geoBoundaries (`CC BY 3.0 IGO` / `CC BY 4.0`, ghi rõ chỉ mang tính minh họa). Dự án vẫn cần dữ liệu vector chính thức đúng mốc thời điểm trước sắp xếp từ VNSDI để kiểm chứng và thay thế.
 
 ## Nội dung ngắn cho ô mục đích
 

@@ -4,10 +4,10 @@
 
 Đại Việt Sử Đồ giúp người đọc tìm hiểu lịch sử Việt Nam qua 13 giai đoạn, 7 chiến dịch giữ nước, 33 địa danh cổ – kim và tra cứu sắp xếp địa giới hành chính năm 2025 (63 ↔ 34) theo [Nghị quyết số 202/2025/QH15 ngày 12/6/2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf).
 
-### Ghi công nguồn bản đồ (CC BY 4.0) & Tuyên bố pháp lý
+### Ghi công nguồn bản đồ và phạm vi sử dụng
 - Lớp nền đất liền quốc gia, vùng lân cận nền (`data/vietnam-geo.json`) và đa giác 34 tỉnh, thành phố từ 01/7/2025 (`data/provinces-34-mae.json`) được trích xuất, chuyển đổi hệ tọa độ từ trang in PDF VN-2000 sang WGS84 và giản lược đỉnh cho SVG dựa trên tác phẩm **[Bản đồ hành chính Việt Nam 2025, tỷ lệ 1:9.000.000 (`HCVN_9tr_2025`)](https://dulieu.mae.gov.vn/downloads/01a17658-5a97-763b-a0d0-a94a6c720c35)** của **Trung tâm Biên giới và Địa giới · Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (Bộ Nông nghiệp và Môi trường)**, phát hành theo giấy phép **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**.
 - *Lưu ý không chứng thực*: Việc ghi công nguồn CC BY 4.0 không hàm ý Bộ Nông nghiệp và Môi trường hay Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam chứng thực, tài trợ hoặc xác nhận dự án này.
-- Dự án đã gỡ bỏ hoàn toàn dữ liệu GADM và trích đoạn văn bản dài; lớp 63 tỉnh trước sắp xếp giữ ở dạng tra cứu danh sách theo Nghị quyết 202/2025/QH15 trong khi chờ VNSDI cấp quyền dữ liệu vector. Bản đồ không dùng thay thế bản đồ hành chính pháp lý chính thức hoặc phục vụ dẫn đường.
+- Ranh cũ tham khảo theo [geoBoundaries VNM-ADM1-80891907](https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09592ced973a3448cf66b6100b741b64c0d/releaseData/gbHumanitarian/VNM/ADM1/geoBoundaries-VNM-ADM1-metaData.json), năm 2020. Nguồn Government of Viet Nam, HDX ([CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/)) qua [geoBoundaries](https://www.geoboundaries.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Dự án giản lược ranh nội bộ và nối vào đường bao 34 tỉnh năm 2025. Các đơn vị cung cấp không bảo trợ dự án. Lớp minh họa chưa xác nhận địa giới cụ thể ngày 30/6/2025. Không dùng để dẫn đường hay xác định ranh giới pháp lý.
 - Xem chi tiết tại [hồ sơ pháp lý, chủ quyền và nguồn dữ liệu](docs/LEGAL_AND_SOVEREIGNTY.md).
 
 ## Nội dung Chính
@@ -19,7 +19,7 @@
 
 ### 2. Đối chiếu Địa giới Hành chính 63 ↔ 34 Tỉnh/Thành (Nghị quyết 202/2025/QH15)
 - **Từ 01/7/2025 (34 tỉnh, thành phố)**: Hiển thị trực tiếp **34 đơn vị tương tác trên bản đồ** (chuyển đổi từ bản đồ [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) của Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam); bấm vào bất kỳ tỉnh/thành nào để tự phóng tới và xem đầy đủ diện tích, quy mô dân số, trung tâm hành chính, các tỉnh cũ hợp thành, ghi chú đặc khu biển đảo (như Đặc khu Hoàng Sa thuộc TP. Đà Nẵng, Đặc khu Trường Sa thuộc tỉnh Khánh Hòa) và điều khoản [Nghị quyết 202/2025/QH15](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf).
-- **Trước 01/7/2025 (63 tỉnh, thành phố)**: Tra cứu danh sách 63 đơn vị (bao gồm TP. Huế trực thuộc Trung ương từ 01/01/2025 theo [Nghị quyết 175/2024/QH15](https://chinhphu.vn/?docid=211916&pageid=27160)) và liên kết chuyển tiếp sang đơn vị hợp nhất tương ứng.
+- **Trước 01/7/2025 (63 tỉnh, thành phố)**: Tra cứu danh sách 63 đơn vị (bao gồm TP. Huế trực thuộc Trung ương từ 01/01/2025 theo [Nghị quyết 175/2024/QH15](https://chinhphu.vn/?docid=211916&pageid=27160)) và chọn vùng trên bản đồ. Thử tìm Quảng Nam, mở đơn vị sau sắp xếp là Đà Nẵng rồi chọn **Lớp → Ranh cũ trên 34 tỉnh** để ẩn hoặc hiện nét đứt. Tên theo danh sách trước sắp xếp năm 2025, hình học minh họa từ dữ liệu năm 2020.
 - Tra cứu trực tiếp tên tỉnh cũ sang tỉnh mới ngay trên thanh Tìm kiếm chung (hỗ trợ có dấu và không dấu, ví dụ `binh duong`, `quang nam`, `hai duong`, `dak nong`, `bac lieu`).
 
 ### 3. Chiến dịch Giữ nước và Thống nhất (7 chiến dịch)
@@ -73,6 +73,7 @@ Mở trình duyệt tại `http://127.0.0.1:8000`. Toàn bộ tệp dữ liệu 
 ├── data/
 │   ├── vietnam-geo.json            # Dữ liệu địa lý SVG cục bộ (nền đất liền/lân cận CC BY 4.0, Hoàng Sa, Trường Sa, 13 sông, 14 vùng lịch sử)
 │   ├── provinces-34-mae.json       # Đa giác 34 tỉnh/TP từ 01/7/2025 (trích từ PDF CC BY 4.0 của Cục Đo đạc, Bản đồ & TTĐL VN)
+│   ├── provinces-63-reference.json # Ranh nội bộ tham khảo 2020 trên nền 2025
 │   ├── provinces.json              # Dữ liệu đối chiếu 63 ↔ 34 tỉnh/thành theo Nghị quyết 202/2025/QH15
 │   ├── eras.json                   # 13 giai đoạn lịch sử Việt Nam
 │   ├── places.json                 # 33 địa danh cổ – kim & thư mục đọc thêm

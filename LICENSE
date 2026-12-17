@@ -13,6 +13,16 @@ CC BY-SA 4.0 trao cho người sử dụng, bao gồm cả sử dụng thương 
   nguồn được dẫn không được cấp phép lại theo hai mục trên. Dự án không
   đặt thêm hạn chế đối với dữ kiện hay tư liệu thuộc phạm vi công cộng.
 
+Lớp minh họa data/provinces-63-reference.json giữ đường bao HCVN_9tr_2025
+của Trung tâm Biên giới và Địa giới, Cục Đo đạc, Bản đồ và Thông tin địa lý
+Việt Nam (CC BY 4.0). Ranh nội bộ được giản lược và nối lại từ VNM-ADM1-80891907
+(2020), Government of Viet Nam, HDX, qua geoBoundaries.
+https://www.geoboundaries.org/
+https://data.humdata.org/dataset/cod-ab-vnm
+https://creativecommons.org/licenses/by/3.0/igo/
+https://creativecommons.org/licenses/by/4.0/
+Giữ thông tin ghi công và mô tả chỉnh sửa trong trường meta khi chia sẻ.
+
 Xem docs/LEGAL_AND_SOVEREIGNTY.md để biết tình trạng từng nhóm dữ liệu
 và các điều kiện phải kiểm tra trước khi phát hành bản đồ.
 
