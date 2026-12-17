@@ -10,7 +10,7 @@
 
 - **Tên dự án**: Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam (`Vietnam-Historical-Map`)
 - **GitHub** — Đã triển khai [5616465](https://github.com/kico9669/Vietnam-Historical-Map/commit/5616465c82fdb55c0585f7d585035110da2fc9f8). Nhánh `main` yêu cầu pull request và `build` thành công trên mã đã cập nhật với nhánh chính, kể cả với quản trị viên. Chặn ép ghi đè và xóa nhánh. Không bắt buộc người thứ hai duyệt.
-- **Tra cứu** — 64 sự kiện trong 13 giai đoạn. Có thể tìm tên hoặc năm và sao chép liên kết đến đúng sự kiện. 18 mục bổ sung có liên kết nguồn riêng.
+- **Tra cứu** — 64 sự kiện trong 13 giai đoạn. Có thể tìm tên hoặc năm và sao chép liên kết đến đúng sự kiện. 18 mục bổ sung có liên kết nguồn riêng. Đã gỡ ảnh xem trước chia sẻ `og-map` (chỉ giữ thẻ `og:title/description/url` + `twitter:card=summary`) và bỏ đường dẫn máy cục bộ khỏi `scripts/build-mae-geo.py`.
 - **Tài khoản dự án** — `kico9669`. Dùng tên này cho liên kết Pages, kho mã, biểu mẫu góp ý và cấu hình Git cục bộ.
 - **Kho GitHub**: `https://github.com/kico9669/Vietnam-Historical-Map`
 - **Website trực tuyến (GitHub Pages)**: `https://kico9669.github.io/Vietnam-Historical-Map/` (workflow `.github/workflows/pages.yml` đã tách sạch thành 2 job `build` [`actions/checkout@v7`, `scripts/check-data.py`, đóng gói `_site/`, `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5` kèm `include-hidden-files: true`] và `deploy` [`needs: build`, `actions/deploy-pages@v5`] — an toàn cho PR không cần quyền `pages: write`).
@@ -112,6 +112,12 @@
 > - **Lưu ý bàn giao / Còn tồn đọng**: ...
 > ```
 
+### [2026-12-17 12:45] — Gỡ ảnh chia sẻ, xóa đường dẫn cục bộ và dọn nhánh cũ (`Antigravity`)
+- **Mục tiêu**: Dọn sạch kho mã trước khi chia sẻ rộng rãi trên mạng xã hội: gỡ tệp ảnh xem trước chia sẻ, xóa đường dẫn máy cục bộ trong `scripts/build-mae-geo.py` và `PROJECT_MEMORY.md`, đồng thời dọn các nhánh đã merge trên GitHub.
+- **Đã thay đổi**: `index.html`, `.github/workflows/pages.yml`, `README.md`, `scripts/check-data.py`, `scripts/build-mae-geo.py`, `PROJECT_MEMORY.md` (và xóa tệp ảnh xem trước cũ) — giữ thẻ `og:title/description/url` + `twitter:card=summary`, đổi `build-mae-geo.py` sang nhận đường dẫn qua CLI/`MAE_PDF_PATH`, cập nhật kiểm thử chia sẻ.
+- **Kiểm chứng**: `py_compile`, `node --check` 4/4 tệp JS, `check-data.py` 11/11 cục bộ & 10/10 + 1 skip kiểu CI đạt; quét tên tài khoản máy cục bộ, đường dẫn ẩn ngoài kho cho 0 kết quả.
+- **Lưu ý bàn giao / Còn tồn đọng**: Đẩy nhánh `cleanup/privacy-and-remove-og-image` để tạo Pull Request vào `main`.
+
 ### [2026-12-17 12:30] — Đóng gói & đẩy nhánh công bố lớp 63 tỉnh tham khảo qua Pull Request (`Antigravity`)
 - **Mục tiêu**: Đồng bộ tài liệu pháp lý/hiện trạng theo Phương án A được duyệt và đẩy bản dựng lớp 63 tỉnh tham khảo (2020) + nét đứt ranh cũ trên 34 tỉnh lên nhánh mới để mở Pull Request vào `main`.
 - **Đã thay đổi**: `docs/LEGAL_AND_SOVEREIGNTY.md`, `docs/VNSDI.md`, `PROJECT_MEMORY.md` — cập nhật quyết định và ghi chú công bố lớp 63 tỉnh ở trạng thái ranh cũ tham khảo (nguồn 2020) kèm cảnh báo giới hạn minh bạch và tiếp tục chờ đối chiếu VNSDI.
@@ -133,7 +139,7 @@
 ### [2026-12-17 10:49] — Làm sạch lịch sử, bổ sung sử liệu và chia sẻ liên kết
 
 - Đã thay lịch sử nhánh chính bằng bản bỏ tệp GADM, giữ nguyên các tệp khác tại từng mốc. Đã cập nhật mô tả, địa chỉ website và chủ đề GitHub.
-- Bổ sung 18 sự kiện trong 11 giai đoạn. Nội dung viết lại kèm nguồn. Mỗi sự kiện có mã riêng để mở lại bằng `?era=...&event=...`. Ảnh chia sẻ chung `og-map.png` kích thước 1200 × 630.
+- Bổ sung 18 sự kiện trong 11 giai đoạn. Nội dung viết lại kèm nguồn. Mỗi sự kiện có mã riêng để mở lại bằng `?era=...&event=...`. Từng có ảnh xem trước chia sẻ kích thước 1200 × 630 (đã gỡ lúc 12:45 ngày 17/12).
 - Đã kiểm tra tìm kiếm và mở lại đúng sự kiện trên Chrome ở kích thước máy tính và điện thoại, thử cả trường hợp trình duyệt từ chối sao chép.
 - [Lần chạy GitHub Actions 49970742128](https://github.com/kico9669/Vietnam-Historical-Map/actions/runs/49970742128) thành công cả `build` và `deploy`. Bản phát hành qua 9/9 kiểm tra, bản trên máy qua 11/11. Đã xác nhận quy tắc bảo vệ `main` qua API. Các lần tới dùng nhánh riêng và pull request.
 - Chrome trên Pages mở đúng Bình dân học vụ và Hà Nội năm 2008 sau tải lại, hiển thị 34 tỉnh ở mốc mới. HTML, ảnh, CSS, JS và dữ liệu sự kiện khớp commit. Lớp 63 cục bộ chưa xuất bản (HTTP 404).
@@ -144,7 +150,7 @@
 - **A · Tìm nguồn** — Chọn [bản lưu geoBoundaries VNM-ADM1-80891907](https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09592ced973a3448cf66b6100b741b64c0d/releaseData/gbHumanitarian/VNM/ADM1/geoBoundaries-VNM-ADM1-metaData.json) năm 2020. Hồ sơ nguồn, nghĩa vụ ghi công, cách dựng và giới hạn ở [mục 4.3](docs/LEGAL_AND_SOVEREIGNTY.md). Không sử dụng GADM hoặc ảnh còn Hà Tây. Không gửi đơn VNSDI.
 - **B · Ghép vùng** — Giữ 11 tỉnh nguyên trạng. Chia đất liền 23 nhóm hợp nhất theo ranh chung đã giản lược. Giữ 76 mảnh rời trên nền, không gán theo khoảng cách. Bổ sung tìm, chọn, phóng tới tỉnh cũ, chuyển sang tỉnh mới và bật nét đứt nội bộ. Nếu tệp tham khảo thiếu, vẫn tra được danh sách và dùng bản đồ 34 tỉnh.
 - **Kiểm tra** — 9/9 kiểm tra cục bộ đạt với Shapely. Chrome thử 63 sự kiện chọn, nhấp trực tiếp Quảng Nam → Đà Nẵng, tìm Bình Dương → TP.HCM, liên kết Đà Nẵng cũ, bộ lọc 23/11, chuyển thời kỳ và lỗi tải lớp 63. Thử ở 1366×768, 768×1024, 390×844.
-- **Bàn giao** — Bản HTML ngoại tuyến và tệp nguồn lưu ngoài kho tại `~/.codex/visualizations/2026/12/16/01a27db3-a2f6-71c0-a6f3-5f03dab8d42e/`. Cần đối chiếu đặc biệt ngã ba TP.HCM – Bà Rịa - Vũng Tàu – Đồng Nai và Cà Mau – Bạc Liêu. Có chồng lấn nhỏ từ lớp 34 gốc giữa các nhóm. Chưa thay đổi GitHub hoặc lịch sử Git.
+- **Bàn giao** — Bản HTML ngoại tuyến và tệp nguồn lưu ngoài kho tại thư mục lưu trữ cục bộ ngoài kho. Cần đối chiếu đặc biệt ngã ba TP.HCM – Bà Rịa - Vũng Tàu – Đồng Nai và Cà Mau – Bạc Liêu. Có chồng lấn nhỏ từ lớp 34 gốc giữa các nhóm. Chưa thay đổi GitHub hoặc lịch sử Git.
 
 ### [2026-12-16 17:12] — Nâng cấp Workflow Pages 2-Job (Phương án A), Tổng Kiểm toán Pháp lý CC BY 4.0 & Chuẩn hóa 100% Link Nguồn Trực tiếp (`Antigravity Swarm`)
 
@@ -184,7 +190,7 @@
 ### [2026-12-16 16:09] — Đối chiếu PDF của Bộ và chuẩn bị đề nghị VNSDI (Codex)
 
 - **Nguồn** — Chủ dự án đồng ý tải và kiểm tra theo CC BY 4.0. [Hồ sơ hai PDF](docs/LEGAL_AND_SOVEREIGNTY.md#41-đối-chiếu-hai-pdf-ngày-16122026) ghi mã băm, nguồn, phiên bản và phạm vi. PDF từ cổng dữ liệu Bộ có lớp vector, bản cùng tên trên VNSDI chỉ có ảnh trong lần kiểm tra này.
-- **Đã làm** — [scripts/preview-mae.py](scripts/preview-mae.py) dựng bản HTML ngoại tuyến từ đúng PDF, ghi công và giữ toàn trang. PDF, ảnh chứng cứ và `doi-chieu-34.html` nằm ngoài dự án trong `~/.codex/visualizations/2026/12/16/01a27db3-a2f6-71c0-a6f3-5f03dab8d42e/`. [docs/VNSDI.md](docs/VNSDI.md) có mẫu ngắn và thư đầy đủ, chưa gửi.
+- **Đã làm** — [scripts/preview-mae.py](scripts/preview-mae.py) dựng bản HTML ngoại tuyến từ đúng PDF, ghi công và giữ toàn trang. PDF, ảnh chứng cứ và `doi-chieu-34.html` nằm ngoài dự án trong thư mục lưu trữ cục bộ ngoài kho. [docs/VNSDI.md](docs/VNSDI.md) có mẫu ngắn và thư đầy đủ, chưa gửi.
 - **Kiểm chứng** — Chrome chọn đúng 34/34 vùng tại điểm thử theo nhãn bản in, kiểm tra riêng Hà Nội và Phú Thọ. Phóng to và toàn cảnh ở 1366×768 và 390×844, không lỗi console. Script từ chối tệp khác mã băm. Bộ kiểm tra dữ liệu đạt 5/5.
 - **Giới hạn** — Chỉ chọn lớp địa phận trên đất liền theo tọa độ trang in. Biển đảo hiển thị theo PDF gốc. Chưa kiểm định toàn tuyến biên giới hay chuyển sang GeoJSON. Cần đối chiếu nguồn chuẩn, quyền của từng bộ và phản hồi VNSDI. Không thay đổi ứng dụng, kho GitHub hay trạng thái phát hành.
 
