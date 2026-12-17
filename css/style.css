@@ -218,9 +218,26 @@ a:hover {
   stroke-width: 2.3;
 }
 
+#reference-note {
+  color: var(--cinnabar-dark);
+  font: 600 12px/1.4 var(--font-sans);
+  margin-top: 6px;
+}
+
+#reference-mobile {
+  display: none;
+}
+
+.province-neutral {
+  fill: #ded0aa;
+  stroke: var(--ink-primary);
+  stroke-width: 0.6;
+  vector-effect: non-scaling-stroke;
+}
+
 .province-old-ghost-path {
   fill: none;
-  stroke: rgba(158, 42, 43, 0.44);
+  stroke: rgba(125, 38, 33, 0.78);
   stroke-width: 1.05;
   stroke-dasharray: 4 3;
   vector-effect: non-scaling-stroke;
@@ -2934,6 +2951,24 @@ a:hover {
   .map-telemetry {
     display: none;
   }
+  #reference-mobile:not([hidden]) {
+    display: block;
+    position: absolute;
+    margin-top: 6px;
+    padding: 4px 6px;
+    font-size: 11px;
+    line-height: 1.3;
+    text-align: center;
+    color: var(--cinnabar-dark);
+    background: var(--parchment-solid);
+    border-radius: var(--radius-sm);
+    pointer-events: none;
+  }
+  .layers-popover {
+    max-height: max(160px, calc(100dvh - 470px));
+    max-width: calc(100vw - 94px);
+    overflow-y: auto;
+  }
   .inspector-panel {
     width: calc(100vw - 24px);
     max-width: 390px;
@@ -2974,6 +3009,14 @@ a:hover {
   }
   .inspector-panel {
     top: 204px;
+  }
+  .inspector-panel:not(.is-collapsed) .panel-collapse-btn {
+    left: auto;
+    right: 4px;
+    top: 4px;
+    height: 34px;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
   }
   .timeline-dock {
     left: 8px;

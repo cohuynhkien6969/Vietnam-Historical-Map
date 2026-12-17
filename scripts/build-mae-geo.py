@@ -476,8 +476,7 @@ def main() -> None:
             "note": (
                 "Chuyển đổi từ lớp địa phận đất liền trong bản đồ tỷ lệ 1:9.000.000 của Cục Đo đạc, "
                 "Bản đồ và Thông tin địa lý Việt Nam (CC BY 4.0) phục vụ hiển thị web tương tác. "
-                "Đối với 63 tỉnh trước sắp xếp năm 2025, dự án giữ tra cứu dạng danh sách "
-                "trong khi chờ cấp quyền dữ liệu vector từ VNSDI."
+                "Ranh nội bộ trước sắp xếp được minh họa riêng trong provinces-63-reference.json từ nguồn năm 2020."
             ),
         },
         "post34": post34_features,

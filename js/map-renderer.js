@@ -744,6 +744,14 @@ export class AtlasMapRenderer {
 
     const labelsGroup = createSvgEl('g', { class: 'provinces-labels-group' });
 
+    if (mode === 'pre63') {
+      for (const geometry of Object.values(this.provincesGeo.neutral || {})) {
+        provLayer.appendChild(createSvgEl('path', {
+          d: this.geometryToPath(geometry), class: 'province-neutral', 'pointer-events': 'none'
+        }));
+      }
+    }
+
     features.forEach((feat, idx) => {
       const d = this.geometryToPath(feat.geometry || feat);
       if (!d) return;
@@ -810,23 +818,13 @@ export class AtlasMapRenderer {
     });
 
     // Vẽ đường ranh 63 tỉnh cũ dạng nét đứt so sánh khi ở chế độ 34 tỉnh
-    if (mode === 'post34' && showOldGhost && Array.isArray(this.provincesGeo.pre63)) {
-      const selectedPostMeta = selectedId ? this.post34MetaMap.get(selectedId) : null;
-      const highlightIds = new Set(
-        selectedPostMeta && selectedPostMeta.status === 'merged'
-          ? (selectedPostMeta.formerProvinceIds || [])
-          : []
-      );
-
-      this.provincesGeo.pre63.forEach((oldFeat) => {
-        const d = this.geometryToPath(oldFeat.geometry || oldFeat);
-        if (!d) return;
-        const isHl = highlightIds.has(oldFeat.id);
+    if (mode === 'post34' && showOldGhost) {
+      for (const [id, lines] of Object.entries(this.provincesGeo.dividers || {})) {
         ghostLayer.appendChild(createSvgEl('path', {
-          d,
-          class: `province-old-ghost-path${isHl ? ' is-highlighted' : ''}`
+          d: this.geometryToPath(lines),
+          class: `province-old-ghost-path${id === selectedId ? ' is-highlighted' : ''}`
         }));
-      });
+      }
     }
 
     provLayer.appendChild(labelsGroup);

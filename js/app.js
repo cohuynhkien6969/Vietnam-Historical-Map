@@ -109,14 +109,15 @@ class DaiVietSuDoApp {
     this._bindKeyboardShortcuts();
 
     try {
-      const [geo, erasDoc, placesDoc, campaignsDoc, legalDoc, provincesDoc, provinces34GeoDoc] = await Promise.all([
+      const [geo, erasDoc, placesDoc, campaignsDoc, legalDoc, provincesDoc, provinces34GeoDoc, reference] = await Promise.all([
         fetchJsonSafe('data/vietnam-geo.json'),
         fetchJsonSafe('data/eras.json'),
         fetchJsonSafe('data/places.json'),
         fetchJsonSafe('data/campaigns.json'),
         fetchJsonSafe('data/legal.json'),
         fetchJsonSafe('data/provinces.json'),
-        fetchJsonSafe('data/provinces-34-mae.json').catch(() => null)
+        fetchJsonSafe('data/provinces-34-mae.json').catch(() => null),
+        fetchJsonSafe('data/provinces-63-reference.json').catch(() => null)
       ]);
 
       this.data.geo = geo;
@@ -125,6 +126,11 @@ class DaiVietSuDoApp {
       this.data.campaigns = Array.isArray(campaignsDoc.campaigns) ? campaignsDoc.campaigns : [];
       this.data.legal = legalDoc;
       this.data.provinces = provincesDoc;
+      if (provinces34GeoDoc && reference?.pre63?.length === 63 && reference.dividers) {
+        provinces34GeoDoc.pre63 = reference.pre63;
+        provinces34GeoDoc.dividers = reference.dividers;
+        provinces34GeoDoc.neutral = reference.neutral;
+      }
       this.data.provincesGeo = provinces34GeoDoc;
       this.data.mapAttribution = provinces34GeoDoc?.meta?.attribution || geo?.meta?.attribution || null;
 
@@ -303,7 +309,13 @@ class DaiVietSuDoApp {
         this.renderCurrentMode();
         this._syncUrl();
       },
-      onZoomProvince: (provId, mode) => this._zoomToProvince(provId, mode),
+      hasReference: Boolean(this.data.provincesGeo?.pre63),
+      onZoomProvince: (provId, mode) => {
+        if (window.innerWidth <= 860) this.setPanelCollapsed(true);
+        this.state.provincesOverlayEnabled = true;
+        this._syncProvincesOverlay();
+        this._zoomToProvince(provId, mode);
+      },
       onJumpToPost34: (postId) => this.jumpToMergedProvince(postId)
     };
 
@@ -321,6 +333,7 @@ class DaiVietSuDoApp {
         const adminCtx = this.data.provinces && this.state.adminLayerMode !== 'off'
           ? {
               mode: this.state.adminLayerMode,
+              hasReference: handlers.hasReference,
               filter: this.state.provinceFilter,
               provincesData: this.data.provinces,
               mapAttribution: this.data.mapAttribution
@@ -484,12 +497,10 @@ class DaiVietSuDoApp {
     this.renderer.renderPlaces(this.data.places, this.state.selectedPlaceId);
     renderLegend(era, this.renderer.layerVisibility.ghost);
 
-    // Tự động đồng bộ lớp địa giới 34 tỉnh (CC BY 4.0) tại mốc vn-2025-nay
+    // Địa giới tham khảo chỉ minh họa cuối giai đoạn trước sắp xếp.
     this.state.selectedProvince = null;
     this.state.adminLayerMode = era.adminLayerMode || 'off';
-    this.state.provincesOverlayEnabled = this.state.adminLayerMode === 'post34';
-    const provToggle = document.getElementById('toggle-provinces');
-    if (provToggle) provToggle.checked = this.state.provincesOverlayEnabled;
+    this.state.provincesOverlayEnabled = Boolean(this.data.provincesGeo?.[this.state.adminLayerMode]);
     this._syncProvincesOverlay();
 
     this._renderTimelineProgress();
@@ -669,24 +680,29 @@ class DaiVietSuDoApp {
      ======================================================================== */
 
   _syncProvincesOverlay() {
-    if (!this.data.provincesGeo) {
-      this.renderer.renderProvinces({ mode: 'off' });
-      return;
-    }
-    if (this.state.provincesOverlayEnabled) {
-      this.renderer.renderProvinces({
-        mode: 'post34',
-        showOldGhost: false,
-        selectedId: this.state.selectedProvince?.mode === 'post34' ? this.state.selectedProvince.id : null
-      });
-    } else {
-      this.renderer.renderProvinces({ mode: 'off' });
-    }
+    const { adminLayerMode, provincesOverlayEnabled, selectedProvince } = this.state;
+    const layer = adminLayerMode === 'pre63' ? 'pre63' : 'post34';
+    const available = Boolean(this.data.provincesGeo?.[layer]);
+    const mode = provincesOverlayEnabled && available ? layer : 'off';
+    const toggle = document.getElementById('toggle-provinces');
+    toggle.checked = mode !== 'off';
+    toggle.disabled = !available;
+    toggle.nextElementSibling.textContent = layer === 'pre63'
+      ? '63 tỉnh trước sắp xếp · minh họa' : '34 tỉnh, thành từ 7/2025';
+    const compare = document.getElementById('toggle-provinces-ghost');
+    compare.disabled = mode !== 'post34' || !this.data.provincesGeo?.dividers;
+    const showOldGhost = !compare.disabled && compare.checked;
+    const referenceVisible = mode === 'pre63' || showOldGhost;
+    document.getElementById('reference-note').hidden = !referenceVisible;
+    document.getElementById('reference-mobile').hidden = !referenceVisible;
+    this.renderer.renderProvinces({
+      mode, showOldGhost,
+      selectedId: selectedProvince?.mode === mode ? selectedProvince.id : null
+    });
   }
 
   _zoomToProvince(provId, provMode) {
-    if (provMode !== 'post34' || !this.data.provincesGeo?.post34) return;
-    const feat = this.data.provincesGeo.post34.find((p) => p.id === provId);
+    const feat = this.data.provincesGeo?.[provMode]?.find((p) => p.id === provId);
     if (feat) {
       this._clearRegionHighlight();
       this.renderer.fitProvinceGeometry(feat, true);
@@ -706,14 +722,13 @@ class DaiVietSuDoApp {
     this.stopCampaignPlay();
     this.renderer.renderCampaign(null);
 
+    if (this.state.adminLayerMode !== provMode) this.setAdminLayerMode(provMode);
     this.state.mode = 'eras';
     this.state.adminLayerMode = provMode === 'pre63' ? 'pre63' : 'post34';
     this.state.eventId = null;
     this.state.selectedProvince = { id: provId, mode: this.state.adminLayerMode };
 
-    this.state.provincesOverlayEnabled = this.state.adminLayerMode === 'post34';
-    const provToggle = document.getElementById('toggle-provinces');
-    if (provToggle) provToggle.checked = this.state.provincesOverlayEnabled;
+    this.state.provincesOverlayEnabled = Boolean(this.data.provincesGeo?.[provMode]);
     this._syncProvincesOverlay();
 
     document.querySelectorAll('.mode-tab').forEach((tab) => {
@@ -723,15 +738,16 @@ class DaiVietSuDoApp {
     });
 
     this.setPanelCollapsed(false);
-    if (zoomTo && this.state.adminLayerMode === 'post34') {
-      this._zoomToProvince(provId, 'post34');
-    }
+    if (zoomTo) this._zoomToProvince(provId, provMode);
 
     this.renderCurrentMode();
     this._syncUrl();
   }
 
   jumpToMergedProvince(postId) {
+    if (this.state.adminLayerMode === 'pre63' && this.state.selectedProvince) {
+      document.getElementById('toggle-provinces-ghost').checked = Boolean(this.data.provincesGeo?.dividers?.[postId]);
+    }
     const idx2025 = this.data.eras.findIndex((e) => e.id === 'vn-2025-nay');
     if (idx2025 >= 0 && this.state.eraIndex !== idx2025) {
       this.stopTimelinePlay();
@@ -875,6 +891,8 @@ class DaiVietSuDoApp {
       this._syncProvincesOverlay();
     });
 
+    document.getElementById('toggle-provinces-ghost').addEventListener('change', () => this._syncProvincesOverlay());
+
     // Điều khiển thanh thời gian
     document.getElementById('btn-era-prev')?.addEventListener('click', () => {
       this.stopTimelinePlay();
@@ -961,7 +979,7 @@ class DaiVietSuDoApp {
       if (matchedPreProvinces.length || matchedPostProvinces.length) {
         html += `<div class="search-group-title">Tỉnh, Thành phố (63 ↔ 34 · NQ 202/2025/QH15)</div>`;
         html += matchedPreProvinces.map((p) => `
-          <button type="button" class="search-item" data-search-type="pre-province" data-id="${escapeHtml(p.mergedIntoId)}">
+          <button type="button" class="search-item" data-search-type="pre-province" data-id="${escapeHtml(p.id)}">
             <span class="search-item-title">${escapeHtml(p.name)}</span>
             <span class="search-item-sub">Tỉnh cũ → Hợp nhất vào ${escapeHtml(p.mergedIntoName || '')}</span>
           </button>
@@ -1036,7 +1054,7 @@ class DaiVietSuDoApp {
           } else if (type === 'campaign') {
             this.selectCampaign(id, true);
           } else if (type === 'pre-province' || type === 'post-province') {
-            this.jumpToMergedProvince(id);
+            this.selectProvince(id, type === 'pre-province' ? 'pre63' : 'post34', true);
           } else if (type === 'era' || type === 'event') {
             const idx = this.data.eras.findIndex((e) => e.id === id);
             if (idx >= 0) {

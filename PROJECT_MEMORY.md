@@ -9,17 +9,18 @@
 ## 1. Tóm tắt Trạng thái Hiện tại (Cập nhật: 2026-12-17)
 
 - **Tên dự án**: Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam (`Vietnam-Historical-Map`)
+- **GitHub** — Đã triển khai [5616465](https://github.com/kico9669/Vietnam-Historical-Map/commit/5616465c82fdb55c0585f7d585035110da2fc9f8). Nhánh `main` yêu cầu pull request và `build` thành công trên mã đã cập nhật với nhánh chính, kể cả với quản trị viên. Chặn ép ghi đè và xóa nhánh. Không bắt buộc người thứ hai duyệt.
 - **Tra cứu** — 64 sự kiện trong 13 giai đoạn. Có thể tìm tên hoặc năm và sao chép liên kết đến đúng sự kiện. 18 mục bổ sung có liên kết nguồn riêng.
 - **Tài khoản dự án** — `kico9669`. Dùng tên này cho liên kết Pages, kho mã, biểu mẫu góp ý và cấu hình Git cục bộ.
 - **Kho GitHub**: `https://github.com/kico9669/Vietnam-Historical-Map`
 - **Website trực tuyến (GitHub Pages)**: `https://kico9669.github.io/Vietnam-Historical-Map/` (workflow `.github/workflows/pages.yml` đã tách sạch thành 2 job `build` [`actions/checkout@v7`, `scripts/check-data.py`, đóng gói `_site/`, `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5` kèm `include-hidden-files: true`] và `deploy` [`needs: build`, `actions/deploy-pages@v5`] — an toàn cho PR không cần quyền `pages: write`).
 - **Ưu tiên cao nhất trong mọi phiên** — Kiểm tra quyền sử dụng, chỉnh sửa, công bố và phân phối lại trước khi đưa dữ liệu vào dự án. Không rõ quyền thì chỉ dẫn nguồn.
 - **Mục đích** — Mã nguồn mở, phi lợi nhuận, chia sẻ kiến thức lịch sử Việt Nam phục vụ giáo dục. `MIT` cho mã đủ quyền, `CC BY-SA 4.0` cho nội dung gốc đủ quyền. Dữ liệu nền đất liền và 34 tỉnh/TP hiện dùng theo giấy phép `CC BY 4.0` từ Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (đã ghi công đầy đủ).
-- **Trạng thái bản đồ 63 ↔ 34 (Phương án A đã hoàn tất)** —
-  + **34 tỉnh, thành phố từ 01/7/2025**: Đã khôi phục đầy đủ lớp tương tác trên bản đồ chính (`data/provinces-34-mae.json`, `67,4 KB`), trích xuất và chuyển đổi toán học từ VN-2000 Lambert Conformal Conic → WGS84 từ tác phẩm `HCVN_9tr_2025` (`CC BY 4.0`, Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam), đồng bộ 100% đường bờ biển & biên giới với `data/vietnam-geo.json` (`313,8 KB`).
-  + **63 tỉnh, thành phố trước sắp xếp**: Giữ nguyên tra cứu đầy đủ 63 mục theo danh sách và chuyển tiếp sang đơn vị hợp nhất (`data/provinces.json`); phần đa giác 63 tỉnh cũ chờ phản hồi cấp phép từ VNSDI.
+- **Bản đồ 63 ↔ 34 · A + B công bố qua PR (`publish/pre63-reference-map`)**
+  + **34 tỉnh, thành từ 01/7/2025** — Dùng đường bao của Bộ từ `HCVN_9tr_2025` (CC BY 4.0). Không đổi hình học trong phiên 17/12. Có thể bật nét đứt ranh cũ trong mục Lớp.
+  + **63 tỉnh trước sắp xếp** — Tương tác ở trạng thái lớp tham khảo (kèm cảnh báo minh họa 2020). Chỉ đường nội bộ giữa các tỉnh sáp nhập lấy từ geoBoundaries năm 2020 (Government of Viet Nam, HDX, CC BY 3.0 IGO và phần xử lý CC BY 4.0). Tra cứu tên theo năm 2025. Lớp tham khảo chưa xác nhận địa giới đúng ngày 30/6/2025 hoặc các thời điểm trước đó.
   + **Số liệu 11 đơn vị giữ nguyên**: Đã bổ sung đầy đủ trích dẫn nguồn (Nghị quyết 202/2025/QH15 Khoản 24 Điều 1 & Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025).
-- **Điểm tiếp tục** — Chưa phát hành đa giác 63 tỉnh cũ trên Pages. Đối chiếu nguồn đúng mốc qua [đề nghị VNSDI](docs/VNSDI.md), kiểm tra vùng tiếp giáp, biển đảo và [hồ sơ quyền](docs/LEGAL_AND_SOVEREIGNTY.md) trước khi công bố. Theo dõi khả năng truy cập dữ liệu cũ qua mã commit ngoài nhánh.
+- **Điểm tiếp tục** — Merge PR `publish/pre63-reference-map` vào `main` để GitHub Pages cập nhật lớp 63 tỉnh tham khảo, sau đó gửi hồ sơ VNSDI ([docs/VNSDI.md](docs/VNSDI.md)) kèm link web công khai để xin dữ liệu vector chính thức đúng mốc thời điểm và đối chiếu biên giới, biển đảo. Xem [kết quả mục 4.4](docs/LEGAL_AND_SOVEREIGNTY.md#44-kết-quả-đối-chiếu-phát-hành-ngày-17122026).
 - **Ngăn xếp kỹ thuật**: Thuần Web tĩnh (`HTML5` + `CSS3` + `ES Modules JS` + bản đồ `SVG` tự chiếu Mercator từ dữ liệu `JSON/GeoJSON` cục bộ). Không dùng framework nặng, không cần bước build Node để chạy ứng dụng.
 - **Quy mô dữ liệu nghiên cứu, đã kiểm tra cấu trúc**:
   - `13` giai đoạn lịch sử (`data/eras.json`, `14` vùng lãnh thổ lịch sử `historicalTerritories` trong `data/vietnam-geo.json`).
@@ -29,7 +30,7 @@
   - `34` tỉnh/thành sau 01/7/2025 có bản đồ đa giác `CC BY 4.0` tương tác (`data/provinces-34-mae.json`) + `63 ↔ 34` tra cứu đầy đủ trong `data/provinces.json`.
 - **Trạng thái Git và phát hành**
   - Đã loại tệp địa giới GADM khỏi lịch sử nhánh chính và xóa gói Pages cũ chứa tệp. Đường dẫn trực tiếp theo mã commit cũ vẫn trả HTTP 200 lúc kiểm tra. Tránh đẩy lại lịch sử từ bản sao cũ.
-  - GitHub Actions chạy `scripts/check-data.py` trong bước `build` trước khi triển khai. Bản công khai có 9 bài kiểm tra.
+  - GitHub Actions chạy `scripts/check-data.py` trong bước `build` trước khi triển khai (`11` bài kiểm tra cục bộ có Shapely / `10` bài đạt + `1` bài bỏ qua trên GitHub Actions không có Shapely).
   - Toàn bộ liên kết nguồn trong `data/*.json`, `docs/*.md`, `README.md` và UI đã chuyển sang URL trực tiếp đã kiểm chứng HTTP 200 (0 link trang chủ chung chung); Modal Miễn trừ và bảng 34 tỉnh hiển thị rõ khối ghi công đủ 4 nghĩa vụ `CC BY 4.0` kèm liên kết trực tiếp `target="_blank" rel="noopener noreferrer"`.
 
 ---
@@ -76,7 +77,8 @@
 | `scripts/build-geo.py` | Script nền địa lý cũ từ Natural Earth 10m (giữ tham khảo) |
 | `data/provinces.json` | Danh sách đối chiếu `preMerger63` và `postMerger34` kèm diện tích, dân số và trích dẫn nguồn đầy đủ cho cả 23 đơn vị hợp nhất và 11 đơn vị giữ nguyên |
 | `scripts/build-provinces-geo.py` | Mã nghiên cứu GADM cũ. Đã dừng trình tải và xuất. Không khôi phục `data/provinces-geo.json` |
-| `scripts/check-data.py` | Kiểm tra 7/7 quy chuẩn: không GADM, đủ 34 tỉnh `CC BY 4.0`, thư mục 33 địa danh, khớp 63 ↔ 34, 13 giai đoạn, workflow 2-job `_site/` an toàn, và kiểm tra tính hợp lệ URL nguồn trực tiếp trong `data/*.json` |
+| `scripts/build-pre63.py` | Tạo `data/provinces-63-reference.json` từ đúng tệp geoBoundaries theo mã băm và đường bao 34 tỉnh. Dựng lại sau khi thay đổi dữ liệu nền và kiểm tra từng nhóm. |
+| `scripts/check-data.py` | 9 kiểm tra cục bộ với Shapely. Khi thiếu Shapely, bài kiểm tra phân vùng bị bỏ qua. |
 | `data/eras.json` | 13 giai đoạn lịch sử; `geoFeatureId` & `ghostFromGeoId` phải khớp 14 key trong `vietnam-geo.json`; 2 mốc cuối khai báo `adminLayerMode` (`pre63` / `post34`) |
 | `data/places.json` | 33 địa danh cổ – kim (`capital`, `battlefield`, `landmark`, `island`, `port`), `eraId` tham chiếu `eras.json` |
 | `data/campaigns.json` | 7 chiến dịch giữ nước theo trình tự thời gian, tọa độ `[lng, lat]` WGS84 |
@@ -94,7 +96,7 @@
 1. Chạy `python -B scripts/check-data.py` và `node --check` cho từng tệp JS thay đổi. Kiểm tra YAML nếu sửa workflow hay biểu mẫu.
 2. Chạy `python -m http.server 8080 --bind 127.0.0.1`, mở `http://127.0.0.1:8080/`. Không phát hành bản nghiên cứu ra Internet.
 3. Kiểm tra không lỗi console, không yêu cầu tệp địa giới cũ hay tile ngoài. Thử cuộn bản đồ, phát, dừng và kéo giữa các nút thời gian. Mở địa danh, chiến dịch, phần nguồn và góp ý. Không tự gửi Issue.
-4. Thử tìm `binh duong` → TP.HCM. Đổi danh sách 63 ↔ 34, lọc 23 hợp nhất và 11 giữ nguyên. Tải lại `?era=vn-1975-2025&province=da-nang` phải giữ mốc cũ.
+4. Thử tìm `binh duong` → Bình Dương cũ → TP.HCM. Đổi danh sách 63 ↔ 34, lọc 23 hợp nhất và 11 giữ nguyên. Tải lại `?era=vn-1975-2025&province=da-nang` phải giữ mốc cũ.
 5. Trước phát hành, kiểm tra toàn cảnh Hoàng Sa, Trường Sa và Biển Đông trên nhiều kích thước theo hồ sơ pháp lý. Cập nhật mục 1 và thêm nhật ký vào đầu mục 5.
 
 ---
@@ -110,16 +112,39 @@
 > - **Lưu ý bàn giao / Còn tồn đọng**: ...
 > ```
 
+### [2026-12-17 12:30] — Đóng gói & đẩy nhánh công bố lớp 63 tỉnh tham khảo qua Pull Request (`Antigravity`)
+- **Mục tiêu**: Đồng bộ tài liệu pháp lý/hiện trạng theo Phương án A được duyệt và đẩy bản dựng lớp 63 tỉnh tham khảo (2020) + nét đứt ranh cũ trên 34 tỉnh lên nhánh mới để mở Pull Request vào `main`.
+- **Đã thay đổi**: `docs/LEGAL_AND_SOVEREIGNTY.md`, `docs/VNSDI.md`, `PROJECT_MEMORY.md` — cập nhật quyết định và ghi chú công bố lớp 63 tỉnh ở trạng thái ranh cũ tham khảo (nguồn 2020) kèm cảnh báo giới hạn minh bạch và tiếp tục chờ đối chiếu VNSDI.
+- **Kiểm chứng**: `node --check` 4/4 tệp JS sạch; `python -B scripts/check-data.py` đạt **11/11** cục bộ và **10/10 + 1 skip** khi giả lập môi trường GitHub Actions không có Shapely.
+- **Lưu ý bàn giao / Còn tồn đọng**: Đã đẩy nhánh `publish/pre63-reference-map` lên `origin`; chờ người dùng tạo và merge Pull Request vào `main` để GitHub Pages tự xuất bản.
+
+### [2026-12-17 12:17] — Đối chiếu điều kiện phát hành lớp 63 tỉnh
+
+- Xác minh hồ sơ nguồn 2020, giấy phép và mã băm tệp. Tái dựng khớp từng byte. Chạy đủ 11 kiểm tra với Shapely và thử Chrome trên hai cỡ màn hình.
+- Còn chồng lấn giữa các nhóm tỉnh, 76 mảnh rời chưa xác định tỉnh cũ và các nét nối ước lệ chưa đối chiếu với hồ sơ đúng mốc. Phần biên giới, chủ quyền cần đối chiếu riêng với tài liệu chuẩn.
+- Kết quả và điều kiện còn thiếu được ghi tại mục 4.4 của hồ sơ pháp lý. Lớp 63 giữ trên máy, GitHub Pages tiếp tục tra cứu danh sách.
+
 ### [2026-12-17 11:02] — Đồng bộ tên tài khoản GitHub
 
 - Đã đối chiếu mã chủ kho và đổi liên kết sang `kico9669` trong website, ảnh chia sẻ, tài liệu, thông tin pháp lý và kiểm thử. Cập nhật `origin`, tên tác giả và email ẩn danh trong riêng kho này. Giữ nguyên lịch sử commit.
-- Khi chia sẻ hoặc điền hồ sơ VNSDI, dùng [địa chỉ Pages mới](https://kico9669.github.io/Vietnam-Historical-Map/).
+- Khi chia sẻ hoặc điền hồ sơ VNSDI, dùng [địa chỉ Pages mới](https://kico9669.github.io/Vietnam-Historical-Map/). Trang cũ trả HTTP 404, không tự chuyển hướng.
+- Đã hợp nhất [PR #1](https://github.com/kico9669/Vietnam-Historical-Map/pull/1). [GitHub Actions](https://github.com/kico9669/Vietnam-Historical-Map/actions/runs/49972617426) đã kiểm tra và triển khai thành công. Đã thử trên Chrome với trang chính thức, liên kết sự kiện, thông tin chia sẻ, địa chỉ góp ý và 34 tỉnh. Lớp 63 cục bộ vẫn tách khỏi bản phát hành.
 
 ### [2026-12-17 10:49] — Làm sạch lịch sử, bổ sung sử liệu và chia sẻ liên kết
 
 - Đã thay lịch sử nhánh chính bằng bản bỏ tệp GADM, giữ nguyên các tệp khác tại từng mốc. Đã cập nhật mô tả, địa chỉ website và chủ đề GitHub.
 - Bổ sung 18 sự kiện trong 11 giai đoạn. Nội dung viết lại kèm nguồn. Mỗi sự kiện có mã riêng để mở lại bằng `?era=...&event=...`. Ảnh chia sẻ chung `og-map.png` kích thước 1200 × 630.
 - Đã kiểm tra tìm kiếm và mở lại đúng sự kiện trên Chrome ở kích thước máy tính và điện thoại, thử cả trường hợp trình duyệt từ chối sao chép.
+- [Lần chạy GitHub Actions 49970742128](https://github.com/kico9669/Vietnam-Historical-Map/actions/runs/49970742128) thành công cả `build` và `deploy`. Bản phát hành qua 9/9 kiểm tra, bản trên máy qua 11/11. Đã xác nhận quy tắc bảo vệ `main` qua API. Các lần tới dùng nhánh riêng và pull request.
+- Chrome trên Pages mở đúng Bình dân học vụ và Hà Nội năm 2008 sau tải lại, hiển thị 34 tỉnh ở mốc mới. HTML, ảnh, CSS, JS và dữ liệu sự kiện khớp commit. Lớp 63 cục bộ chưa xuất bản (HTTP 404).
+- Không có nhánh hoặc thẻ công khai còn trỏ đến tệp GADM. Đường dẫn raw của mã commit cũ vẫn trả HTTP 200. Chưa thể xác nhận đã gỡ hoàn toàn. Tránh đẩy nhánh từ bản sao cũ. Chưa liên hệ bên ngoài.
+
+### [2026-12-17 09:45] — Ghép ranh cũ tham khảo 63 ↔ 34 (Codex)
+
+- **A · Tìm nguồn** — Chọn [bản lưu geoBoundaries VNM-ADM1-80891907](https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09592ced973a3448cf66b6100b741b64c0d/releaseData/gbHumanitarian/VNM/ADM1/geoBoundaries-VNM-ADM1-metaData.json) năm 2020. Hồ sơ nguồn, nghĩa vụ ghi công, cách dựng và giới hạn ở [mục 4.3](docs/LEGAL_AND_SOVEREIGNTY.md). Không sử dụng GADM hoặc ảnh còn Hà Tây. Không gửi đơn VNSDI.
+- **B · Ghép vùng** — Giữ 11 tỉnh nguyên trạng. Chia đất liền 23 nhóm hợp nhất theo ranh chung đã giản lược. Giữ 76 mảnh rời trên nền, không gán theo khoảng cách. Bổ sung tìm, chọn, phóng tới tỉnh cũ, chuyển sang tỉnh mới và bật nét đứt nội bộ. Nếu tệp tham khảo thiếu, vẫn tra được danh sách và dùng bản đồ 34 tỉnh.
+- **Kiểm tra** — 9/9 kiểm tra cục bộ đạt với Shapely. Chrome thử 63 sự kiện chọn, nhấp trực tiếp Quảng Nam → Đà Nẵng, tìm Bình Dương → TP.HCM, liên kết Đà Nẵng cũ, bộ lọc 23/11, chuyển thời kỳ và lỗi tải lớp 63. Thử ở 1366×768, 768×1024, 390×844.
+- **Bàn giao** — Bản HTML ngoại tuyến và tệp nguồn lưu ngoài kho tại `~/.codex/visualizations/2026/12/16/01a27db3-a2f6-71c0-a6f3-5f03dab8d42e/`. Cần đối chiếu đặc biệt ngã ba TP.HCM – Bà Rịa - Vũng Tàu – Đồng Nai và Cà Mau – Bạc Liêu. Có chồng lấn nhỏ từ lớp 34 gốc giữa các nhóm. Chưa thay đổi GitHub hoặc lịch sử Git.
 
 ### [2026-12-16 17:12] — Nâng cấp Workflow Pages 2-Job (Phương án A), Tổng Kiểm toán Pháp lý CC BY 4.0 & Chuẩn hóa 100% Link Nguồn Trực tiếp (`Antigravity Swarm`)
 

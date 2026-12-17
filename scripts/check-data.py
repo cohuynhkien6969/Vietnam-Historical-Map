@@ -6,6 +6,12 @@ import unittest
 from urllib.parse import urlparse
 
 try:
+    from shapely.geometry import Point, shape
+    from shapely.ops import unary_union
+except ImportError:
+    shape = None
+
+try:
     import yaml
 except ImportError:  # pragma: no cover
     yaml = None
@@ -39,6 +45,59 @@ class ResearchData(unittest.TestCase):
         meta_ids = [p["id"] for p in read_data("provinces.json")["postMerger34"]]
         self.assertEqual(len(geo_ids), 34)
         self.assertEqual(set(geo_ids), set(meta_ids))
+
+    def test_pre63_reference(self):
+        path = DATA / "provinces-63-reference.json"
+        self.assertTrue(path.exists(), "Thiếu lớp tham khảo 63 tỉnh")
+        doc = read_data(path.name)
+        meta = doc["meta"]
+        self.assertEqual(meta["referenceYear"], 2020)
+        self.assertEqual(meta["boundaryID"], "VNM-ADM1-80891907")
+        self.assertIn("CC BY 3.0 IGO", meta["credits"])
+        self.assertIn("CC BY 4.0", meta["credits"])
+        self.assertTrue(meta["changesMade"])
+        groups = read_data("provinces.json")["postMerger34"]
+        current = {p["id"]: p["geometry"] for p in read_data("provinces-34-mae.json")["post34"]}
+        old = {p["id"]: p["geometry"] for p in doc["pre63"]}
+        self.assertEqual(len(doc["pre63"]), 63)
+        self.assertEqual(set(old), {p["id"] for p in read_data("provinces.json")["preMerger63"]})
+        self.assertEqual(set(doc["dividers"]), {g["id"] for g in groups if g["status"] == "merged"})
+        for group in groups:
+            key = group["id"]
+            if group["status"] == "unchanged":
+                self.assertEqual(old[key], current[key])
+            else:
+                self.assertEqual(doc["dividers"][key]["type"], "MultiLineString")
+                self.assertTrue(doc["dividers"][key]["coordinates"])
+
+    @unittest.skipIf(shape is None, "Cần Shapely để kiểm tra hình học cục bộ")
+    def test_pre63_partition(self):
+        doc = read_data("provinces-63-reference.json")
+        old = {p["id"]: shape(p["geometry"]) for p in doc["pre63"]}
+        current = {p["id"]: shape(p["geometry"]) for p in read_data("provinces-34-mae.json")["post34"]}
+        for p in doc["pre63"]:
+            self.assertTrue(old[p["id"]].is_valid, p["id"])
+            self.assertTrue(old[p["id"]].contains(Point(p["labelCoords"])), p["id"])
+        for group in read_data("provinces.json")["postMerger34"]:
+            key = group["id"]
+            if key not in doc["dividers"]:
+                continue
+            zones = [old[i] for i in group["formerProvinceIds"]]
+            boundary = unary_union([zone.boundary for zone in zones])
+            if key in doc["neutral"]:
+                zones.append(shape(doc["neutral"][key]))
+            union = unary_union(zones)
+            self.assertLess(union.symmetric_difference(current[key]).area, 1e-10, key)
+            self.assertLess(sum(z.area for z in zones) - union.area, 1e-10, key)
+            lines = shape(doc["dividers"][key])
+            self.assertLess(lines.difference(boundary).length, 1e-8, key)
+            self.assertLess(lines.intersection(current[key].boundary).length, 1e-8, key)
+        # Điểm kiểm tra ở hai phía ranh cũ, đặc biệt ngã ba phía nam Đồng Nai.
+        for key, xy in {"da-nang": (108.21, 16.055), "quang-nam": (108.48, 15.57),
+                        "ho-chi-minh": (106.69, 10.77), "binh-duong": (106.65, 10.98),
+                        "ba-ria-vung-tau": (107.19, 10.5), "dong-nai": (106.83, 10.95),
+                        "ca-mau": (105.15, 9.18), "bac-lieu": (105.72, 9.29)}.items():
+            self.assertTrue(old[key].contains(Point(xy)), key)
 
     def test_sharing(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
