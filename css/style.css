@@ -1505,6 +1505,12 @@ a:hover {
   position: relative;
 }
 
+.event-item.is-current-event {
+  background: var(--jade-soft);
+  box-shadow: 0 0 0 6px var(--jade-soft);
+  border-radius: var(--radius-sm);
+}
+
 .event-item::before {
   content: "";
   position: absolute;

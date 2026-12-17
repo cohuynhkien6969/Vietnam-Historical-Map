@@ -6,18 +6,19 @@
 
 ---
 
-## 1. Tóm tắt Trạng thái Hiện tại (Cập nhật: 2026-12-16)
+## 1. Tóm tắt Trạng thái Hiện tại (Cập nhật: 2026-12-17)
 
 - **Tên dự án**: Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam (`Vietnam-Historical-Map`)
+- **Tra cứu** — 64 sự kiện trong 13 giai đoạn. Có thể tìm tên hoặc năm và sao chép liên kết đến đúng sự kiện. 18 mục bổ sung có liên kết nguồn riêng.
 - **Kho GitHub**: `https://github.com/cohuynhkien6969/Vietnam-Historical-Map`
 - **Website trực tuyến (GitHub Pages)**: `https://cohuynhkien6969.github.io/Vietnam-Historical-Map/` (workflow `.github/workflows/pages.yml` đã tách sạch thành 2 job `build` [`actions/checkout@v7`, `scripts/check-data.py`, đóng gói `_site/`, `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5` kèm `include-hidden-files: true`] và `deploy` [`needs: build`, `actions/deploy-pages@v5`] — an toàn cho PR không cần quyền `pages: write`).
 - **Ưu tiên cao nhất trong mọi phiên** — Kiểm tra quyền sử dụng, chỉnh sửa, công bố và phân phối lại trước khi đưa dữ liệu vào dự án. Không rõ quyền thì chỉ dẫn nguồn.
 - **Mục đích** — Mã nguồn mở, phi lợi nhuận, chia sẻ kiến thức lịch sử Việt Nam phục vụ giáo dục. `MIT` cho mã đủ quyền, `CC BY-SA 4.0` cho nội dung gốc đủ quyền. Dữ liệu nền đất liền và 34 tỉnh/TP hiện dùng theo giấy phép `CC BY 4.0` từ Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (đã ghi công đầy đủ).
 - **Trạng thái bản đồ 63 ↔ 34 (Phương án A đã hoàn tất)** —
-  + **34 tỉnh, thành phố từ 01/7/2025**: Đã khôi phục đầy đủ lớp tương tác trên bản đồ chính (`data/provinces-34-mae.json`, `67,4 KB`), trích xuất và chuyển đổi toán học từ VN-2000 Lambert Conformal Conic → WGS84 từ tác phẩm `HCVN_9tr_2025` (`CC BY 4.0`, Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam), đồng bộ 100% đường bờ biển & biên giới với `data/vietnam-geo.json` (`313,8 KB`). **Tuyệt đối không còn GADM.**
+  + **34 tỉnh, thành phố từ 01/7/2025**: Đã khôi phục đầy đủ lớp tương tác trên bản đồ chính (`data/provinces-34-mae.json`, `67,4 KB`), trích xuất và chuyển đổi toán học từ VN-2000 Lambert Conformal Conic → WGS84 từ tác phẩm `HCVN_9tr_2025` (`CC BY 4.0`, Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam), đồng bộ 100% đường bờ biển & biên giới với `data/vietnam-geo.json` (`313,8 KB`).
   + **63 tỉnh, thành phố trước sắp xếp**: Giữ nguyên tra cứu đầy đủ 63 mục theo danh sách và chuyển tiếp sang đơn vị hợp nhất (`data/provinces.json`); phần đa giác 63 tỉnh cũ chờ phản hồi cấp phép từ VNSDI.
   + **Số liệu 11 đơn vị giữ nguyên**: Đã bổ sung đầy đủ trích dẫn nguồn (Nghị quyết 202/2025/QH15 Khoản 24 Điều 1 & Hồ sơ Đề án sắp xếp ĐVHC cấp tỉnh năm 2025).
-- **Điểm tiếp tục** — Đẩy commit cập nhật hiện tại lên `origin/main`, bật **Settings → Pages → Source: GitHub Actions** trên GitHub để website chạy công khai tại `https://cohuynhkien6969.github.io/Vietnam-Historical-Map/`, rồi gửi kèm đường dẫn này khi hoàn thiện đăng ký VNSDI ([docs/VNSDI.md](docs/VNSDI.md)) để xin cấp dữ liệu vector 63 tỉnh cũ và đối chiếu thêm nguồn chính thức.
+- **Điểm tiếp tục** — Chưa phát hành đa giác 63 tỉnh cũ trên Pages. Đối chiếu nguồn đúng mốc qua [đề nghị VNSDI](docs/VNSDI.md), kiểm tra vùng tiếp giáp, biển đảo và [hồ sơ quyền](docs/LEGAL_AND_SOVEREIGNTY.md) trước khi công bố. Theo dõi khả năng truy cập dữ liệu cũ qua mã commit ngoài nhánh.
 - **Ngăn xếp kỹ thuật**: Thuần Web tĩnh (`HTML5` + `CSS3` + `ES Modules JS` + bản đồ `SVG` tự chiếu Mercator từ dữ liệu `JSON/GeoJSON` cục bộ). Không dùng framework nặng, không cần bước build Node để chạy ứng dụng.
 - **Quy mô dữ liệu nghiên cứu, đã kiểm tra cấu trúc**:
   - `13` giai đoạn lịch sử (`data/eras.json`, `14` vùng lãnh thổ lịch sử `historicalTerritories` trong `data/vietnam-geo.json`).
@@ -26,8 +27,8 @@
   - `13` tuyến sông lịch sử (`data/vietnam-geo.json`).
   - `34` tỉnh/thành sau 01/7/2025 có bản đồ đa giác `CC BY 4.0` tương tác (`data/provinces-34-mae.json`) + `63 ↔ 34` tra cứu đầy đủ trong `data/provinces.json`.
 - **Trạng thái Git và phát hành**
-  - Bản cũ `254d06e` trên `origin/main` (có GADM cũ) đang chờ được thay thế bằng bản cập nhật sạch hiện tại trên máy (chưa commit/push).
-  - Workflow `.github/workflows/pages.yml` (2 job `build` → `deploy`, `actions/checkout@v7`, `configure-pages@v6`, `upload-pages-artifact@v5`, `deploy-pages@v5`) chạy `scripts/check-data.py` (**7/7 tests**, gồm kiểm tra 0 GADM, đủ 34 tỉnh `CC BY 4.0`, 33 thư mục địa danh, khớp 63 ↔ 34, 13 giai đoạn, workflow 2-job sạch và 0 URL trang chủ chung chung trong `data/*.json`).
+  - Đã loại tệp địa giới GADM khỏi lịch sử nhánh chính và xóa gói Pages cũ chứa tệp. Đường dẫn trực tiếp theo mã commit cũ vẫn trả HTTP 200 lúc kiểm tra. Tránh đẩy lại lịch sử từ bản sao cũ.
+  - GitHub Actions chạy `scripts/check-data.py` trong bước `build` trước khi triển khai. Bản công khai có 9 bài kiểm tra.
   - Toàn bộ liên kết nguồn trong `data/*.json`, `docs/*.md`, `README.md` và UI đã chuyển sang URL trực tiếp đã kiểm chứng HTTP 200 (0 link trang chủ chung chung); Modal Miễn trừ và bảng 34 tỉnh hiển thị rõ khối ghi công đủ 4 nghĩa vụ `CC BY 4.0` kèm liên kết trực tiếp `target="_blank" rel="noopener noreferrer"`.
 
 ---
@@ -107,6 +108,12 @@
 > - **Kiểm chứng**: kết quả chạy thử thực tế (console/network/test script/browser).
 > - **Lưu ý bàn giao / Còn tồn đọng**: ...
 > ```
+
+### [2026-12-17 10:49] — Làm sạch lịch sử, bổ sung sử liệu và chia sẻ liên kết
+
+- Đã thay lịch sử nhánh chính bằng bản bỏ tệp GADM, giữ nguyên các tệp khác tại từng mốc. Đã cập nhật mô tả, địa chỉ website và chủ đề GitHub.
+- Bổ sung 18 sự kiện trong 11 giai đoạn. Nội dung viết lại kèm nguồn. Mỗi sự kiện có mã riêng để mở lại bằng `?era=...&event=...`. Ảnh chia sẻ chung `og-map.png` kích thước 1200 × 630.
+- Đã kiểm tra tìm kiếm và mở lại đúng sự kiện trên Chrome ở kích thước máy tính và điện thoại, thử cả trường hợp trình duyệt từ chối sao chép.
 
 ### [2026-12-16 17:12] — Nâng cấp Workflow Pages 2-Job (Phương án A), Tổng Kiểm toán Pháp lý CC BY 4.0 & Chuẩn hóa 100% Link Nguồn Trực tiếp (`Antigravity Swarm`)
 

@@ -4,7 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam</title>
-  <meta name="description" content="Bản đồ lịch sử Việt Nam tương tác 100% miễn phí cho cộng đồng: Tiến trình Nam Tiến qua 13 thời kỳ, Chiến dịch giữ nước và Truy nguyên địa danh cổ – kim kèm tư liệu chính sử." />
+  <meta name="description" content="Theo dấu 64 sự kiện qua 13 thời kỳ lịch sử Việt Nam. Khám phá 33 địa danh, 7 chiến dịch và những thay đổi địa giới trên bản đồ tương tác." />
+  <link rel="canonical" href="https://cohuynhkien6969.github.io/Vietnam-Historical-Map/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:site_name" content="Đại Việt Sử Đồ" />
+  <meta property="og:title" content="Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam" />
+  <meta property="og:description" content="Theo dấu 64 sự kiện qua 13 thời kỳ lịch sử Việt Nam. Khám phá 33 địa danh, 7 chiến dịch và những thay đổi địa giới trên bản đồ tương tác." />
+  <meta property="og:url" content="https://cohuynhkien6969.github.io/Vietnam-Historical-Map/" />
+  <meta property="og:image" content="https://cohuynhkien6969.github.io/Vietnam-Historical-Map/og-map.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Đại Việt Sử Đồ, bản đồ lịch sử Việt Nam qua 13 thời kỳ, với họa tiết mặt trời và chim bay." />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%239E2A2B'/%3E%3Crect x='5' y='5' width='54' height='54' rx='8' fill='none' stroke='%23FAF6EE' stroke-opacity='0.55' stroke-width='2.5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23FAF6EE'%3ES%E1%BB%AD%3C/text%3E%3C/svg%3E" />
 
   <!-- Typography Tiếng Việt sắc nét (có fallback hệ thống hoàn chỉnh khi offline) -->
@@ -109,7 +122,7 @@
           type="search"
           id="global-search"
           class="search-input"
-          placeholder="Tìm địa danh, tỉnh cũ/mới, triều đại... (/)"
+          placeholder="Tìm sự kiện, địa danh, tỉnh, triều đại... (/)"
           autocomplete="off"
           aria-label="Tìm kiếm địa danh, triều đại hoặc chiến dịch lịch sử"
         />
@@ -142,12 +155,17 @@
       </div>
 
       <div class="zoom-and-layers">
-        <div class="zoom-stack" role="group" aria-label="Phóng to thu nhỏ bản đồ">
+        <div class="zoom-stack" role="group" aria-label="Thu phóng và chia sẻ bản đồ">
           <button type="button" id="btn-zoom-in" class="icon-btn" title="Phóng to (+)" aria-label="Phóng to bản đồ">+</button>
           <button type="button" id="btn-zoom-out" class="icon-btn" title="Thu nhỏ (-)" aria-label="Thu nhỏ bản đồ">−</button>
           <button type="button" id="btn-zoom-reset" class="icon-btn" title="Khôi phục toàn cảnh" aria-label="Khôi phục toàn cảnh">
             <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true">
               <path d="M4 8V4h4M16 8V4h-4M4 12v4h4M16 12v4h-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button type="button" id="btn-copy-map" class="icon-btn" title="Sao chép liên kết" aria-label="Sao chép liên kết bản đồ đang xem">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M9 15l6-6M10 7l2-2a5 5 0 0 1 7 7l-2 2M14 17l-2 2a5 5 0 0 1-7-7l2-2"/>
             </svg>
           </button>
         </div>

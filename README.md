@@ -39,7 +39,7 @@
 
 ### 5. Tiện ích Bản đồ và Chia sẻ
 - Kéo thả, cuộn chuột/trackpad mượt theo mục tiêu liên tục, nhấp đúp phóng to, chụm 2 ngón trên màn hình cảm ứng, thước tỷ lệ km động và hiển thị tọa độ con trỏ thời gian thực.
-- Chia sẻ liên kết trực tiếp (Deep Link) tới từng giai đoạn, tỉnh/thành, địa danh hoặc chiến dịch qua tham số URL (`?era=...`, `?province=...`, `?place=...`, `?campaign=...`).
+- Tìm trong 64 sự kiện theo tên hoặc năm. Thử gõ “binh dan hoc vu”, chọn kết quả rồi bấm **Sao chép liên kết** để chia sẻ [đúng sự kiện](https://cohuynhkien6969.github.io/Vietnam-Historical-Map/?era=viet-nam-1945-1975&event=thanh-lap-nha-binh-dan-hoc-vu). Nút này cũng hỗ trợ giai đoạn, tỉnh/thành, địa danh và chiến dịch.
 
 ## Cách Chạy Cục bộ
 
@@ -53,8 +53,8 @@ Mở trình duyệt tại `http://127.0.0.1:8000`. Toàn bộ tệp dữ liệu 
 
 ## Phát hành và Đóng góp
 
-- [Kho dự án GitHub](https://github.com/cohuynhkien6969/Vietnam-Historical-Map) · [Địa chỉ GitHub Pages](https://cohuynhkien6969.github.io/Vietnam-Historical-Map/) *(hoạt động sau khi bật Pages từ nhánh `main`)* · [Hướng dẫn phát hành](docs/GITHUB_LAUNCH.md)
-- Workflow `.github/workflows/pages.yml` chạy `python3 -B scripts/check-data.py` kiểm tra tính toàn vẹn dữ liệu trên mọi PR/push, sau đó đóng gói riêng thư mục web sạch `_site/` (`index.html`, `.nojekyll`, `css/`, `js/`, `data/`) và triển khai lên GitHub Pages khi push vào nhánh `main`.
+- [Kho dự án GitHub](https://github.com/cohuynhkien6969/Vietnam-Historical-Map) · [Địa chỉ GitHub Pages](https://cohuynhkien6969.github.io/Vietnam-Historical-Map/) · [Hướng dẫn phát hành](docs/GITHUB_LAUNCH.md)
+- Workflow `.github/workflows/pages.yml` chạy `python3 -B scripts/check-data.py` kiểm tra tính toàn vẹn dữ liệu trên mọi PR/push, sau đó đóng gói riêng thư mục web sạch `_site/` (`index.html`, `og-map.png`, `.nojekyll`, `css/`, `js/`, `data/`) và triển khai lên GitHub Pages khi push vào nhánh `main`.
 - **Góp ý và bổ sung dữ liệu**:
   1. Bấm nút **"Đóng góp / Góp ý bổ sung"** ở thanh chân trang ngay trong ứng dụng, điền nội dung cùng **Nguồn trích dẫn kiểm chứng (bắt buộc)**, sau đó chọn **"Mở trang Góp ý trên GitHub"** để mở thẳng trang tạo Issue tại `Vietnam-Historical-Map` (hoặc sao chép Markdown / tải tệp `.json`).
   2. Hoặc gửi trực tiếp Issue / Pull Request chỉnh sửa các tệp trong thư mục `data/` theo đúng cấu trúc JSON và quy ước nguồn tại [CONTRIBUTING.md](CONTRIBUTING.md).

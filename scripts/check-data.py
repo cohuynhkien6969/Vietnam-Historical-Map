@@ -40,6 +40,32 @@ class ResearchData(unittest.TestCase):
         self.assertEqual(len(geo_ids), 34)
         self.assertEqual(set(geo_ids), set(meta_ids))
 
+    def test_sharing(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        for key in ("title", "description", "type", "url", "image", "image:alt"):
+            self.assertIn(f'property="og:{key}"', html)
+        self.assertIn('id="btn-copy-map"', html)
+        self.assertIn('https://cohuynhkien6969.github.io/Vietnam-Historical-Map/og-map.png', html)
+        png = (ROOT / "og-map.png").read_bytes()
+        self.assertEqual(png[:8], b"\x89PNG\r\n\x1a\n")
+        self.assertEqual(int.from_bytes(png[16:20], 'big'), 1200)
+        self.assertEqual(int.from_bytes(png[20:24], 'big'), 630)
+        self.assertIn("og-map.png", (ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8"))
+
+    def test_event_sources(self):
+        events = [ev for era in read_data("eras.json")["eras"] for ev in era["keyEvents"]]
+        self.assertGreaterEqual(len(events), 64)
+        self.assertEqual(len(set(ev["id"] for ev in events)), len(events))
+        for ev in events:
+            self.assertRegex(ev["id"], r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+        self.assertEqual(len({(ev["year"], ev["title"]) for ev in events}), len(events))
+        linked = [ev for ev in events if "sourceUrl" in ev]
+        self.assertGreaterEqual(len(linked), 18)
+        for ev in linked:
+            self.assertTrue(ev["source"].strip() and ev["summary"].strip())
+            self.assertEqual(urlparse(ev["sourceUrl"]).scheme, "https")
+            self.assertTrue(urlparse(ev["sourceUrl"]).hostname)
+
     def test_reading_references_only(self):
         places = read_data("places.json")["places"]
         self.assertEqual(len(places), 33)

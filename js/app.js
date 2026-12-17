@@ -195,9 +195,21 @@ class DaiVietSuDoApp {
     // Mặc định hiển thị giai đoạn đầu tiên (hoặc giai đoạn theo ?era=)
     this.setEraIndex(this.state.eraIndex, false);
     this.renderCurrentMode();
-    if (this.state.panelCollapsed) {
-      this.setPanelCollapsed(true);
-    }
+    const eventId = params.get('event');
+    if (eventId) this._focusEvent(eventId);
+    if (this.state.panelCollapsed) this.setPanelCollapsed(true);
+  }
+
+  _focusEvent(id) {
+    const events = this.data.eras[this.state.eraIndex].keyEvents || [];
+    const index = events.findIndex((ev) => ev.id === id);
+    const target = this.panelContentEl.querySelectorAll('.event-item')[index];
+    if (!target) return;
+    this.state.eventId = id;
+    this.setPanelCollapsed(false);
+    target.classList.add('is-current-event');
+    target.scrollIntoView({ block: 'center' });
+    this._syncUrl();
   }
 
   _syncUrl() {
@@ -210,6 +222,8 @@ class DaiVietSuDoApp {
       params.set('campaign', this.state.selectedCampaignId);
     } else if (this.state.mode === 'eras' && this.state.selectedProvince?.id) {
       params.set('province', this.state.selectedProvince.id);
+    } else if (this.state.mode === 'eras' && this.state.eventId) {
+      params.set('event', this.state.eventId);
     }
     const nextUrl = `${window.location.pathname}?${params.toString()}`;
     window.history.replaceState(null, '', nextUrl);
@@ -221,7 +235,7 @@ class DaiVietSuDoApp {
       await navigator.clipboard.writeText(window.location.href);
       this.showToast('Đã sao chép liên kết chia sẻ.');
     } catch {
-      this.showToast('Đã cập nhật liên kết trên thanh địa chỉ.');
+      window.prompt('Trình duyệt chưa cho phép sao chép tự động. Hãy sao chép liên kết dưới đây.', window.location.href);
     }
   }
 
@@ -459,6 +473,7 @@ class DaiVietSuDoApp {
     if (!this.data.eras.length) return;
     const bounded = Math.max(0, Math.min(this.data.eras.length - 1, idx));
     this.state.eraIndex = bounded;
+    this.state.eventId = null;
 
     if (syncProgress) {
       this.timelineProgress = bounded;
@@ -693,6 +708,7 @@ class DaiVietSuDoApp {
 
     this.state.mode = 'eras';
     this.state.adminLayerMode = provMode === 'pre63' ? 'pre63' : 'post34';
+    this.state.eventId = null;
     this.state.selectedProvince = { id: provId, mode: this.state.adminLayerMode };
 
     this.state.provincesOverlayEnabled = this.state.adminLayerMode === 'post34';
@@ -801,6 +817,7 @@ class DaiVietSuDoApp {
   }
 
   _bindGlobalControls() {
+    document.getElementById('btn-copy-map').addEventListener('click', () => this.copyCurrentLink());
     document.querySelectorAll('.mode-tab').forEach((tab) => {
       tab.addEventListener('click', () => this.setMode(tab.getAttribute('data-mode')));
     });
@@ -918,6 +935,10 @@ class DaiVietSuDoApp {
         return normalizeVi(hay).includes(q);
       }).slice(0, 4);
 
+      const matchedEvents = this.data.eras.flatMap((era) =>
+        (era.keyEvents || []).map((event) => ({ era, event }))
+      ).filter(({ event }) => normalizeVi(`${event.year} ${event.title}`).includes(q)).slice(0, 5);
+
       const matchedCampaigns = this.data.campaigns.filter((c) => {
         const hay = [c.name, c.yearLabel, c.leader, c.opponent, ...(c.stops || []).map((s) => s.name)].join(' ');
         return normalizeVi(hay).includes(q);
@@ -978,6 +999,16 @@ class DaiVietSuDoApp {
         `).join('');
       }
 
+      if (matchedEvents.length) {
+        html += '<div class="search-group-title">Sự kiện lịch sử</div>';
+        html += matchedEvents.map(({ era, event }) => `
+          <button type="button" class="search-item" data-search-type="event" data-id="${escapeHtml(era.id)}" data-event="${escapeHtml(event.id)}">
+            <span class="search-item-title">${escapeHtml(event.title)}</span>
+            <span class="search-item-sub">${escapeHtml(event.year)} · ${escapeHtml(era.shortName)}</span>
+          </button>
+        `).join('');
+      }
+
       if (matchedEras.length) {
         html += `<div class="search-group-title">Giai đoạn &amp; Triều đại</div>`;
         html += matchedEras.map((e) => `
@@ -1006,11 +1037,12 @@ class DaiVietSuDoApp {
             this.selectCampaign(id, true);
           } else if (type === 'pre-province' || type === 'post-province') {
             this.jumpToMergedProvince(id);
-          } else if (type === 'era') {
+          } else if (type === 'era' || type === 'event') {
             const idx = this.data.eras.findIndex((e) => e.id === id);
             if (idx >= 0) {
               this.stopTimelinePlay();
               this.setEraIndex(idx, true);
+              if (type === 'event') this._focusEvent(item.dataset.event);
             }
           }
         });

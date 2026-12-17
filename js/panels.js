@@ -215,7 +215,9 @@ export function renderEraPanel(container, era, handlers, adminCtx = null) {
       <span class="event-year">${escapeHtml(ev.year)}</span>
       <div class="event-title">${escapeHtml(ev.title)}</div>
       <p class="event-desc">${escapeHtml(ev.summary || ev.detail || '')}</p>
-      ${ev.source ? `<span class="inline-source">Nguồn: ${escapeHtml(ev.source)}</span>` : ''}
+      ${ev.sourceUrl?.startsWith('https://')
+        ? `<a class="inline-source" href="${escapeHtml(ev.sourceUrl)}" target="_blank" rel="noopener noreferrer">Nguồn · ${escapeHtml(ev.source)} ↗</a>`
+        : ev.source ? `<span class="inline-source">Nguồn: ${escapeHtml(ev.source)}</span>` : ''}
     </div>
   `).join('');
 
