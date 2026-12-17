@@ -45,7 +45,7 @@ class ResearchData(unittest.TestCase):
         for key in ("title", "description", "type", "url", "image", "image:alt"):
             self.assertIn(f'property="og:{key}"', html)
         self.assertIn('id="btn-copy-map"', html)
-        self.assertIn('https://cohuynhkien6969.github.io/Vietnam-Historical-Map/og-map.png', html)
+        self.assertIn('https://kico9669.github.io/Vietnam-Historical-Map/og-map.png', html)
         png = (ROOT / "og-map.png").read_bytes()
         self.assertEqual(png[:8], b"\x89PNG\r\n\x1a\n")
         self.assertEqual(int.from_bytes(png[16:20], 'big'), 1200)

@@ -29,7 +29,7 @@
 
 ### Cách 1: Gửi trực tiếp qua Giao diện Web hoặc GitHub Issues (Không cần biết lập trình)
 1. Bấm nút **"Đóng góp / Góp ý bổ sung"** trên giao diện ứng dụng, chọn danh mục phù hợp, điền nội dung và **nguồn trích dẫn kiểm chứng**, sau đó bấm **"Mở trang Góp ý trên GitHub"** (hoặc sao chép Markdown / tải tệp `.json`).
-2. Hoặc mở trực tiếp tab **Issues → New Issue** tại kho lưu trữ [Vietnam-Historical-Map](https://github.com/cohuynhkien6969/Vietnam-Historical-Map/issues/new/choose) và chọn đúng biểu mẫu có sẵn:
+2. Hoặc mở trực tiếp tab **Issues → New Issue** tại kho lưu trữ [Vietnam-Historical-Map](https://github.com/kico9669/Vietnam-Historical-Map/issues/new/choose) và chọn đúng biểu mẫu có sẵn:
    - **Đính chính sử liệu** (`.github/ISSUE_TEMPLATE/01-dinh-chinh-su-lieu.yml`)
    - **Đề xuất bổ sung địa danh / chiến dịch** (`.github/ISSUE_TEMPLATE/02-bo-sung-dia-danh-chien-dich.yml`)
    - **Góp ý bản đồ & kỹ thuật** (`.github/ISSUE_TEMPLATE/03-gop-y-ban-do-ky-thuat.yml`)

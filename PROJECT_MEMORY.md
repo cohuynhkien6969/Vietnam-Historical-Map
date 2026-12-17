@@ -10,8 +10,9 @@
 
 - **Tên dự án**: Đại Việt Sử Đồ — Bản đồ Lịch sử Việt Nam (`Vietnam-Historical-Map`)
 - **Tra cứu** — 64 sự kiện trong 13 giai đoạn. Có thể tìm tên hoặc năm và sao chép liên kết đến đúng sự kiện. 18 mục bổ sung có liên kết nguồn riêng.
-- **Kho GitHub**: `https://github.com/cohuynhkien6969/Vietnam-Historical-Map`
-- **Website trực tuyến (GitHub Pages)**: `https://cohuynhkien6969.github.io/Vietnam-Historical-Map/` (workflow `.github/workflows/pages.yml` đã tách sạch thành 2 job `build` [`actions/checkout@v7`, `scripts/check-data.py`, đóng gói `_site/`, `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5` kèm `include-hidden-files: true`] và `deploy` [`needs: build`, `actions/deploy-pages@v5`] — an toàn cho PR không cần quyền `pages: write`).
+- **Tài khoản dự án** — `kico9669`. Dùng tên này cho liên kết Pages, kho mã, biểu mẫu góp ý và cấu hình Git cục bộ.
+- **Kho GitHub**: `https://github.com/kico9669/Vietnam-Historical-Map`
+- **Website trực tuyến (GitHub Pages)**: `https://kico9669.github.io/Vietnam-Historical-Map/` (workflow `.github/workflows/pages.yml` đã tách sạch thành 2 job `build` [`actions/checkout@v7`, `scripts/check-data.py`, đóng gói `_site/`, `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5` kèm `include-hidden-files: true`] và `deploy` [`needs: build`, `actions/deploy-pages@v5`] — an toàn cho PR không cần quyền `pages: write`).
 - **Ưu tiên cao nhất trong mọi phiên** — Kiểm tra quyền sử dụng, chỉnh sửa, công bố và phân phối lại trước khi đưa dữ liệu vào dự án. Không rõ quyền thì chỉ dẫn nguồn.
 - **Mục đích** — Mã nguồn mở, phi lợi nhuận, chia sẻ kiến thức lịch sử Việt Nam phục vụ giáo dục. `MIT` cho mã đủ quyền, `CC BY-SA 4.0` cho nội dung gốc đủ quyền. Dữ liệu nền đất liền và 34 tỉnh/TP hiện dùng theo giấy phép `CC BY 4.0` từ Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam (đã ghi công đầy đủ).
 - **Trạng thái bản đồ 63 ↔ 34 (Phương án A đã hoàn tất)** —
@@ -50,7 +51,7 @@
    - **Cấm** gắn SVG `<filter>`/`feDropShadow` lên đường biên đất liền hoặc các nhóm chịu biến đổi pan/zoom trong `#map-world`.
    - **Cấm** dùng `font-size: calc(... * var(--inv-scale))` hay `stroke-width: calc(... * var(--inv-scale))` trên nhãn `<text>`; luôn bọc nhãn trong `<g transform="translate(x,y)"><g class="marker-scalable">` với `transform: scale(var(--inv-scale))` quanh tâm `(0, 0)`.
 5. **Quy tắc Git cục bộ**:
-   - Kho dùng email ẩn danh GitHub `350087487+cohuynhkien6969@users.noreply.github.com` (đã cấu hình trong `.git/config` cục bộ) để tránh lỗi `GH007` chặn lộ Gmail cá nhân khi push.
+   - Kho dùng email ẩn danh GitHub `350087487+kico9669@users.noreply.github.com` (đã cấu hình trong `.git/config` cục bộ) để tránh lỗi `GH007` chặn lộ Gmail cá nhân khi push.
 
 ---
 
@@ -109,6 +110,11 @@
 > - **Lưu ý bàn giao / Còn tồn đọng**: ...
 > ```
 
+### [2026-12-17 11:02] — Đồng bộ tên tài khoản GitHub
+
+- Đã đối chiếu mã chủ kho và đổi liên kết sang `kico9669` trong website, ảnh chia sẻ, tài liệu, thông tin pháp lý và kiểm thử. Cập nhật `origin`, tên tác giả và email ẩn danh trong riêng kho này. Giữ nguyên lịch sử commit.
+- Khi chia sẻ hoặc điền hồ sơ VNSDI, dùng [địa chỉ Pages mới](https://kico9669.github.io/Vietnam-Historical-Map/).
+
 ### [2026-12-17 10:49] — Làm sạch lịch sử, bổ sung sử liệu và chia sẻ liên kết
 
 - Đã thay lịch sử nhánh chính bằng bản bỏ tệp GADM, giữ nguyên các tệp khác tại từng mốc. Đã cập nhật mô tả, địa chỉ website và chủ đề GitHub.
@@ -141,7 +147,7 @@
   - `python -B scripts/check-data.py`: **6/6 PASS** (`0.031s`); `node --check` 4/4 tệp JS sạch; YAML workflow hợp lệ.
   - Kiểm thử Chrome headless CDP trên 3 kích thước (`1440×900`, `768×1024`, `390×844`): **0** lỗi console, **0** HTTP 404, **0** tile ngoài; `34/34` path tỉnh hiển thị; click `Đà Nẵng` mở đúng thẻ + Đặc khu Hoàng Sa + nút zoom; tìm kiếm `binh duong` nhảy tới TP.HCM; wheel zoom 24 bước mượt (`backward: 0`); Hoàng Sa & Trường Sa & Biển Đông hiển thị trọn vẹn và `overflowX: false` trên cả `768×1024` và `390×844`.
 - **Lưu ý bàn giao / Bước tiếp theo**:
-  - Toàn bộ thay đổi đang sẵn sàng trên máy (chưa commit/push). Cần chạy `git add -A && git commit ... && git push` lên `origin/main` và bật **Settings → Pages → Source: GitHub Actions** trên GitHub để website chạy công khai tại `https://cohuynhkien6969.github.io/Vietnam-Historical-Map/`.
+  - Toàn bộ thay đổi đang sẵn sàng trên máy (chưa commit/push). Cần chạy `git add -A && git commit ... && git push` lên `origin/main` và bật **Settings → Pages → Source: GitHub Actions** trên GitHub để website chạy công khai tại `https://kico9669.github.io/Vietnam-Historical-Map/`.
 
 ### [2026-12-16 16:21] — Bàn giao tiến độ khôi phục lớp địa giới 63 ↔ 34 (Codex)
 
@@ -176,10 +182,10 @@
   - **Vòng 4 (Địa giới 63 ↔ 34 & Đổi tên kho `Vietnam-Historical-Map`)**:
     + Tạo `scripts/build-provinces-geo.py` + `data/provinces-geo.json` (từ GADM 4.1 ADM1 + Côn Đảo, gộp `unary_union` 63 → 34 khít 100%) và `data/provinces.json` (đủ diện tích, dân số, trung tâm chính trị – hành chính, ghi chú Đặc khu Hoàng Sa / Trường Sa / Côn Đảo..., điều khoản NQ 202/2025/QH15).
     + Mở rộng `data/eras.json` lên **13 giai đoạn** (`1975 – 6/2025` và `7/2025 – Nay`), bổ sung công tắc `63 ↔ 34`, lớp ranh giới cũ nét đứt so sánh, tra cứu tỉnh cũ → tỉnh mới ngay trên ô Tìm kiếm `/`, và deep-link `?province=`.
-    + Đổi tên kho chính thức sang `https://github.com/cohuynhkien6969/Vietnam-Historical-Map`.
+    + Đổi tên kho chính thức sang `https://github.com/kico9669/Vietnam-Historical-Map`.
 - **Kiểm chứng**:
   - Đã kiểm thử thực tế trên Chromium (1440×900): **0** Console Error, **0** HTTP 404, **0** tile ngoài, **0** điểm xâm phạm guard-box Hoàng Sa/Trường Sa; test wheel zoom trên lớp 34 tỉnh đạt độ lệch tâm tối đa `0,063 px`.
-  - Đã đẩy thành công commit `254d06e` (30 tệp) lên nhánh `main` của `origin` (`https://github.com/cohuynhkien6969/Vietnam-Historical-Map.git`) với email ẩn danh GitHub `350087487+cohuynhkien6969@users.noreply.github.com`.
+  - Đã đẩy thành công commit `254d06e` (30 tệp) lên nhánh `main` của `origin` (`https://github.com/kico9669/Vietnam-Historical-Map.git`) với email ẩn danh GitHub tại thời điểm đó.
 - **Lưu ý bàn giao / Bước kế tiếp**:
   - Người dùng cần bật **Settings → Pages → Source: GitHub Actions** trên GitHub Web UI rồi **Re-run all jobs** để xuất bản trang web lần đầu.
   - Cần đưa thêm `PROJECT_MEMORY.md` lên kho GitHub ở lần commit tiếp theo nếu muốn đồng bộ giữa các máy.

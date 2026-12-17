@@ -12,7 +12,7 @@ Workflow `.github/workflows/pages.yml` chạy `python3 -B scripts/check-data.py`
 2. Trên trang kho GitHub → **Settings → Pages → Build and deployment → Source** → chọn **GitHub Actions**.
 3. Nếu workflow chưa tự chạy, vào tab **Actions** → chọn **Kiểm tra và xuất bản Đại Việt Sử Đồ lên GitHub Pages** → bấm **Run workflow**.
 4. Khi xuất bản xong, địa chỉ xem trực tuyến là:
-   `https://cohuynhkien6969.github.io/Vietnam-Historical-Map/` (có thể gửi kèm đường dẫn này trong hồ sơ đăng ký VNSDI để cơ quan quản lý xem trực tiếp sản phẩm).
+   `https://kico9669.github.io/Vietnam-Historical-Map/` (có thể gửi kèm đường dẫn này trong hồ sơ đăng ký VNSDI để cơ quan quản lý xem trực tiếp sản phẩm).
 
 ## Cấu hình cộng đồng
 
